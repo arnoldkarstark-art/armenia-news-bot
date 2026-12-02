@@ -1,16 +1,17 @@
-"""Elite editorial news poster generator (Pillow), 1080x1350 (4:5) — 18 Templates.
+"""Elite editorial news poster generator (Pillow), 1080x1350 (4:5) — 18 Frosted Hero Templates.
 
-Inspired by luxury print & digital publications (Monocle, The Economist,
-NYT Magazine, Vogue, Financial Times) for "Indonesia di Armenia" / @ArmeniaUpdateID:
-- 18 distinct templates = 6 centered/wide editorial compositions x 3 curated
-  light-paper luxury editions (Archival Ivory, Alabaster Gallery, Warm Champagne),
-  paired with 8 rotating faded Armenian landmark backdrops.
-- Every news photo is displayed CENTERED in natural wide proportions (16:9/3:2)
-  with upper-center face-safe framing — never squeezed into awkward narrow boxes.
-- Playfair Display (Bold + Bold Italic) headlines paired with Montserrat metadata/body.
-- 4x-supersampled crisp geometric vector icons (globe, calendar, Telegram plane, spark).
+Signature design system for "Indonesia di Armenia" / @ArmeniaUpdateID:
+- Built around the Overlapping Hero Photo + Frosted Glass Editorial Sheet
+  aesthetic: full-bleed centered news photo at top (face-safe upper-center
+  crop), clearly visible translucent Armenian landmark backdrop across the
+  lower canvas, and a frosted ivory/alabaster/champagne editorial card so the
+  Armenia scenery softly breathes through while text stays razor-sharp.
+- 18 distinct templates = 6 refined variations of the signature hero-sheet
+  architecture x 3 curated luxury light-paper editions (Archival Ivory,
+  Alabaster Gallery, Warm Champagne) + 8 rotating Armenian landmarks.
+- Playfair Display (Bold + Bold Italic) headlines paired with Montserrat body.
+- 4x-supersampled crisp geometric vector icons (globe, calendar, Telegram, spark).
 - Auto-fitted headlines (zero mid-word truncation) and whole-sentence summaries.
-- Executive WNI relevance briefing card ("KENAPA PENTING UNTUK WNI DI ARMENIA").
 """
 
 from __future__ import annotations
@@ -66,15 +67,15 @@ class _Edition:
 
 
 _EDITIONS: tuple[_Edition, ...] = (
-    # Edition 0: Archival Ivory & Midnight Navy (classic luxury magazine)
+    # Edition 0: Archival Ivory & Midnight Navy
     _Edition(
         name="ivory_midnight",
         paper=(248, 246, 241),
-        card_bg=(253, 252, 249),
+        card_bg=(254, 253, 250),
         rule=(214, 207, 194),
         ink=(12, 26, 52),
-        body=(52, 60, 74),
-        muted=(114, 120, 132),
+        body=(40, 48, 62),
+        muted=(96, 102, 114),
         wni_top=(12, 26, 52),
         wni_bot=(20, 41, 79),
         wni_rule=(46, 66, 104),
@@ -84,17 +85,17 @@ _EDITIONS: tuple[_Edition, ...] = (
         footer_bg=(9, 20, 42),
         accents=(CRIMSON, AMBER, SAPPHIRE),
     ),
-    # Edition 1: Crisp Alabaster Gallery & Light Print Folio (airy modern Swiss)
+    # Edition 1: Crisp Alabaster Gallery & Light Frosted Folio
     _Edition(
         name="alabaster_gallery",
         paper=(250, 251, 253),
         card_bg=(255, 255, 255),
-        rule=(216, 222, 232),
+        rule=(210, 218, 228),
         ink=(15, 28, 54),
-        body=(54, 64, 80),
-        muted=(110, 120, 136),
-        wni_top=(18, 36, 68),
-        wni_bot=(26, 50, 92),
+        body=(42, 52, 68),
+        muted=(92, 102, 118),
+        wni_top=(16, 34, 66),
+        wni_bot=(24, 48, 88),
         wni_rule=(54, 78, 118),
         wni_text=(240, 244, 250),
         wni_bar=(214, 174, 92),
@@ -102,22 +103,22 @@ _EDITIONS: tuple[_Edition, ...] = (
         footer_bg=(15, 28, 54),
         accents=(SAPPHIRE, CRIMSON, TEAL_DEEP),
     ),
-    # Edition 2: Warm Champagne & Obsidian Editorial (Financial Times / Vogue mood)
+    # Edition 2: Warm Champagne & Obsidian Editorial
     _Edition(
         name="champagne_obsidian",
         paper=(245, 240, 232),
-        card_bg=(252, 249, 244),
-        rule=(208, 197, 180),
-        ink=(22, 24, 30),
-        body=(58, 56, 54),
-        muted=(120, 112, 102),
-        wni_top=(22, 25, 34),
-        wni_bot=(34, 38, 50),
+        card_bg=(253, 250, 245),
+        rule=(206, 195, 178),
+        ink=(20, 22, 28),
+        body=(46, 44, 42),
+        muted=(104, 96, 88),
+        wni_top=(20, 23, 32),
+        wni_bot=(32, 36, 48),
         wni_rule=(68, 70, 82),
         wni_text=(242, 239, 233),
         wni_bar=GOLD,
         footer_light=False,
-        footer_bg=(18, 20, 28),
+        footer_bg=(16, 18, 26),
         accents=(BURGUNDY, AMBER, TEAL_DEEP),
     ),
 )
@@ -278,9 +279,9 @@ def _paper_grain() -> object:
         for x in range(gw):
             v = rng.randint(0, 255)
             if v > 215:
-                px[x, y] = (140, 128, 108, 11)
+                px[x, y] = (140, 128, 108, 10)
             elif v < 40:
-                px[x, y] = (255, 255, 255, 9)
+                px[x, y] = (255, 255, 255, 8)
     _grain_cache = grain.resize((POSTER_WIDTH, POSTER_HEIGHT), Image.BILINEAR)
     return _grain_cache
 
@@ -340,116 +341,92 @@ def _harmonize_photo(img: object) -> object:
 
     out = img.convert("RGB")  # type: ignore[attr-defined]
     out = ImageEnhance.Contrast(out).enhance(1.05)
-    out = ImageEnhance.Color(out).enhance(0.95)
+    out = ImageEnhance.Color(out).enhance(0.96)
     return out
 
 
-def _paste_seamless_hero(
+def _paste_hero_photo(
     canvas: object,
     img: object,
     height: int,
+    *,
     centering: tuple[float, float] = (0.5, 0.25),
-    fade_bottom: bool = True,
+    fade_bottom: bool = False,
+    inset: int = 0,
+    radius: int = 0,
+    top_y: int = 5,
 ) -> None:
-    from PIL import Image, ImageDraw, ImageOps
+    """Centered wide hero photo (full-bleed or subtly inset) with top scrim for logo legibility."""
+    from PIL import Image, ImageDraw, ImageFilter, ImageOps
 
+    w = POSTER_WIDTH - 2 * inset
     fitted = ImageOps.fit(
         _harmonize_photo(img),
-        (POSTER_WIDTH, height),
+        (w, height),
         method=Image.LANCZOS,
         centering=centering,
     ).convert("RGBA")
 
-    # Subtle dark top scrim so floating masthead stays crisp
-    scrim = Image.new("RGBA", (POSTER_WIDTH, height), (0, 0, 0, 0))
+    # Gentle top gradient scrim so floating logo/masthead pops cleanly
+    scrim = Image.new("RGBA", (w, height), (0, 0, 0, 0))
     sd = ImageDraw.Draw(scrim)
-    top_h = int(height * 0.34)
+    top_h = int(height * 0.36)
     for yy in range(top_h):
         t = 1.0 - (yy / max(1, top_h - 1))
-        sd.line((0, yy, POSTER_WIDTH, yy), fill=(9, 18, 36, int(130 * (t ** 1.5))))
+        sd.line((0, yy, w, yy), fill=(9, 18, 36, int(135 * (t ** 1.5))))
     fitted = Image.alpha_composite(fitted, scrim)
 
-    mask = Image.new("L", (POSTER_WIDTH, height), 255)
+    if inset > 0 and radius > 0:
+        sh = Image.new("RGBA", canvas.size, (0, 0, 0, 0))  # type: ignore[attr-defined]
+        sh.paste(Image.new("RGBA", (w, height), (10, 20, 42, 55)), (inset, top_y + 10), _rounded_mask((w, height), radius))
+        canvas.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))  # type: ignore[attr-defined]
+        canvas.paste(fitted, (inset, top_y), _rounded_mask((w, height), radius))  # type: ignore[attr-defined]
+        ImageDraw.Draw(canvas).rounded_rectangle(  # type: ignore[arg-type]
+            (inset, top_y, inset + w, top_y + height), radius=radius, outline=GOLD_SOFT, width=2
+        )
+        return
+
+    mask = Image.new("L", (w, height), 255)
     if fade_bottom:
         fade_start = int(height * 0.62)
         md = ImageDraw.Draw(mask)
         span = max(1, height - fade_start)
         for yy in range(fade_start, height):
             t = (yy - fade_start) / span
-            md.line((0, yy, POSTER_WIDTH, yy), fill=int(255 * ((1.0 - t) ** 1.6)))
+            md.line((0, yy, w, yy), fill=int(255 * ((1.0 - t) ** 1.5)))
+    canvas.paste(fitted, (inset, top_y), mask)  # type: ignore[attr-defined]
 
-    canvas.paste(fitted, (0, 5), mask)  # type: ignore[attr-defined]
 
-
-def _paste_gallery_photo(
+def _paste_frosted_sheet(
     canvas: object,
-    img: object,
     box: tuple[int, int, int, int],
     ed: _Edition,
-    radius: int = 16,
-    caption: str = "",
-    centering: tuple[float, float] = (0.5, 0.26),
+    radius: int = 24,
+    alpha: int = 212,
 ) -> None:
-    from PIL import Image, ImageDraw, ImageFilter, ImageOps
+    """Translucent frosted-glass editorial card so the Armenia landmark breathes through clearly."""
+    from PIL import Image, ImageDraw, ImageFilter
 
     x0, y0, x1, y1 = box
     w, h = x1 - x0, y1 - y0
+    mask = _rounded_mask((w, h), radius)
 
-    for dy, blur, alpha in ((8, 12, 48), (20, 26, 32)):
-        sh = Image.new("RGBA", canvas.size, (0, 0, 0, 0))  # type: ignore[attr-defined]
-        layer = Image.new("RGBA", (w, h), (12, 22, 42, alpha))
-        sh.paste(layer, (x0, y0 + dy), _rounded_mask((w, h), radius))
-        canvas.alpha_composite(sh.filter(ImageFilter.GaussianBlur(blur)))  # type: ignore[attr-defined]
+    # Ambient drop shadow
+    sh = Image.new("RGBA", canvas.size, (0, 0, 0, 0))  # type: ignore[attr-defined]
+    sh.paste(Image.new("RGBA", (w, h), (10, 20, 42, 68)), (x0, y0 + 12), mask)
+    canvas.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))  # type: ignore[attr-defined]
 
-    mat = 7
-    frame = Image.new("RGBA", (w + 2 * mat, h + 2 * mat), ed.card_bg + (255,))
-    canvas.paste(frame, (x0 - mat, y0 - mat), _rounded_mask(frame.size, radius + mat))  # type: ignore[attr-defined]
-    fd = ImageDraw.Draw(canvas)  # type: ignore[arg-type]
-    fd.rounded_rectangle(
-        (x0 - mat, y0 - mat, x1 + mat, y1 + mat),
-        radius=radius + mat,
-        outline=GOLD_SOFT,
-        width=2,
+    # Frosted glass backdrop: gently blur the Armenia landmark behind the card + blend translucent paper tint
+    region = canvas.crop((x0, y0, x1, y1)).convert("RGBA")  # type: ignore[attr-defined]
+    blurred = region.filter(ImageFilter.GaussianBlur(6))
+    tint = Image.new("RGBA", (w, h), ed.card_bg + (alpha,))
+    frosted = Image.alpha_composite(blurred, tint)
+    canvas.paste(frosted, (x0, y0), mask)  # type: ignore[attr-defined]
+
+    # Crisp gold border hairline
+    ImageDraw.Draw(canvas).rounded_rectangle(  # type: ignore[arg-type]
+        (x0, y0, x1, y1), radius=radius, outline=GOLD_SOFT, width=2
     )
-
-    fitted = ImageOps.fit(
-        _harmonize_photo(img), (w, h), method=Image.LANCZOS, centering=centering
-    )
-    canvas.paste(fitted, (x0, y0), _rounded_mask((w, h), radius))  # type: ignore[attr-defined]
-
-    if caption:
-        cf = _font("Medium", 14)
-        cw = fd.textlength(caption, font=cf)
-        fd.text((int(x0 + (w - cw) / 2), y1 + mat + 8), caption, font=cf, fill=ed.muted)
-
-
-def _paste_cinema_strip(
-    canvas: object,
-    img: object,
-    y0: int,
-    height: int,
-    ed: _Edition,
-    caption: str = "",
-) -> int:
-    """Edge-to-edge full-width cinematic photo strip framed by crisp gold hairlines."""
-    from PIL import Image, ImageDraw, ImageOps
-
-    fitted = ImageOps.fit(
-        _harmonize_photo(img),
-        (POSTER_WIDTH, height),
-        method=Image.LANCZOS,
-        centering=(0.5, 0.26),
-    )
-    canvas.paste(fitted, (0, y0))  # type: ignore[attr-defined]
-    d = ImageDraw.Draw(canvas)  # type: ignore[arg-type]
-    d.line((0, y0, POSTER_WIDTH, y0), fill=GOLD, width=3)
-    d.line((0, y0 + height, POSTER_WIDTH, y0 + height), fill=GOLD, width=3)
-    if caption:
-        cf = _font("Medium", 14)
-        cw = d.textlength(caption, font=cf)
-        d.text((int((POSTER_WIDTH - cw) / 2), y0 + height + 10), caption, font=cf, fill=ed.muted)
-        return y0 + height + 34
-    return y0 + height + 18
 
 
 def _load_background(index: int) -> object | None:
@@ -469,47 +446,40 @@ def _load_background(index: int) -> object | None:
         return None
 
 
-def _base_canvas(
+def _base_canvas_with_armenia(
     bg: object | None,
     ed: _Edition,
-    region: tuple[int, int, int, int],
-    strength: float,
-    direction: str,
     colors: Sequence[tuple[int, int, int]],
+    *,
+    strength: float = 0.44,
+    top_y: int = 380,
 ) -> object:
+    """Warm paper canvas with a CLEARLY visible yet tasteful Armenia landmark across the lower canvas."""
     from PIL import Image, ImageDraw, ImageOps
 
     canvas = Image.new("RGBA", (POSTER_WIDTH, POSTER_HEIGHT), ed.paper + (255,))
     if bg is not None and strength > 0:
-        x0, y0, x1, y1 = region
-        w, h = x1 - x0, y1 - y0
-        photo = ImageOps.fit(bg, (w, h), method=Image.LANCZOS, centering=(0.5, 0.36))
+        h = POSTER_HEIGHT - top_y
+        photo = ImageOps.fit(bg, (POSTER_WIDTH, h), method=Image.LANCZOS, centering=(0.5, 0.35))
+        # Preserve rich recognizable Armenia colors (75% color) blended cleanly with light paper
         gray = ImageOps.grayscale(photo).convert("RGB")
-        photo = Image.blend(gray, photo, 0.48)
-        veil = Image.new("RGB", (w, h), ed.paper)
+        photo = Image.blend(gray, photo, 0.78)
+        veil = Image.new("RGB", (POSTER_WIDTH, h), ed.paper)
         photo = Image.blend(veil, photo, strength)
 
-        grad = Image.new("L", (w, h), 0)
-        px = grad.load()
-        for yy in range(h):
-            ty = yy / max(1, h - 1)
-            bottom_fade = min(1.0, max(0.0, (1.0 - ty) / 0.42))
-            for xx in range(0, w, 4):
-                tx = xx / max(1, w - 1)
-                if direction == "left":
-                    v = min(1.0, max(0.0, (tx - 0.12) / 0.55)) * bottom_fade
-                elif direction == "down":
-                    v = min(1.0, max(0.0, (0.90 - ty) / 0.68))
-                else:
-                    v = min(1.0, max(0.0, (tx - 0.14) / 0.56)) * min(1.0, max(0.0, (0.90 - ty) / 0.60))
-                a = int(255 * v)
-                for k in range(4):
-                    if xx + k < w:
-                        px[xx + k, yy] = a
-        canvas.paste(photo, (x0, y0), grad)
+        # Gentle fade only at very top edge (so it meets the hero smoothly) and keep strong across lower half
+        mask = Image.new("L", (POSTER_WIDTH, h), 255)
+        if top_y > 0:
+            md = ImageDraw.Draw(mask)
+            fade_h = min(140, h // 4)
+            for yy in range(fade_h):
+                a = int(255 * (yy / max(1, fade_h - 1)))
+                md.line((0, yy, POSTER_WIDTH, yy), fill=a)
+        canvas.paste(photo, (0, top_y), mask)
 
     canvas.alpha_composite(_paper_grain())
 
+    # 5px tricolor top ribbon
     d = ImageDraw.Draw(canvas)
     seg = POSTER_WIDTH // len(colors)
     for i, c in enumerate(colors):
@@ -529,7 +499,7 @@ def _draw_logo(canvas: object, cx: int, cy: int, size: int) -> None:
     sh = Image.new("RGBA", canvas.size, (0, 0, 0, 0))  # type: ignore[attr-defined]
     ImageDraw.Draw(sh).ellipse(
         (cx - size // 2, cy - size // 2 + 8, cx + size // 2, cy + size // 2 + 8),
-        fill=(12, 22, 42, 75),
+        fill=(12, 22, 42, 85),
     )
     canvas.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)))  # type: ignore[attr-defined]
     canvas.alpha_composite(logo, (cx - size // 2, cy - size // 2))  # type: ignore[attr-defined]
@@ -622,7 +592,7 @@ def _draw_body(
     max_h: int,
     text: str,
     ed: _Edition,
-    size: int = 23,
+    size: int = 22,
     centered: bool = False,
 ) -> int:
     if not text:
@@ -642,9 +612,9 @@ def _draw_body(
 def _wni_box_metrics(draw: object, text: str, width: int) -> tuple[int, object, list[str], int]:
     inner_w = width - 146
     font, lines, lh, _ = _fit_text(
-        draw, text, "Medium", inner_w, 4 * 34, (23, 22, 21, 20, 19), line_gap=1.42
+        draw, text, "Medium", inner_w, 4 * 34, (22, 21, 20, 19, 18), line_gap=1.42
     )
-    return 86 + lh * len(lines) + 26, font, lines, lh
+    return 84 + lh * len(lines) + 26, font, lines, lh
 
 
 def _draw_wni_card(
@@ -656,31 +626,32 @@ def _draw_wni_card(
     radius = 20
 
     sh = Image.new("RGBA", canvas.size, (0, 0, 0, 0))  # type: ignore[attr-defined]
-    sh.paste(Image.new("RGBA", (width, h), (9, 20, 42, 66)), (x, y + 12), _rounded_mask((width, h), radius))
+    sh.paste(Image.new("RGBA", (width, h), (9, 20, 42, 74)), (x, y + 12), _rounded_mask((width, h), radius))
     canvas.alpha_composite(sh.filter(ImageFilter.GaussianBlur(16)))  # type: ignore[attr-defined]
 
-    card = Image.new("RGBA", (width, h), ed.wni_top + (255,))
+    # Rich translucent deep navy/obsidian gradient (94% opaque so it feels anchored yet cohesive)
+    card = Image.new("RGBA", (width, h), ed.wni_top + (242,))
     cd = ImageDraw.Draw(card)
     for yy in range(h):
         t = yy / max(1, h - 1)
         r = int(ed.wni_top[0] + (ed.wni_bot[0] - ed.wni_top[0]) * t)
         g = int(ed.wni_top[1] + (ed.wni_bot[1] - ed.wni_top[1]) * t)
         b = int(ed.wni_top[2] + (ed.wni_bot[2] - ed.wni_top[2]) * t)
-        cd.line((0, yy, width, yy), fill=(r, g, b, 255))
+        cd.line((0, yy, width, yy), fill=(r, g, b, 242))
 
     cd.rectangle((0, 0, 7, h), fill=ed.wni_bar + (255,))
     canvas.paste(card, (x, y), _rounded_mask((width, h), radius))  # type: ignore[attr-defined]
     draw.rounded_rectangle((x, y, x + width, y + h), radius=radius, outline=ed.wni_rule, width=1)  # type: ignore[attr-defined]
 
-    icx, icy = x + 64, y + 58
-    draw.ellipse((icx - 28, icy - 28, icx + 28, icy + 28), fill=ed.wni_bot, outline=ed.wni_bar, width=2)  # type: ignore[attr-defined]
-    canvas.alpha_composite(_make_icon("spark", 32, GOLD_SOFT), (icx - 16, icy - 16))  # type: ignore[attr-defined]
+    icx, icy = x + 64, y + 56
+    draw.ellipse((icx - 27, icy - 27, icx + 27, icy + 27), fill=ed.wni_bot, outline=ed.wni_bar, width=2)  # type: ignore[attr-defined]
+    canvas.alpha_composite(_make_icon("spark", 30, GOLD_SOFT), (icx - 15, icy - 15))  # type: ignore[attr-defined]
 
     tx = x + 114
-    _spaced(draw, (tx, y + 27), "KENAPA PENTING UNTUK WNI DI ARMENIA", _font("SemiBold", 15), GOLD_SOFT, 2)
-    draw.line((tx, y + 56, x + width - 32, y + 56), fill=ed.wni_rule, width=1)  # type: ignore[attr-defined]
+    _spaced(draw, (tx, y + 26), "KENAPA PENTING UNTUK WNI DI ARMENIA", _font("SemiBold", 15), GOLD_SOFT, 2)
+    draw.line((tx, y + 54, x + width - 32, y + 54), fill=ed.wni_rule, width=1)  # type: ignore[attr-defined]
     for i, line in enumerate(lines):
-        draw.text((tx, y + 70 + i * lh), line, font=font, fill=ed.wni_text)  # type: ignore[attr-defined]
+        draw.text((tx, y + 68 + i * lh), line, font=font, fill=ed.wni_text)  # type: ignore[attr-defined]
     return y + h
 
 
@@ -692,21 +663,25 @@ def _draw_footer(
     city: str,
     brand: str,
     ed: _Edition,
-    light_override: bool | None = None,
 ) -> None:
-    light = ed.footer_light if light_override is None else light_override
+    from PIL import Image
+
+    light = ed.footer_light
     y0 = POSTER_HEIGHT - 104
-    x0, x1 = 52, POSTER_WIDTH - 52
+    x0, x1 = 44, POSTER_WIDTH - 44
 
     if light:
-        draw.line((x0, y0, x1, y0), fill=ed.rule, width=2)  # type: ignore[attr-defined]
-        draw.line((x0, y0 + 4, x1, y0 + 4), fill=GOLD_SOFT, width=1)  # type: ignore[attr-defined]
-        bg_icon_ring = ed.card_bg
+        # Frosted white pill footer so Armenia background stays visible around it AND text stays razor sharp
+        fw, fh = x1 - x0, 78
+        bar = Image.new("RGBA", (fw, fh), ed.card_bg + (225,))
+        canvas.paste(bar, (x0, y0 - 2), _rounded_mask((fw, fh), 18))  # type: ignore[attr-defined]
+        draw.rounded_rectangle((x0, y0 - 2, x1, y0 - 2 + fh), radius=18, outline=GOLD_SOFT, width=1)  # type: ignore[attr-defined]
+        bg_icon_ring = ed.paper
         icon_col, top_col, bot_col, div_col = ed.ink, ed.muted, ed.ink, ed.rule
-        cy_off = 48
+        cy_off = 37
     else:
-        draw.rounded_rectangle((x0 - 12, y0 - 4, x1 + 12, POSTER_HEIGHT - 26), radius=18, fill=ed.footer_bg)  # type: ignore[attr-defined]
-        draw.line((x0 + 8, y0 - 4, x1 - 8, y0 - 4), fill=GOLD, width=2)  # type: ignore[attr-defined]
+        draw.rounded_rectangle((x0, y0 - 4, x1, POSTER_HEIGHT - 26), radius=18, fill=ed.footer_bg)  # type: ignore[attr-defined]
+        draw.line((x0 + 18, y0 - 4, x1 - 18, y0 - 4), fill=GOLD, width=2)  # type: ignore[attr-defined]
         bg_icon_ring = ed.wni_bot
         icon_col, top_col, bot_col, div_col = GOLD_SOFT, (152, 165, 190), WHITE, ed.wni_rule
         cy_off = 38
@@ -716,16 +691,17 @@ def _draw_footer(
         ("calendar", date_label, city),
         ("telegram", "TELEGRAM CHANNEL", brand),
     ]
-    col_w = (x1 - x0) // 3
+    inner_x0, inner_x1 = x0 + 14, x1 - 14
+    col_w = (inner_x1 - inner_x0) // 3
     small = _font("SemiBold", 13)
     for i, (kind, top, bottom) in enumerate(cols):
-        cx = x0 + i * col_w
-        icx, icy = cx + 28, y0 + cy_off
+        cx = inner_x0 + i * col_w
+        icx, icy = cx + 26, y0 + cy_off
         draw.ellipse((icx - 20, icy - 20, icx + 20, icy + 20), fill=bg_icon_ring, outline=GOLD_SOFT if not light else ed.rule, width=1)  # type: ignore[attr-defined]
         canvas.alpha_composite(_make_icon(kind, 24, icon_col), (icx - 12, icy - 12))  # type: ignore[attr-defined]
 
-        tx = cx + 60
-        avail = col_w - 72
+        tx = cx + 56
+        avail = col_w - 66
         bfont = _fit_text(draw, bottom, "SemiBold", avail, 28, (19, 17, 16, 14, 13))[0]
         draw.text((tx, icy - 18), top, font=small, fill=top_col)  # type: ignore[attr-defined]
         btxt = bottom
@@ -734,26 +710,6 @@ def _draw_footer(
         draw.text((tx, icy + 1), btxt, font=bfont, fill=bot_col)  # type: ignore[attr-defined]
         if i > 0:
             draw.line((cx - 8, icy - 18, cx - 8, icy + 20), fill=div_col, width=1)  # type: ignore[attr-defined]
-
-
-def _draw_masthead_bar(
-    canvas: object, draw: object, margin: int, date_txt: str, city: str, ed: _Edition, logo_right: bool = False
-) -> int:
-    W = POSTER_WIDTH
-    bar_y = 28
-    logo_size = 104
-    if logo_right:
-        _draw_logo(canvas, W - margin - logo_size // 2, bar_y + logo_size // 2, logo_size)
-        _spaced(draw, (margin, bar_y + 20), "INDONESIA DI ARMENIA", _font("ExtraBold", 21), ed.ink, 4)
-        _spaced(draw, (margin, bar_y + 54), f"EDISI {date_txt}  •  {city.upper()}", _font("SemiBold", 12), ed.muted, 2)
-    else:
-        _draw_logo(canvas, margin + logo_size // 2, bar_y + logo_size // 2, logo_size)
-        _spaced(draw, (margin + logo_size + 22, bar_y + 20), "INDONESIA DI ARMENIA", _font("ExtraBold", 21), ed.ink, 4)
-        _spaced(draw, (margin + logo_size + 22, bar_y + 53), "BERITA  •  UPDATE  •  TERPERCAYA", _font("SemiBold", 12), ed.muted, 3)
-        _spaced(draw, (W - margin, bar_y + 38), date_txt, _font("SemiBold", 14), GOLD, 2, anchor="right")
-    rule_y = bar_y + logo_size + 16
-    draw.line((margin, rule_y, W - margin, rule_y), fill=ed.rule, width=1)  # type: ignore[attr-defined]
-    return rule_y
 
 
 def _open_image(data: bytes | None) -> object | None:
@@ -785,7 +741,7 @@ def generate_news_poster(
     variant_key: str | None = None,
     layout: int | None = None,
 ) -> bytes | None:
-    """Render an elite editorial poster PNG (18 templates); returns None if Pillow is unavailable."""
+    """Render an elite frosted-sheet editorial poster PNG (18 templates)."""
     try:
         from PIL import Image, ImageDraw  # noqa: F401
     except Exception:
@@ -822,7 +778,7 @@ def _render(
     variant_key: str | None,
     layout: int | None,
 ) -> bytes:
-    from PIL import Image, ImageDraw, ImageFilter
+    from PIL import ImageDraw
 
     headline = _clean(headline) or "Update Berita"
     excerpt = _clean(excerpt)
@@ -837,7 +793,7 @@ def _render(
     lay = template_id % NUM_LAYOUTS
     ed = _EDITIONS[(template_id // NUM_LAYOUTS) % NUM_EDITIONS]
     if photo is None:
-        lay = 5  # Broadsheet / Executive Frame handles no-photo gracefully
+        lay = 5
 
     accent = CRIMSON if is_id else ed.accents[(seed // 19) % len(ed.accents)]
     bg = _load_background(seed // 29)
@@ -845,182 +801,131 @@ def _render(
     date_txt = (date_label or datetime.now(timezone.utc).strftime("%d %b %Y")).upper()
     city = "Jakarta, Indonesia" if is_id else "Yerevan, Armenia"
     colors = (CRIMSON, ed.rule, CRIMSON) if is_id else (CRIMSON, ed.ink, GOLD)
-    photo_caption = f"Foto: {source} / Arsip" if source else ""
 
-    margin = 58
+    margin = 44
     W = POSTER_WIDTH
-    footer_top = POSTER_HEIGHT - 122
+    footer_top = POSTER_HEIGHT - 120
+
+    # Clearly visible translucent Armenia landmark across lower canvas (or full canvas if no photo)
+    bg_top = 0 if photo is None else 420
+    canvas = _base_canvas_with_armenia(bg, ed, colors, strength=0.46 if photo is not None else 0.42, top_y=bg_top)
+    draw = ImageDraw.Draw(canvas)
+
+    box_h = _wni_box_metrics(draw, relevance, W - 2 * margin)[0] if relevance else 0
+    wni_y = footer_top - 18 - box_h
 
     if lay == 0:
-        # TEMPLATE GROUP 1: Seamless Cinematic Hero — full-bleed photo melting into paper.
-        canvas = _base_canvas(bg, ed, (0, 500, W, POSTER_HEIGHT), 0.14, "left", colors)
-        _paste_seamless_hero(canvas, photo, height=520, centering=(0.5, 0.25), fade_bottom=True)
-        draw = ImageDraw.Draw(canvas)
-        _draw_logo(canvas, margin + 52, 76, 104)
-        _spaced(draw, (margin + 120, 52), "INDONESIA DI ARMENIA", _font("ExtraBold", 19), WHITE, 4)
-        _spaced(draw, (margin + 120, 82), f"{date_txt}  •  {city.upper()}", _font("SemiBold", 12), (226, 232, 242), 2)
+        # VARIATION 1 (Signature Classic): Full-bleed hero + centered logo + frosted sheet with top gold bar.
+        _paste_hero_photo(canvas, photo, height=530, centering=(0.5, 0.24))
+        _draw_logo(canvas, W // 2, 82, 118)
 
-        y = 500
-        y = _draw_kicker(draw, margin, y, label, accent, centered=True) + 8
-        y = _draw_serif_headline(draw, margin, y, W - 2 * margin, 220, headline, ed, accent, range(54, 30, -2), centered=True) + 18
-        _draw_ornament_rule(draw, margin + 100, y, W - 2 * (margin + 100), ed, accent, centered=True)
-        y += 24
-
-        box_h = _wni_box_metrics(draw, relevance, W - 2 * margin)[0] if relevance else 0
-        _draw_body(draw, margin + 16, y, W - 2 * (margin + 16), (footer_top - 22 - box_h - 24) - y, excerpt, ed, size=23, centered=True)
-        if relevance:
-            _draw_wni_card(canvas, draw, margin, footer_top - 22 - box_h, W - 2 * margin, relevance, ed)
-        _draw_footer(canvas, draw, source, date_txt, city, brand, ed)
-
-    elif lay == 1:
-        # TEMPLATE GROUP 2: The Monocle Gallery — masthead bar + wide centered 16:9 gallery frame.
-        canvas = _base_canvas(bg, ed, (0, 0, W, 640), 0.24, "down", colors)
-        draw = ImageDraw.Draw(canvas)
-        y = _draw_masthead_bar(canvas, draw, margin, date_txt, city, ed, logo_right=False) + 24
-
-        _paste_gallery_photo(canvas, photo, (margin, y, W - margin, y + 370), ed, radius=16, caption=photo_caption)
-        y += 412
-
-        y = _draw_kicker(draw, margin, y, label, accent) + 6
-        y = _draw_serif_headline(draw, margin, y, W - 2 * margin, 200, headline, ed, accent, range(52, 30, -2)) + 16
-        _draw_ornament_rule(draw, margin, y, W - 2 * margin, ed, accent)
-        y += 22
-
-        box_h = _wni_box_metrics(draw, relevance, W - 2 * margin)[0] if relevance else 0
-        _draw_body(draw, margin, y, W - 2 * margin, (footer_top - 22 - box_h - 22) - y, excerpt, ed, size=23)
-        if relevance:
-            _draw_wni_card(canvas, draw, margin, footer_top - 22 - box_h, W - 2 * margin, relevance, ed)
-        _draw_footer(canvas, draw, source, date_txt, city, brand, ed)
-
-    elif lay == 2:
-        # TEMPLATE GROUP 3: The Editorial Sandwich — emblem & headline TOP + wide photo MIDDLE.
-        canvas = _base_canvas(bg, ed, (0, 0, W, 560), 0.22, "both", colors)
-        draw = ImageDraw.Draw(canvas)
-        _draw_logo(canvas, W // 2, 78, 118)
-        _spaced(draw, (W // 2, 148), "INDONESIA DI ARMENIA  •  BERITA TERPERCAYA", _font("SemiBold", 13), ed.ink, 3, anchor="center")
-        draw.line((margin, 178, W - margin, 178), fill=ed.rule, width=1)
-        draw.line((margin, 183, W - margin, 183), fill=GOLD_SOFT, width=1)
-
-        y = 202
-        y = _draw_kicker(draw, margin, y, label, accent, centered=True) + 6
-        y = _draw_serif_headline(draw, margin, y, W - 2 * margin, 195, headline, ed, accent, range(52, 30, -2), centered=True) + 22
-
-        photo_h = 335
-        _paste_gallery_photo(canvas, photo, (margin + 18, y, W - margin - 18, y + photo_h), ed, radius=16, caption=photo_caption)
-        y += photo_h + 42
-
-        box_h = _wni_box_metrics(draw, relevance, W - 2 * margin)[0] if relevance else 0
-        wni_y = footer_top - 22 - box_h
-        _draw_body(draw, margin + 12, y, W - 2 * (margin + 12), wni_y - y - 20, excerpt, ed, size=22, centered=True)
-        if relevance:
-            _draw_wni_card(canvas, draw, margin, wni_y, W - 2 * margin, relevance, ed)
-        _draw_footer(canvas, draw, source, date_txt, city, brand, ed)
-
-    elif lay == 3:
-        # TEMPLATE GROUP 4: The Overlapping Magazine Sheet — full-bleed top photo + floating rounded editorial sheet.
-        canvas = _base_canvas(bg, ed, (0, 520, W, POSTER_HEIGHT), 0.14, "left", colors)
-        _paste_seamless_hero(canvas, photo, height=530, centering=(0.5, 0.24), fade_bottom=False)
-        draw = ImageDraw.Draw(canvas)
-        _draw_logo(canvas, W // 2, 82, 116)
-
-        # Elevated floating editorial sheet overlapping upward over the photo
-        box_h = _wni_box_metrics(draw, relevance, W - 2 * margin)[0] if relevance else 0
-        sheet_top = 455
-        sheet_bot = footer_top - 22 - box_h - 22
-        sx0, sx1 = 44, W - 44
-        sw, sh_h = sx1 - sx0, sheet_bot - sheet_top
-        sh = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-        sh.paste(Image.new("RGBA", (sw, sh_h), (10, 20, 42, 65)), (sx0, sheet_top + 10), _rounded_mask((sw, sh_h), 24))
-        canvas.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)))
-        sheet = Image.new("RGBA", (sw, sh_h), ed.card_bg + (255,))
-        canvas.paste(sheet, (sx0, sheet_top), _rounded_mask((sw, sh_h), 24))
-        draw.rounded_rectangle((sx0, sheet_top, sx1, sheet_bot), radius=24, outline=GOLD_SOFT, width=2)
-        # Centered gold accent bar at top of sheet
+        sheet_top, sheet_bot = 452, wni_y - 20
+        _paste_frosted_sheet(canvas, (margin, sheet_top, W - margin, sheet_bot), ed, radius=24, alpha=210)
         draw.rounded_rectangle((W // 2 - 54, sheet_top + 14, W // 2 + 54, sheet_top + 19), radius=3, fill=GOLD)
 
-        pad_x = sx0 + 40
-        pad_w = sw - 80
-        y = sheet_top + 38
-        y = _draw_kicker(draw, pad_x, y, label, accent) + 8
-        y = _draw_serif_headline(draw, pad_x, y, pad_w, 200, headline, ed, accent, range(50, 28, -2)) + 16
-        _draw_ornament_rule(draw, pad_x, y, pad_w, ed, accent)
+        px, pw = margin + 40, (W - 2 * margin) - 80
+        y = _draw_kicker(draw, px, sheet_top + 38, label, accent) + 8
+        y = _draw_serif_headline(draw, px, y, pw, 200, headline, ed, accent, range(52, 28, -2)) + 16
+        _draw_ornament_rule(draw, px, y, pw, ed, accent)
         y += 20
-        _draw_body(draw, pad_x, y, pad_w, sheet_bot - y - 20, excerpt, ed, size=22)
+        _draw_body(draw, px, y, pw, sheet_bot - y - 18, excerpt, ed, size=22)
 
-        if relevance:
-            _draw_wni_card(canvas, draw, margin, footer_top - 22 - box_h, W - 2 * margin, relevance, ed)
-        _draw_footer(canvas, draw, source, date_txt, city, brand, ed)
+    elif lay == 1:
+        # VARIATION 2 (Left Masthead + Vertical Gold Accent): Full-bleed hero + top-left emblem & nameplate.
+        _paste_hero_photo(canvas, photo, height=525, centering=(0.5, 0.25))
+        _draw_logo(canvas, margin + 54, 78, 108)
+        _spaced(draw, (margin + 124, 52), "INDONESIA DI ARMENIA", _font("ExtraBold", 19), WHITE, 4)
+        _spaced(draw, (margin + 124, 82), f"{date_txt}  •  {city.upper()}", _font("SemiBold", 12), (228, 234, 244), 2)
+
+        sheet_top, sheet_bot = 450, wni_y - 20
+        _paste_frosted_sheet(canvas, (margin, sheet_top, W - margin, sheet_bot), ed, radius=24, alpha=208)
+
+        px, pw = margin + 42, (W - 2 * margin) - 84
+        hy_start = sheet_top + 36
+        y = _draw_kicker(draw, px + 22, hy_start, label, accent) + 8
+        y = _draw_serif_headline(draw, px + 22, y, pw - 22, 200, headline, ed, accent, range(50, 28, -2))
+        draw.rectangle((px, hy_start, px + 5, y), fill=GOLD)
+        y += 22
+        _draw_body(draw, px, y, pw, sheet_bot - y - 18, excerpt, ed, size=22)
+
+    elif lay == 2:
+        # VARIATION 3 (Right Masthead + Centered Editorial Sheet): Centered serif headline & diamond ornament.
+        _paste_hero_photo(canvas, photo, height=525, centering=(0.5, 0.25))
+        _draw_logo(canvas, W - margin - 54, 78, 108)
+        _spaced(draw, (margin + 6, 54), "INDONESIA DI ARMENIA", _font("ExtraBold", 19), WHITE, 4)
+        _spaced(draw, (margin + 6, 84), "BERITA  •  UPDATE  •  TERPERCAYA", _font("SemiBold", 12), (228, 234, 244), 3)
+
+        sheet_top, sheet_bot = 452, wni_y - 20
+        _paste_frosted_sheet(canvas, (margin, sheet_top, W - margin, sheet_bot), ed, radius=24, alpha=210)
+        draw.rounded_rectangle((W // 2 - 54, sheet_top + 14, W // 2 + 54, sheet_top + 19), radius=3, fill=GOLD)
+
+        px, pw = margin + 40, (W - 2 * margin) - 80
+        y = _draw_kicker(draw, px, sheet_top + 38, label, accent, centered=True) + 8
+        y = _draw_serif_headline(draw, px, y, pw, 200, headline, ed, accent, range(52, 28, -2), centered=True) + 18
+        _draw_ornament_rule(draw, px + 80, y, pw - 160, ed, accent, centered=True)
+        y += 22
+        _draw_body(draw, px + 8, y, pw - 16, sheet_bot - y - 18, excerpt, ed, size=22, centered=True)
+
+    elif lay == 3:
+        # VARIATION 4 (Seamless Photo Melt + Floating Frosted Sheet): Hero melts smoothly into Armenia landmark!
+        _paste_hero_photo(canvas, photo, height=540, centering=(0.5, 0.24), fade_bottom=True)
+        _draw_logo(canvas, W // 2, 82, 118)
+
+        sheet_top, sheet_bot = 468, wni_y - 20
+        _paste_frosted_sheet(canvas, (margin, sheet_top, W - margin, sheet_bot), ed, radius=26, alpha=206)
+        draw.rounded_rectangle((W // 2 - 48, sheet_top + 14, W // 2 + 48, sheet_top + 19), radius=3, fill=accent)
+
+        px, pw = margin + 40, (W - 2 * margin) - 80
+        y = _draw_kicker(draw, px, sheet_top + 38, label, accent) + 8
+        y = _draw_serif_headline(draw, px, y, pw, 195, headline, ed, accent, range(50, 28, -2)) + 16
+        _draw_ornament_rule(draw, px, y, pw, ed, accent)
+        y += 20
+        _draw_body(draw, px, y, pw, sheet_bot - y - 18, excerpt, ed, size=22)
 
     elif lay == 4:
-        # TEMPLATE GROUP 5: Masthead Right + Bold Headline Top + Full-Width Cinema Strip Middle.
-        canvas = _base_canvas(bg, ed, (0, 0, W, 560), 0.20, "left", colors)
-        draw = ImageDraw.Draw(canvas)
-        y = _draw_masthead_bar(canvas, draw, margin, date_txt, city, ed, logo_right=True) + 24
+        # VARIATION 5 (Framed Hero Inset + Overlapping Frosted Sheet): Gold-framed inset hero over Armenia canvas!
+        _paste_hero_photo(canvas, photo, height=485, centering=(0.5, 0.24), inset=28, radius=22, top_y=24)
+        _draw_logo(canvas, W // 2, 92, 114)
 
-        y = _draw_kicker(draw, margin, y, label, accent) + 8
-        y = _draw_serif_headline(draw, margin, y, W - 2 * margin, 210, headline, ed, accent, range(54, 30, -2)) + 24
+        sheet_top, sheet_bot = 446, wni_y - 20
+        _paste_frosted_sheet(canvas, (margin + 8, sheet_top, W - margin - 8, sheet_bot), ed, radius=24, alpha=210)
+        draw.rounded_rectangle((W // 2 - 54, sheet_top + 14, W // 2 + 54, sheet_top + 19), radius=3, fill=GOLD)
 
-        y = _paste_cinema_strip(canvas, photo, y, height=320, ed=ed, caption=photo_caption) + 6
-
-        box_h = _wni_box_metrics(draw, relevance, W - 2 * margin)[0] if relevance else 0
-        wni_y = footer_top - 22 - box_h
-        _draw_body(draw, margin, y, W - 2 * margin, wni_y - y - 20, excerpt, ed, size=23)
-        if relevance:
-            _draw_wni_card(canvas, draw, margin, wni_y, W - 2 * margin, relevance, ed)
-        _draw_footer(canvas, draw, source, date_txt, city, brand, ed)
+        px, pw = margin + 48, (W - 2 * margin) - 96
+        y = _draw_kicker(draw, px, sheet_top + 36, label, accent, centered=True) + 8
+        y = _draw_serif_headline(draw, px, y, pw, 200, headline, ed, accent, range(50, 28, -2), centered=True) + 18
+        _draw_ornament_rule(draw, px + 60, y, pw - 120, ed, accent, centered=True)
+        y += 22
+        _draw_body(draw, px, y, pw, sheet_bot - y - 18, excerpt, ed, size=22, centered=True)
 
     else:
-        # TEMPLATE GROUP 6: Executive Double-Frame Cover (with wide framed photo OR atmospheric landmark broadsheet).
-        backdrop = bg if photo is not None else bg
-        canvas = _base_canvas(backdrop, ed, (0, 0, W, 820), 0.25 if photo is None else 0.18, "down", colors)
-        draw = ImageDraw.Draw(canvas)
-
-        draw.rectangle((26, 26, W - 26, POSTER_HEIGHT - 26), outline=ed.rule, width=1)
-        draw.rectangle((34, 34, W - 34, POSTER_HEIGHT - 34), outline=GOLD_SOFT, width=1)
-
+        # VARIATION 6 (Full Armenia Landmark Backdrop + Floating Frosted Broadsheet — also used when no photo exists)
         if photo is not None:
-            _draw_logo(canvas, W // 2, 92, 114)
-            _spaced(draw, (W // 2, 160), f"INDONESIA DI ARMENIA  •  {date_txt}", _font("SemiBold", 13), ed.muted, 3, anchor="center")
-            y = 194
-            _paste_gallery_photo(canvas, photo, (margin + 14, y, W - margin - 14, y + 330), ed, radius=14, caption=photo_caption)
-            y += 374
-            # Left vertical gold editorial bar next to headline
-            bar_x = margin + 14
-            hy_start = y
-            y = _draw_kicker(draw, bar_x + 22, y, label, accent) + 6
-            y = _draw_serif_headline(draw, bar_x + 22, y, W - 2 * (margin + 14) - 24, 195, headline, ed, accent, range(50, 28, -2))
-            draw.rectangle((bar_x, hy_start, bar_x + 5, y), fill=GOLD)
-            y += 22
-
-            box_h = _wni_box_metrics(draw, relevance, W - 2 * (margin + 12))[0] if relevance else 0
-            wni_y = footer_top - 28 - box_h
-            _draw_body(draw, bar_x, y, W - 2 * bar_x, wni_y - y - 20, excerpt, ed, size=22)
-            if relevance:
-                _draw_wni_card(canvas, draw, margin + 12, wni_y, W - 2 * (margin + 12), relevance, ed)
+            _paste_hero_photo(canvas, photo, height=505, centering=(0.5, 0.25))
+            _draw_logo(canvas, margin + 54, 78, 108)
+            _spaced(draw, (W - margin - 4, 68), date_txt, _font("SemiBold", 14), GOLD_SOFT, 3, anchor="right")
+            sheet_top = 444
         else:
-            _draw_logo(canvas, W // 2, 128, 152)
-            _spaced(draw, (W // 2, 220), "INDONESIA DI ARMENIA", _font("ExtraBold", 20), ed.ink, 5, anchor="center")
-            _spaced(draw, (W // 2, 250), f"LAPORAN KHUSUS  •  {date_txt}", _font("SemiBold", 13), ed.muted, 3, anchor="center")
-            _draw_ornament_rule(draw, margin + 20, 286, W - 2 * (margin + 20), ed, accent, centered=True)
+            _draw_logo(canvas, W // 2, 122, 148)
+            _spaced(draw, (W // 2, 212), "INDONESIA DI ARMENIA", _font("ExtraBold", 21), ed.ink, 5, anchor="center")
+            _spaced(draw, (W // 2, 242), f"LAPORAN KHUSUS  •  {date_txt}", _font("SemiBold", 13), ed.ink, 3, anchor="center")
+            sheet_top = 286
 
-            kf = _font("SemiBold", 16)
-            kw = int(draw.textlength(label, font=kf)) + 3 * max(0, len(label) - 1)
-            _spaced(draw, (W // 2, 314), label, kf, accent, 3, anchor="center")
-            draw.line((W // 2 - kw // 2, 342, W // 2 + kw // 2, 342), fill=accent, width=2)
+        sheet_bot = wni_y - 22
+        _paste_frosted_sheet(canvas, (margin, sheet_top, W - margin, sheet_bot), ed, radius=24, alpha=208)
+        draw.rounded_rectangle((W // 2 - 54, sheet_top + 14, W // 2 + 54, sheet_top + 19), radius=3, fill=GOLD)
 
-            inner_x = margin + 20
-            inner_w = W - 2 * inner_x
-            y = _draw_serif_headline(draw, inner_x, 368, inner_w, 300, headline, ed, accent, range(64, 34, -2), centered=True) + 28
-            _draw_ornament_rule(draw, inner_x + 80, y, inner_w - 160, ed, accent, centered=True)
-            y += 34
+        px, pw = margin + 42, (W - 2 * margin) - 84
+        y = _draw_kicker(draw, px, sheet_top + 38, label, accent, centered=True) + 10
+        max_hh = 260 if photo is None else 200
+        y = _draw_serif_headline(draw, px, y, pw, max_hh, headline, ed, accent, range(58 if photo is None else 50, 28, -2), centered=True) + 20
+        _draw_ornament_rule(draw, px + 70, y, pw - 140, ed, accent, centered=True)
+        y += 24
+        _draw_body(draw, px + 10, y, pw - 20, sheet_bot - y - 20, excerpt, ed, size=24 if photo is None else 22, centered=True)
 
-            box_h = _wni_box_metrics(draw, relevance, W - 2 * (margin + 12))[0] if relevance else 0
-            wni_y = footer_top - 32 - box_h
-            _draw_body(draw, inner_x + 12, y, inner_w - 24, wni_y - y - 28, excerpt, ed, size=26, centered=True)
-            if relevance:
-                _draw_wni_card(canvas, draw, margin + 12, wni_y, W - 2 * (margin + 12), relevance, ed)
-
-        _draw_footer(canvas, draw, source, date_txt, city, brand, ed, light_override=True)
+    if relevance:
+        _draw_wni_card(canvas, draw, margin, wni_y, W - 2 * margin, relevance, ed)
+    _draw_footer(canvas, draw, source, date_txt, city, brand, ed)
 
     out = io.BytesIO()
     canvas.convert("RGB").save(out, format="PNG", optimize=True)
