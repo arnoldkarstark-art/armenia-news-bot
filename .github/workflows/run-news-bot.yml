@@ -2,10 +2,13 @@ name: Armenia & Indonesia News Bot
 
 on:
   schedule:
-    # Run news pipelines every 2 hours
-    - cron: "0 */2 * * *"
-    # Run Daily Digest at 13:00 UTC (17:00 Yerevan / 20:00 WIB)
-    - cron: "0 13 * * *"
+    # Prime-time Armenia (AMT / UTC+4) & Indonesia (WIB / UTC+7) updates:
+    # 09:00 AMT (12:00 WIB) & 13:00 AMT (16:00 WIB)
+    - cron: "0 5,9 * * *"
+    # 17:30 AMT (20:30 WIB) & 20:30 AMT (23:30 WIB)
+    - cron: "30 13,16 * * *"
+    # Daily Digest at 21:30 AMT (00:30 WIB / 17:30 UTC)
+    - cron: "30 17 * * *"
 
   workflow_dispatch:
     inputs:
@@ -121,7 +124,7 @@ jobs:
             ARGS+=(--dry-run)
           fi
 
-          if [ "$EVENT_NAME" = "schedule" ] && [ "$EVENT_SCHEDULE" = "0 13 * * *" ]; then
+          if [ "$EVENT_NAME" = "schedule" ] && [ "$EVENT_SCHEDULE" = "30 17 * * *" ]; then
             echo "Running scheduled Daily Digest..."
             python main.py --digest "${ARGS[@]}"
           elif [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_MODE" = "digest" ]; then
