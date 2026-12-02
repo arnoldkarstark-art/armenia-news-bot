@@ -67,6 +67,7 @@ class GeminiResult:
     body: str
     reason: str             # internal only; never published
     importance: int = 7     # 1..10 score
+    relevance: str = ""     # why this story matters for Indonesians in Armenia
 
 
 @dataclass(frozen=True)
