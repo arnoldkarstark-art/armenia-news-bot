@@ -58,6 +58,7 @@ class ImageConfig:
     disable_link_preview: bool
     include_video: bool = True
     poster_fallback: bool = True
+    poster_mode: str = "always"   # "always" | "fallback" | "off"
     max_article_chars: int = 1800
     inline_buttons: bool = True
 
@@ -283,9 +284,10 @@ def _build_image_config(raw_image: Any, config_path: str) -> ImageConfig:
         min_width=_coerce_int(raw_image.get("min_width"), "image.min_width", config_path),
         min_height=_coerce_int(raw_image.get("min_height"), "image.min_height", config_path),
         reject_patterns=_as_str_list(raw_image.get("reject_patterns", []), "image.reject_patterns", config_path),
-        disable_link_preview=bool(raw_image.get("disable_link_preview", False)),
+        disable_link_preview=bool(raw_image.get("disable_link_preview", True)),
         include_video=bool(raw_image.get("include_video", True)),
         poster_fallback=bool(raw_image.get("poster_fallback", True)),
+        poster_mode=str(raw_image.get("poster_mode", "always")).strip().lower(),
         max_article_chars=_coerce_int(
             raw_image.get("max_article_chars", 1800),
             "image.max_article_chars",
