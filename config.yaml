@@ -1,5 +1,5 @@
 # Armenia & Indonesia News Bot Configuration
-gemini_model: "gemini-2.5-flash"          # or "gemini-3-flash-preview"
+gemini_model: "gemini-3.5-flash-lite"     # fast, current Flash model supported by Gemini API
 http_timeout_seconds: 20                  # applied to all outbound HTTP
 max_published_per_run: 6                  # global publish cap across pipelines
 post_delay_seconds: 20                    # inter-post delay; 0 disables
@@ -59,7 +59,6 @@ pipelines:
     body_word_limit: 120
     feed_urls:
       - "https://news.am/eng/rss/"
-      - "https://armenpress.am/en/rss"
       - "https://hetq.am/en/rss"
       - "https://oc-media.org/feed/"
     keywords:
@@ -146,7 +145,6 @@ pipelines:
       - "https://www.cnnindonesia.com/nasional/rss"
       - "https://www.cnnindonesia.com/ekonomi/rss"
       - "https://rss.tempo.co/nasional"
-      - "https://news.detik.com/berita/rss"
       - "https://www.cnbcindonesia.com/news/rss"
     keywords:
       - indonesia
