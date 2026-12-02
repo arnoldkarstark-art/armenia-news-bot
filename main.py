@@ -541,6 +541,8 @@ class NewsBotOrchestrator:
                 brand=self._brand_handle(),
                 date_label=self._now().strftime("%d %b %Y").upper(),
                 source_image_bytes=source_image_bytes,
+                relevance=result.relevance,
+                variant_key=article.link or result.headline,
             )
 
         poster_bytes: bytes | None = None
