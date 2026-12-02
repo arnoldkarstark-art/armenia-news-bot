@@ -60,6 +60,78 @@
       "status": "sent",
       "headline": "Menteri HAM Desak Kapolri Evaluasi Kapolda Sultra Pasca Bentrok Kendari",
       "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1078577",
+      "title": "EIB Global and ArmSwissBank sign a €20 million loan agreement to support Armenia’s MSMEs",
+      "url": "https://news.am/en/news/1078577",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 13:17:44 +0400",
+      "sent_ts": "2026-12-02T10:17:38.795830+00:00",
+      "status": "sent",
+      "headline": "EIB Global dan ArmSwissBank Teken Pinjaman EUR 20 Juta",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBdE9vMFZPTkE3Q0RLWEhOaWl1M2RRTjk4NVd5bUY4WGpYUU9LTTdNdHZUU3VWaDVTRUg4VUtCaFJ0SU9xdHJZVHZlSjFFVHhIUGfSAVdBVV95cUxNS3lBV0d1bnRlbEZHdWgtczFvUW1rME16a1RLVU0tTEgzUWRtMGhXaWdDTDlzZF9hZTJ2OW9zVlU4c05nandncV9jSXhEajMzNVk1TEhlTjg?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenia’s Anti-Corruption Committee chairman meets Chinese ambassador - Armenpress",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBdE9vMFZPTkE3Q0RLWEhOaWl1M2RRTjk4NVd5bUY4WGpYUU9LTTdNdHZUU3VWaDVTRUg4VUtCaFJ0SU9xdHJZVHZlSjFFVHhIUGfSAVdBVV95cUxNS3lBV0d1bnRlbEZHdWgtczFvUW1rME16a1RLVU0tTEgzUWRtMGhXaWdDTDlzZF9hZTJ2OW9zVlU4c05nandncV9jSXhEajMzNVk1TEhlTjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Armenpress",
+      "pipeline": "crime",
+      "published_ts": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "sent_ts": "2026-12-02T10:18:02.491804+00:00",
+      "status": "sent",
+      "headline": "Komisi Antikorupsi Armenia Bahas Kerja Sama Hukum dengan Tiongkok",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5893939/investasi-kek-tembus-rp3822-triliun-hingga-triwulan-iii-2026",
+      "title": "Investasi KEK tembus Rp382,2 triliun hingga triwulan III 2026",
+      "url": "https://www.antaranews.com/berita/5893939/investasi-kek-tembus-rp3822-triliun-hingga-triwulan-iii-2026",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 17:16:41 +0700",
+      "sent_ts": "2026-12-02T10:18:35.541098+00:00",
+      "status": "sent",
+      "headline": "Realisasi Investasi KEK Indonesia Tembus Rp382 Triliun pada Kuartal III 2026",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1078567",
+      "title": "Democrats consider Trump's decision to lift US restrictions on Azerbaijan premature",
+      "url": "https://news.am/en/news/1078567",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 12:52:00 +0400",
+      "sent_ts": "2026-12-02T10:19:03.886151+00:00",
+      "status": "sent",
+      "headline": "Kebijakan AS Cabut Sanksi Azerbaijan Dinilai Prematur oleh Demokrat",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1078544",
+      "title": "FlyOne Armenia to launch flights to Samarkand, Uzbekistan",
+      "url": "https://news.am/en/news/1078544",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 11:37:00 +0400",
+      "sent_ts": "2026-12-02T10:19:30.309813+00:00",
+      "status": "sent",
+      "headline": "FlyOne Armenia Buka Rute Penerbangan Langsung ke Uzbekistan",
+      "category": "international"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261202165019-32-1434216/sugiono-ikuti-keputusan-mpr-soal-mekanisme-pemilihan-wapres",
+      "title": "Sugiono Ikuti Keputusan MPR soal Mekanisme Pemilihan Wapres",
+      "url": "https://www.cnnindonesia.com/nasional/20261202165019-32-1434216/sugiono-ikuti-keputusan-mpr-soal-mekanisme-pemilihan-wapres",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 17:08:59 +0700",
+      "sent_ts": "2026-12-02T10:20:02.947570+00:00",
+      "status": "sent",
+      "headline": "Menko PMK Sugiono Serahkan Mekanisme Penggantian Wapres pada MPR",
+      "category": "politics"
     }
   ]
 }
