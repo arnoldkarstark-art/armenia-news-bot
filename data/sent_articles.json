@@ -360,6 +360,54 @@
       "status": "sent",
       "headline": "Komisi Anti-Korupsi Armenia Selidiki Perdana Menteri Pashinyan",
       "category": "government"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeFJTa2NMQTBnWkpHN1NzaWpzY0d2QVY5dm15QUZ0U0xrOUp4TTdveXpOZVAybDNRNmpudW5Ja1c0elhMdkVjeFQ2bEI4N24xU1RjX0xScDRWQnhhbm9MVUNhcURRWFdFNUNRMk1BcGR1TWpJQ1prTjFPVGtQYjd0UXoybnhYUEtoMUtQemN5a3BkWmJsMTNBbE9HaFZHOFI4LS1PNXlYbGItdGU4SDRlNHhCaGUxTkk?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenian ex-president Kocharyan charged with corruption in crackdown on government critics - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeFJTa2NMQTBnWkpHN1NzaWpzY0d2QVY5dm15QUZ0U0xrOUp4TTdveXpOZVAybDNRNmpudW5Ja1c0elhMdkVjeFQ2bEI4N24xU1RjX0xScDRWQnhhbm9MVUNhcURRWFdFNUNRMk1BcGR1TWpJQ1prTjFPVGtQYjd0UXoybnhYUEtoMUtQemN5a3BkWmJsMTNBbE9HaFZHOFI4LS1PNXlYbGItdGU4SDRlNHhCaGUxTkk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Reuters",
+      "pipeline": "crime",
+      "published_ts": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-02T18:28:37.973439+00:00",
+      "status": "sent",
+      "headline": "Eks Presiden Kocharyan Diduga Terjerat Kasus Korupsi Baru",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261202204119-12-1434335/kubu-febrie-adriansyah-klaim-42-saksi-tak-bisa-buktikan-pemerasan",
+      "title": "Kubu Febrie Adriansyah Klaim 42 Saksi Tak Bisa Buktikan Pemerasan",
+      "url": "https://www.cnnindonesia.com/nasional/20261202204119-12-1434335/kubu-febrie-adriansyah-klaim-42-saksi-tak-bisa-buktikan-pemerasan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 01:02:09 +0700",
+      "sent_ts": "2026-12-02T18:29:13.561342+00:00",
+      "status": "sent",
+      "headline": "Kubu Febrie Adriansyah Klaim Puluhan Saksi Gagal Buktikan Pemerasan",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5895107/tiga-kementerian-bersinergi-perkuat-perlindungan-pekerja-migran",
+      "title": "Tiga Kementerian bersinergi perkuat perlindungan pekerja migran",
+      "url": "https://www.antaranews.com/video/5895107/tiga-kementerian-bersinergi-perkuat-perlindungan-pekerja-migran",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 01:13:51 +0700",
+      "sent_ts": "2026-12-02T18:30:07.158956+00:00",
+      "status": "sent",
+      "headline": "Tiga Kementerian Perkuat Perlindungan Menyeluruh bagi Keluarga Pekerja Migran",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261202222647-32-1434357/di-reuni-212-habiburohkman-janji-tampung-aspirasi-buka-kasus-km-50",
+      "title": "Di Reuni 212, Habiburohkman Janji Tampung Aspirasi Buka Kasus KM 50",
+      "url": "https://www.cnnindonesia.com/nasional/20261202222647-32-1434357/di-reuni-212-habiburohkman-janji-tampung-aspirasi-buka-kasus-km-50",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 22:59:37 +0700",
+      "sent_ts": "2026-12-02T18:30:41.350467+00:00",
+      "status": "sent",
+      "headline": "DPR Janji Tampung Aspirasi Reuni 212 Usut Kasus KM 50",
+      "category": "politics"
     }
   ]
 }
