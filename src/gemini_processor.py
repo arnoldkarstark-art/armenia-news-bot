@@ -148,8 +148,9 @@ class Gemini_Processor:
             "major disasters/earthquakes, KPK/major legal cases, Kemlu/WNI/immigration/passport, "
             "major aviation/health/security updates. Skip gossip, celebrity, zodiac, recipes, "
             "football scores, clickbait.\n"
-            "3. BALANCE: When strong stories exist across Armenia and Indonesia pipelines, "
-            "include a healthy mix instead of only one region.\n\n"
+            "3. BALANCE (MANDATORY): Aim for a roughly 50/50 mix between Armenia and Indonesia "
+            "stories! When good Indonesia candidates exist, select AT LEAST 2–3 major Indonesia "
+            "stories alongside 2–3 Armenia stories (never let Armenia take all slots).\n\n"
             f"RECENTLY PUBLISHED HEADLINES (do NOT repeat these events):\n{recent_block}\n\n"
             f"CANDIDATES:\n{items_block}\n\n"
             "Return STRICT JSON ONLY with this exact schema:\n"
@@ -193,9 +194,11 @@ class Gemini_Processor:
             raw_retry = self._call_model(use_model, repair_prompt)
             selections = self._validate_triage(raw_retry, len(candidates))
 
+        # Keep only items meeting min_importance, sorted highest importance first.
         eligible = [s for s in selections if s.importance >= min_importance]
         eligible.sort(key=lambda s: (-s.importance, s.index))
 
+        # Respect per-pipeline max_publish caps and global max_winners cap.
         per_pipeline_counts: dict[str, int] = {}
         winners: list[TriageSelection] = []
         seen_indices: set[int] = set()
@@ -273,10 +276,18 @@ class Gemini_Processor:
             "You are a senior Indonesian news editor writing for Telegram channel @ArmeniaUpdateID.\n\n"
             f"{pipeline_guidance}\n\n"
             "EDITORIAL & STYLE RULES:\n"
-            "- Write in natural, clear, professional Indonesian suitable for mobile Telegram readers.\n"
-            "- Create a fresh, punchy Indonesian news headline (do NOT literally translate word-for-word).\n"
-            "- Write 2 to 3 short paragraphs separated by blank lines.\n"
+            "- Write in crisp, high-end Indonesian news desk style (like Narasi / Bloomberg / Reuters) "
+            "for Telegram channel @ArmeniaUpdateID (read by Indonesians living in Armenia).\n"
+            "- Create a fresh, punchy Indonesian news headline (max 11 words, do NOT literally translate).\n"
+            "- Write 2 tight, informative paragraphs separated by a blank line (keep total body concise, "
+            f"max ~{pipeline.body_word_limit} words, so the entire Telegram card fits cleanly in one caption).\n"
             "- Preserve exact names, places, dates, numbers, currencies, and official titles.\n"
+            "- RELEVANCE FOR WNI IN ARMENIA (REQUIRED): Write 1–2 concrete, practical sentences in "
+            "Indonesian explaining WHY this news matters specifically for Indonesians living, working, "
+            "or studying in Armenia (e.g., impact on safety/cost of living/visa/flights in Armenia, "
+            "regional stability, rupiah/remittances to Indonesia, Kemlu/passport/travel rules, or "
+            "major national policies affecting family/assets back home). Be specific — NEVER write "
+            "generic filler like 'berita ini penting untuk diketahui'.\n"
             "- NO bullet points, NO numbered lists, NO section headers, NO hashtags (#).\n"
             "- NO AI filler phrases (never write 'Poin Utama', 'Dampak Ekonomi', 'Relevansi Geopolitik', "
             "'Secara keseluruhan', 'Dalam perkembangan terbaru').\n"
@@ -293,7 +304,8 @@ class Gemini_Processor:
             '  "decision": "PUBLISH" or "SKIP",\n'
             '  "category": one of ' + json.dumps(sorted(ALLOWED_CATEGORIES)) + ",\n"
             '  "headline": "Fresh Indonesian headline (empty string if SKIP)",\n'
-            '  "body": "2-3 short Indonesian paragraphs (empty string if SKIP)",\n'
+            '  "body": "2 tight Indonesian paragraphs (empty string if SKIP)",\n'
+            '  "relevance": "1-2 concrete sentences why this matters for Indonesians in Armenia (empty string if SKIP)",\n'
             '  "reason": "Short internal explanation (never published)",\n'
             '  "importance": integer 1 to 10\n'
             "}"
@@ -314,6 +326,7 @@ class Gemini_Processor:
         try:
             return self._validate_article_result(raw)
         except GeminiError as first_err:
+            # Repair retry happens exactly once (even when model tried to SKIP).
             repair_prompt = (
                 f"{prompt}\n\n"
                 f"YOUR PREVIOUS OUTPUT FAILED VALIDATION: {first_err}\n"
@@ -420,6 +433,8 @@ class Gemini_Processor:
             raise GeminiError("Fields 'headline', 'body', and 'reason' must be strings.")
 
         importance = _coerce_importance(data.get("importance", 7))
+        raw_rel = data.get("relevance", "")
+        relevance = raw_rel.strip() if isinstance(raw_rel, str) else ""
 
         return GeminiResult(
             decision=decision,
@@ -428,6 +443,7 @@ class Gemini_Processor:
             body=body.strip(),
             reason=reason.strip(),
             importance=importance,
+            relevance=relevance,
         )
 
     def _validate_triage(self, raw: str, num_candidates: int) -> list[TriageSelection]:
@@ -444,7 +460,7 @@ class Gemini_Processor:
             if isinstance(idx, bool) or not isinstance(idx, int):
                 raise GeminiError(f"Invalid triage index: {idx!r}")
             if not (0 <= idx < num_candidates):
-                continue
+                continue  # Ignore out-of-range index defensively.
 
             importance = _coerce_importance(item.get("importance", 5))
             category = str(item.get("category", "international")).strip().lower()
