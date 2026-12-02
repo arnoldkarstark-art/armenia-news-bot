@@ -11,7 +11,7 @@ from typing import Any, Mapping
 import pytest
 from hypothesis import given, settings, strategies as st
 
-from main import NewsBotOrchestrator
+from main import NewsBotOrchestrator, _interleave_by_pipeline
 from src.article_extractor import Article_Extractor
 from src.config import (
     AppConfig,
@@ -112,6 +112,7 @@ class ScriptedGemini:
         return nxt
 
 
+# Feature: armenia-news-bot, Property 11 & 12: Post format, emoji, flag, no hashtags
 @given(
     category=st.sampled_from(sorted(CATEGORY_EMOJI.keys())),
     pipeline_name=st.sampled_from(["general", "crime", "indonesia"]),
@@ -171,6 +172,7 @@ def test_property_post_format_emoji_flag_and_no_hashtags(
     assert buttons[1]["url"] == "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
 
 
+# Feature: armenia-news-bot, Property 13: Caption-limit fallback
 @given(long_body=st.booleans(), has_video=st.booleans())
 @settings(max_examples=100)
 def test_property_caption_limit_fallback_photo_and_video(
@@ -213,6 +215,7 @@ def test_send_video_falls_back_to_photo_then_message_and_redacts_token() -> None
     post = format_post(res, art, FooterConfig(False, ""), media=media)
     secrets = Secrets("999:SUPER_SECRET_BOT_TOKEN", "@ArmeniaUpdateID", "AIzaSecret")
 
+    # Video fails (400), photo fails (400), text succeeds (200)
     http = RecordingHttpClient(
         post_script=[
             FakeResponse(status_code=400, text="Bad Request: wrong file identifier"),
@@ -247,6 +250,7 @@ def test_telegram_retry_429_and_500_with_redacted_error() -> None:
     assert sender.send_post(post) is True
     assert sleeps == [7.0, 3.0]
 
+    # Permanent network failure must never leak bot token in exception text.
     http_fail = RecordingHttpClient(
         post_script=[RuntimeError(f"Failed POST https://api.telegram.org/bot{secrets.telegram_bot_token}/sendMessage")]
     )
@@ -258,7 +262,9 @@ def test_telegram_retry_429_and_500_with_redacted_error() -> None:
 
 def test_quiet_hours_wrap_around() -> None:
     qh = QuietHoursConfig(enabled=True, timezone_offset_hours=7, start_hour=23, end_hour=6)
+    # 17:00 UTC = 00:00 WIB -> quiet
     assert is_quiet_hours(qh, now=datetime(2026, 6, 9, 17, 0, tzinfo=timezone.utc)) is True
+    # 05:00 UTC = 12:00 WIB -> awake
     assert is_quiet_hours(qh, now=datetime(2026, 6, 9, 5, 0, tzinfo=timezone.utc)) is False
 
 
@@ -334,6 +340,7 @@ def test_orchestrator_end_to_end_armenia_and_indonesia_with_triage_cap_delay_and
     secrets = Secrets("123:TOKEN", "@ArmeniaUpdateID", "GEMINI_KEY")
     logger = configure_logger("INFO", secrets)
 
+    # First run: DRY-RUN -> zero Telegram calls, zero sleeps, store untouched!
     http_dry = RecordingHttpClient(
         get_map={
             am_feed: FakeResponse(content=am_rss),
@@ -362,12 +369,13 @@ def test_orchestrator_end_to_end_armenia_and_indonesia_with_triage_cap_delay_and
     )
     stats_dry = orch_dry.run(dry_run_override=True)
     assert stats_dry.fetched == 4
-    assert stats_dry.prefilter_passed == 2
+    assert stats_dry.prefilter_passed == 2  # fossil & zodiak filtered BEFORE Gemini!
     assert stats_dry.published == 0
     assert len(http_dry.post_calls) == 0
     assert sleeps_dry == []
     assert not Path(config.storage_path).exists()
 
+    # Second run: LIVE -> sends 1 photo (Armenia) + 1 video (Indonesia), 1 sleep between them, saves store!
     http_live = RecordingHttpClient(
         get_map={
             am_feed: FakeResponse(content=am_rss),
@@ -398,13 +406,14 @@ def test_orchestrator_end_to_end_armenia_and_indonesia_with_triage_cap_delay_and
     )
     stats_live = orch_live.run()
     assert stats_live.published == 2
-    assert sleeps_live == [15.0]
+    assert sleeps_live == [15.0]  # Exactly published - 1 = 1 inter-post delay!
     methods = [u.rsplit("/", 1)[-1] for u, _ in http_live.post_calls]
     assert methods == ["sendPhoto", "sendVideo"]
     assert "🇦🇲" in http_live.post_calls[0][1]["caption"]
     assert "🇮🇩" in http_live.post_calls[1][1]["caption"]
     assert Path(config.storage_path).exists()
 
+    # Third run: DAILY DIGEST -> summarizes both published Armenia & Indonesia stories!
     http_digest = RecordingHttpClient()
     gemini_digest = ScriptedGemini(
         [json.dumps({"headline": "Ringkasan Berita Armenia & Indonesia", "body": "🇦🇲 Sorotan Armenia\n- Pertahanan\n\n🇮🇩 Sorotan Indonesia\n- Bank Indonesia"})]
@@ -445,6 +454,7 @@ def test_multi_target_delivery_sends_to_channel_and_forum_topic_with_isolation()
     post = format_post(res, art, FooterConfig(True, "📢 @ArmeniaUpdateID"), media=media)
     secrets = Secrets("123:TOKEN", "@ArmeniaUpdateID", "GEMINI_KEY")
 
+    # Both targets succeed: channel has no message_thread_id, group topic has message_thread_id=2351
     http = RecordingHttpClient()
     sender = Telegram_Sender(http, secrets, targets=targets, sleep_fn=lambda _: None)
     assert sender.send_post(post) is True
@@ -460,6 +470,7 @@ def test_multi_target_delivery_sends_to_channel_and_forum_topic_with_isolation()
     assert grp_payload["chat_id"] == "@OrangIndonesiadiArmenia"
     assert grp_payload["message_thread_id"] == 2351
 
+    # Partial failure isolation: channel succeeds even if group fails -> returns True without crashing
     http_partial = RecordingHttpClient(
         post_script=[
             FakeResponse(status_code=200, json_data={"ok": True}),
@@ -515,6 +526,7 @@ def test_premium_blockquote_layout_and_poster_multipart_fallback() -> None:
         assert payload["_files"] == ["photo"]
     assert http.post_calls[1][1]["message_thread_id"] == "2351"
 
+    # When remote image URL fails Telegram fetch, direct download + upload or lazy poster fallback works!
     post_with_remote_img = format_post(
         res,
         art,
@@ -535,3 +547,59 @@ def test_premium_blockquote_layout_and_poster_multipart_fallback() -> None:
     assert http_fallback.post_calls[0][0].endswith("/sendPhoto")
     assert http_fallback.post_calls[1][0].endswith("/sendPhoto")
     assert http_fallback.post_calls[1][1]["_files"] == ["photo"]
+
+
+def test_wni_relevance_box_poster_priority_and_round_robin_balance() -> None:
+    res = GeminiResult(
+        decision="PUBLISH",
+        category="economy",
+        headline="BI Tahan Suku Bunga di Tengah Fluktuasi Global",
+        body="Bank Indonesia mempertahankan suku bunga acuan untuk menjaga stabilitas rupiah.\n\nKebijakan ini mendukung kestabilan nilai tukar sepanjang kuartal berjalan.",
+        reason="major",
+        relevance="Stabilitas kurs rupiah berdampak langsung pada remitansi dan biaya kiriman dana WNI di Armenia ke keluarga di Indonesia.",
+    )
+    art = Article(
+        "T",
+        "D",
+        "https://www.antaranews.com/berita/777",
+        "777",
+        "",
+        "Antara News",
+        "indonesia",
+    )
+    fake_png = b"\x89PNG\r\n\x1a\n" + b"1" * 1024
+    post = format_post(
+        res,
+        art,
+        FooterConfig(True, "📢 @ArmeniaUpdateID"),
+        image_url="https://cdn.antaranews.com/raw.jpg",
+        poster_bytes=fake_png,
+    )
+    assert "<blockquote>💡 <b>Kenapa relevan untuk WNI di Armenia:</b>" in post.text
+    assert "remitansi" in post.text
+    assert len(post.text) <= CAPTION_LIMIT
+
+    # When both poster_bytes and image_url exist, branded poster_bytes takes priority!
+    http = RecordingHttpClient()
+    secrets = Secrets("123:TOKEN", "@ArmeniaUpdateID", "GEMINI_KEY")
+    sender = Telegram_Sender(http, secrets, sleep_fn=lambda _: None)
+    assert sender.send_post(post) is True
+    assert len(http.post_calls) == 1
+    assert http.post_calls[0][0].endswith("/sendPhoto")
+    assert http.post_calls[0][1]["_files"] == ["photo"]
+
+    # Round-robin interleaving guarantees Indonesia candidates are not crowded out.
+    p_am = PipelineConfig("general", True, [], [], [], 10, 85, "🇦🇲", "Armenia")
+    p_id = PipelineConfig("indonesia", True, [], [], [], 10, 85, "🇮🇩", "Indonesia")
+    candidates = [
+        (Article(f"AM {i}", "", f"https://news.am/{i}", str(i), "", "News.am", "general"), p_am)
+        for i in range(10)
+    ] + [
+        (Article(f"ID {i}", "", f"https://antara.com/{i}", str(i), "", "Antara", "indonesia"), p_id)
+        for i in range(5)
+    ]
+    interleaved = _interleave_by_pipeline(candidates)
+    top6_pipelines = [p.name for _, p in interleaved[:6]]
+    assert top6_pipelines == ["general", "indonesia", "general", "indonesia", "general", "indonesia"]
+
+
