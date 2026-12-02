@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Test / build artifacts
+.pytest_cache/
+.hypothesis/
+*.egg-info
+
+# Local backup archives
+*.rar
+*.zip
