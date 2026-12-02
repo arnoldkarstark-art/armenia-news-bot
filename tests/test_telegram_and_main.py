@@ -509,7 +509,18 @@ def test_premium_blockquote_layout_and_poster_multipart_fallback() -> None:
         poster_bytes=fake_png,
     )
     assert "<code>EKONOMI • Antara News</code>" in post.text
-    assert "<blockquote>Bank Indonesia resmi menahan suku bunga acuan" in post.text
+    # Poster mode avoids repeating paragraph 1 (already inside poster) and keeps continuation paragraph 2.
+    assert "Bank Indonesia resmi menahan suku bunga acuan" not in post.text
+    assert "Langkah ini diambil menyusul tekanan pasar global" in post.text
+
+    # Non-poster mode still renders the editorial lead blockquote.
+    post_no_poster = format_post(
+        res,
+        art,
+        FooterConfig(True, "📢 @ArmeniaUpdateID"),
+        image_url="https://cdn.antaranews.com/photo.jpg",
+    )
+    assert "<blockquote>Bank Indonesia resmi menahan suku bunga acuan" in post_no_poster.text
 
     targets = [
         TelegramTarget(chat_id="@ArmeniaUpdateID"),
@@ -568,6 +579,18 @@ def test_wni_relevance_box_poster_priority_and_round_robin_balance() -> None:
         "indonesia",
     )
     fake_png = b"\x89PNG\r\n\x1a\n" + b"1" * 1024
+    # Non-poster post (e.g. video / text-only) includes the full WNI relevance blockquote in caption.
+    post_text = format_post(
+        res,
+        art,
+        FooterConfig(True, "📢 @ArmeniaUpdateID"),
+        image_url="https://cdn.antaranews.com/raw.jpg",
+    )
+    assert "<blockquote>💡 <b>Kenapa relevan untuk WNI di Armenia:</b>" in post_text.text
+    assert "remitansi" in post_text.text
+    assert len(post_text.text) <= CAPTION_LIMIT
+
+    # Poster post omits paragraph 1 and WNI relevance (already on the poster), keeping only continuation + links.
     post = format_post(
         res,
         art,
@@ -575,8 +598,9 @@ def test_wni_relevance_box_poster_priority_and_round_robin_balance() -> None:
         image_url="https://cdn.antaranews.com/raw.jpg",
         poster_bytes=fake_png,
     )
-    assert "<blockquote>💡 <b>Kenapa relevan untuk WNI di Armenia:</b>" in post.text
-    assert "remitansi" in post.text
+    assert "Bank Indonesia mempertahankan suku bunga acuan" not in post.text
+    assert "Kebijakan ini mendukung kestabilan nilai tukar" in post.text
+    assert "Kenapa relevan untuk WNI" not in post.text
     assert len(post.text) <= CAPTION_LIMIT
 
     # When both poster_bytes and image_url exist, branded poster_bytes takes priority!
