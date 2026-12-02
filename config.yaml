@@ -41,10 +41,23 @@ footer:
 image:
   min_width: 200
   min_height: 200
-  reject_patterns: ["1x1", "pixel", "track", "logo", "sprite", "avatar", "icon"]
-  disable_link_preview: false
+  reject_patterns:
+    - "1x1"
+    - "pixel"
+    - "track"
+    - "logo"
+    - "sprite"
+    - "avatar"
+    - "icon"
+    - "googleusercontent"
+    - "gstatic"
+    - "news.google"
+    - "google.com/images"
+    - "lh3.google"
+  disable_link_preview: true              # keep cards clean without duplicate link previews
   include_video: true                     # extract & send MP4 videos or add video button
   poster_fallback: true                   # generate HD editorial poster when no video/photo exists
+  poster_mode: "always"                   # "always" = branded 1200x900 editorial poster on every non-video post
   max_article_chars: 1800                 # clean lead article text extracted for Gemini
   inline_buttons: true                    # add "Baca Sumber Asli" / "Tonton Video" buttons
 
@@ -56,7 +69,7 @@ pipelines:
     source_language: "en"
     max_fetch: 10
     max_publish: 3
-    body_word_limit: 120
+    body_word_limit: 85
     feed_urls:
       - "https://news.am/eng/rss/"
       - "https://hetq.am/en/rss"
@@ -107,8 +120,8 @@ pipelines:
     region: "Armenia"
     source_language: "en"
     max_fetch: 12
-    max_publish: 2
-    body_word_limit: 100
+    max_publish: 1
+    body_word_limit: 80
     feed_urls:
       - "https://news.google.com/rss/search?q=(%22Armenia%22+OR+%22Yerevan%22)+(%22fraud%22+OR+%22scam%22+OR+%22gambling%22+OR+%22casino%22+OR+%22betting%22+OR+%22money+laundering%22+OR+%22arrest%22+OR+%22arrested%22+OR+%22investigation%22+OR+%22corruption%22+OR+%22police%22+OR+%22raid%22+OR+%22prosecution%22)&hl=en-US&gl=US&ceid=US:en"
       - "https://hetq.am/en/rss"
@@ -138,8 +151,8 @@ pipelines:
     region: "Indonesia"
     source_language: "id"
     max_fetch: 10
-    max_publish: 2
-    body_word_limit: 110
+    max_publish: 3
+    body_word_limit: 85
     feed_urls:
       - "https://www.antaranews.com/rss/terkini.xml"
       - "https://www.cnnindonesia.com/nasional/rss"
