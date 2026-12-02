@@ -228,6 +228,78 @@
       "status": "sent",
       "headline": "Armenia dan Iran Perkuat Kerja Sama Energi serta Konektivitas Regional",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQk91Y0Z6amE3dm5UOF9BN3cyZ1MwRG43d0JCUTRqTDZVQmp4aGJEMExMLWQwYkpoTzR3a0dwQW4yWkpublhBQWh4c0hFSk51UVpYRW9abVpiTzZMUnpHbkR0OFRVYUQzT1VHaUN6emJuMHY3dnhRVlFSWE1fVG9Bb1ZtRVY3aGZsTkxhYXk1UlMyLV9rQTlnMDNEbm5zYk5IT2lJ?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenia seizes company from opposition leader charged with fraud - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQk91Y0Z6amE3dm5UOF9BN3cyZ1MwRG43d0JCUTRqTDZVQmp4aGJEMExMLWQwYkpoTzR3a0dwQW4yWkpublhBQWh4c0hFSk51UVpYRW9abVpiTzZMUnpHbkR0OFRVYUQzT1VHaUN6emJuMHY3dnhRVlFSWE1fVG9Bb1ZtRVY3aGZsTkxhYXk1UlMyLV9rQTlnMDNEbm5zYk5IT2lJ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Reuters",
+      "pipeline": "crime",
+      "published_ts": "Thu, 16 Jul 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-02T13:38:18.412771+00:00",
+      "status": "sent",
+      "headline": "Aset Perusahaan Pemimpin Oposisi Armenia Disita Terkait Kasus Penipuan",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261202185547-34-1434277/foto-cawapres-amran-nomor-urut-1-sugiono-nomor-urut-2",
+      "title": "FOTO: Cawapres Amran Nomor Urut 1, Sugiono Nomor Urut 2",
+      "url": "https://www.cnnindonesia.com/nasional/20261202185547-34-1434277/foto-cawapres-amran-nomor-urut-1-sugiono-nomor-urut-2",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 20:09:13 +0700",
+      "sent_ts": "2026-12-02T13:38:45.752816+00:00",
+      "status": "sent",
+      "headline": "MPR Tetapkan Nomor Urut Cawapres Amran dan Sugiono",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261202192827-16-1434307/penampakan-senjata-api-dan-amunisi-kasus-penyadapan-prabowo",
+      "title": "Penampakan Senjata Api dan Amunisi Kasus Penyadapan Prabowo",
+      "url": "https://www.cnnindonesia.com/nasional/20261202192827-16-1434307/penampakan-senjata-api-dan-amunisi-kasus-penyadapan-prabowo",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 20:05:55 +0700",
+      "sent_ts": "2026-12-02T13:39:14.299031+00:00",
+      "status": "sent",
+      "headline": "Bareskrim Sita Senjata Kasus Penyadapan Presiden Prabowo",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261202193137-32-1434313/pesan-prabowo-ke-sugiono-dan-amran-jangan-sekali-kali-main-uang",
+      "title": "Pesan Prabowo ke Sugiono dan Amran: Jangan Sekali-kali Main Uang",
+      "url": "https://www.cnnindonesia.com/nasional/20261202193137-32-1434313/pesan-prabowo-ke-sugiono-dan-amran-jangan-sekali-kali-main-uang",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 20:02:32 +0700",
+      "sent_ts": "2026-12-02T13:39:42.484285+00:00",
+      "status": "sent",
+      "headline": "Prabowo Tegaskan Sugiono dan Amran Jauhi Politik Uang",
+      "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/news/1078634",
+      "title": "Armeconombank and the European Investment Bank Sign Finance Contract",
+      "url": "https://news.am/en/news/1078634",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 16:37:02 +0400",
+      "sent_ts": "2026-12-02T13:40:09.027485+00:00",
+      "status": "sent",
+      "headline": "Armeconombank dan EIB Teken Pendanaan EUR 22 Juta untuk UMKM",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/185842",
+      "title": "Detained Businessman Samvel Karapetyan Sues Armenian PM Nikol Pashinyan for Defamation",
+      "url": "https://hetq.am/en/article/185842",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Tue, 01 Dec 2026 09:13:00 +0400",
+      "sent_ts": "2026-12-02T13:40:35.302706+00:00",
+      "status": "sent",
+      "headline": "Pebisnis Samvel Karapetyan Gugat PM Nikol Pashinyan atas Pencemaran Nama Baik",
+      "category": "politics"
     }
   ]
 }
