@@ -180,6 +180,54 @@
       "status": "sent",
       "headline": "Armenia Ketatkan Kembali Impor Semen Demi Lindungi Produsen Lokal",
       "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261202175010-32-1434251/bareskrim-kaji-pemanggilan-jokowi-di-kasus-dugaan-makar-ke-prabowo",
+      "title": "Bareskrim Kaji Pemanggilan Jokowi di Kasus Dugaan Makar ke Prabowo",
+      "url": "https://www.cnnindonesia.com/nasional/20261202175010-32-1434251/bareskrim-kaji-pemanggilan-jokowi-di-kasus-dugaan-makar-ke-prabowo",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 18:05:45 +0700",
+      "sent_ts": "2026-12-02T11:19:13.586950+00:00",
+      "status": "sent",
+      "headline": "Bareskrim Polri Kaji Pemanggilan Jokowi Terkait Kasus Dugaan Makar",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5894111/menteri-p2mi-luncurkan-desa-migran-emas-bali-tangani-masalah-pmi",
+      "title": "Menteri P2MI luncurkan Desa Migran Emas Bali tangani masalah PMI",
+      "url": "https://www.antaranews.com/berita/5894111/menteri-p2mi-luncurkan-desa-migran-emas-bali-tangani-masalah-pmi",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 18:04:55 +0700",
+      "sent_ts": "2026-12-02T11:19:56.341329+00:00",
+      "status": "sent",
+      "headline": "Kementerian P2MI Luncurkan Program Desa Migran Emas di Bali",
+      "category": "government"
+    },
+    {
+      "id": "https://hetq.am/en/article/185890",
+      "title": "Azerbaijani President Gifts Trump Custom Rug Featuring His Portrait at White House Summit",
+      "url": "https://hetq.am/en/article/185890",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 14:33:00 +0400",
+      "sent_ts": "2026-12-02T11:20:24.903762+00:00",
+      "status": "sent",
+      "headline": "Aliyev Beri Karpet Bergambar Trump di Gedung Putih",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://hetq.am/en/article/185856",
+      "title": "Armenian Foreign Minister, Iranian Ambassador Discuss Energy, Infrastructure, and Regional Connectivity",
+      "url": "https://hetq.am/en/article/185856",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Tue, 01 Dec 2026 14:04:00 +0400",
+      "sent_ts": "2026-12-02T11:20:51.611202+00:00",
+      "status": "sent",
+      "headline": "Armenia dan Iran Perkuat Kerja Sama Energi serta Konektivitas Regional",
+      "category": "diplomacy"
     }
   ]
 }
