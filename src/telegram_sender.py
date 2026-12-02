@@ -97,6 +97,7 @@ def is_quiet_hours(
         return False
     if start < end:
         return start <= hour < end
+    # Wraps across midnight, e.g. 23:00 -> 06:00.
     return hour >= start or hour < end
 
 
@@ -168,6 +169,11 @@ def format_post(
 
     clean_headline = html.escape(strip_hashtags(result.headline))
     clean_body_raw = strip_hashtags(result.body)
+    clean_relevance = (
+        strip_hashtags(result.relevance).strip()
+        if getattr(result, "relevance", "")
+        else ""
+    )
     clean_source = html.escape(article.source.strip()) if article.source else ""
 
     header_line = f"{emoji} {flag} <b>{clean_headline}</b>"
@@ -177,8 +183,14 @@ def format_post(
         else f"<code>{label}</code>"
     )
 
+    # Premium editorial layout:
+    # - When WNI relevance is present, keep the 2-paragraph summary clean and
+    #   highlight the WNI relevance inside a standout Telegram <blockquote>.
+    # - Otherwise, highlight the lead paragraph in a <blockquote>.
     paragraphs = [p.strip() for p in re.split(r"\n\s*\n", clean_body_raw) if p.strip()]
-    if len(paragraphs) >= 2:
+    if clean_relevance:
+        body_html = "\n\n".join(html.escape(p) for p in paragraphs)
+    elif len(paragraphs) >= 2:
         lead_html = f"<blockquote>{html.escape(paragraphs[0])}</blockquote>"
         rest_html = "\n\n".join(html.escape(p) for p in paragraphs[1:])
         body_html = f"{lead_html}\n\n{rest_html}"
@@ -187,23 +199,40 @@ def format_post(
 
     sections = [f"{header_line}\n{meta_line}", body_html]
 
-    if _is_http_url(resolved_url):
-        escaped_url = html.escape(resolved_url, quote=True)
-        source_label = clean_source or "Sumber Asli"
-        sections.append(f'🔗 <a href="{escaped_url}">Baca selengkapnya di {source_label}</a>')
-    elif resolved_url:
-        sections.append(f"🔗 Sumber: {html.escape(resolved_url)}")
+    if clean_relevance:
+        sections.append(
+            "<blockquote>💡 <b>Kenapa relevan untuk WNI di Armenia:</b>\n"
+            f"{html.escape(clean_relevance)}</blockquote>"
+        )
 
+    # Embedded video link when there is no direct MP4 video.
     if embed_video and _is_http_url(embed_video) and not direct_video:
         escaped_vid = html.escape(embed_video, quote=True)
         sections.append(f'🎬 <a href="{escaped_vid}">Tonton video terkait</a>')
 
+    # Compact attribution + brand footer on a single bottom line so full cards
+    # stay comfortably inside Telegram's 1024-char media caption limit.
+    source_fragment = ""
+    if _is_http_url(resolved_url):
+        escaped_url = html.escape(resolved_url, quote=True)
+        source_label = clean_source or "Sumber Asli"
+        source_fragment = f'🔗 <a href="{escaped_url}">Sumber: {source_label}</a>'
+    elif resolved_url:
+        source_fragment = f"🔗 Sumber: {html.escape(resolved_url)}"
+
+    if source_fragment:
+        sections.append(source_fragment)
+
     base_text = "\n\n".join(sections)
 
+    # Append optional footer with overflow protection for media captions.
     final_text = base_text
     if footer.enabled and footer.text.strip():
         footer_clean = html.escape(strip_hashtags(footer.text))
-        candidate = f"{base_text}\n\n<b>{footer_clean}</b>"
+        if source_fragment:
+            candidate = f"{base_text}  •  <b>{footer_clean}</b>"
+        else:
+            candidate = f"{base_text}\n\n<b>{footer_clean}</b>"
         has_media = bool(direct_video or effective_image or poster_bytes)
         if has_media and len(base_text) <= CAPTION_LIMIT and len(candidate) > CAPTION_LIMIT:
             if logger:
@@ -318,15 +347,20 @@ class Telegram_Sender:
         *,
         fallback_poster_fn: Callable[[], bytes | None] | None = None,
     ) -> bool:
-        """Send ``post`` to all configured Telegram targets."""
+        """Send ``post`` to all configured Telegram targets.
+
+        Returns True iff delivered to at least one target. In ``dry_run`` mode,
+        logs a sanitized preview and returns False so the caller never marks
+        the article as sent.
+        """
         if dry_run:
             mode = (
                 "VIDEO"
                 if post.video_url
                 else (
-                    "PHOTO"
-                    if post.image_url
-                    else ("POSTER" if post.poster_bytes else "TEXT")
+                    "POSTER"
+                    if post.poster_bytes
+                    else ("PHOTO" if post.image_url else "TEXT")
                 )
             )
             target_desc = ", ".join(
@@ -337,7 +371,7 @@ class Telegram_Sender:
             preview = self._redact(
                 f"[DRY-RUN][{mode}][silent={post.disable_notification}] "
                 f"targets=[{target_desc}] "
-                f"media={post.video_url or post.image_url or ('generated_poster.png' if post.poster_bytes else 'none')} "
+                f"media={post.video_url or ('generated_poster.png' if post.poster_bytes else (post.image_url or 'none'))} "
                 f"video_embed={post.video_embed_url or 'none'}\n{post.text}"
             )
             if self._logger:
@@ -385,6 +419,7 @@ class Telegram_Sender:
         post: Post,
         get_poster: Callable[[], bytes | None],
     ) -> None:
+        # 1) Direct video (MP4/WebM/MOV) with graceful fallback to photo/poster/text.
         if post.video_url:
             try:
                 self._send_media_with_caption(
@@ -398,6 +433,21 @@ class Telegram_Sender:
                         self._redact(str(exc)),
                     )
 
+        # 2) Pre-generated branded broadcast poster PNG (photo-composited or typographic).
+        if post.poster_bytes:
+            try:
+                self._send_photo_bytes_with_caption(
+                    target, post.poster_bytes, "news_poster.png", "image/png", post
+                )
+                return
+            except TelegramError as exc:
+                if self._logger:
+                    self._logger.warning(
+                        "Branded poster upload failed (%s); falling back to source photo/text.",
+                        self._redact(str(exc)),
+                    )
+
+        # 3) Source photo by URL -> if Telegram rejects remote URL, try uploading bytes.
         if post.image_url:
             try:
                 self._send_media_with_caption(
@@ -410,7 +460,7 @@ class Telegram_Sender:
                         "Remote sendPhoto failed (%s); trying direct byte upload.",
                         self._redact(str(exc)),
                     )
-                downloaded = self._download_image_bytes(post.image_url)
+                downloaded = self.download_image_bytes(post.image_url)
                 if downloaded:
                     try:
                         self._send_photo_bytes_with_caption(
@@ -424,20 +474,23 @@ class Telegram_Sender:
                                 self._redact(str(upload_exc)),
                             )
 
-        poster_bytes = get_poster()
-        if poster_bytes:
-            try:
-                self._send_photo_bytes_with_caption(
-                    target, poster_bytes, "news_poster.png", "image/png", post
-                )
-                return
-            except TelegramError as exc:
-                if self._logger:
-                    self._logger.warning(
-                        "Poster upload failed (%s); falling back to text-only message.",
-                        self._redact(str(exc)),
+        # 4) Lazy fallback poster PNG when no eager poster was provided.
+        if not post.poster_bytes:
+            poster_bytes = get_poster()
+            if poster_bytes:
+                try:
+                    self._send_photo_bytes_with_caption(
+                        target, poster_bytes, "news_poster.png", "image/png", post
                     )
+                    return
+                except TelegramError as exc:
+                    if self._logger:
+                        self._logger.warning(
+                            "Poster upload failed (%s); falling back to text-only message.",
+                            self._redact(str(exc)),
+                        )
 
+        # 5) Text-only (or embedded YouTube preview) message.
         self._send_message(target, post)
 
     def send_admin_alert(self, message: str) -> bool:
@@ -455,6 +508,10 @@ class Telegram_Sender:
             return True
         except Exception:
             return False
+
+    # ------------------------------------------------------------------
+    # Internal delivery helpers
+    # ------------------------------------------------------------------
 
     def _send_media_with_caption(
         self,
@@ -480,6 +537,7 @@ class Telegram_Sender:
                 payload["reply_markup"] = post.reply_markup
             self._api_post(method, payload)
         else:
+            # Caption exceeds Telegram 1024-char limit: send media then full text.
             media_payload: dict[str, Any] = {
                 "chat_id": target.chat_id,
                 media_field: media_url,
@@ -523,8 +581,8 @@ class Telegram_Sender:
             self._api_post("sendPhoto", data=form, files=files)
             self._send_message(target, post)
 
-    def _download_image_bytes(self, image_url: str) -> bytes | None:
-        """Best-effort download of a source image for direct Telegram upload."""
+    def download_image_bytes(self, image_url: str) -> bytes | None:
+        """Best-effort download of a source image for poster compositing or direct upload."""
         try:
             resp = self._http.get(
                 image_url,
@@ -543,9 +601,13 @@ class Telegram_Sender:
         content = getattr(resp, "content", b"")
         if not (200 <= status < 300) or not content or len(content) < 512:
             return None
+        # Telegram sendPhoto multipart limit is 10 MB.
         if len(content) > 10 * 1024 * 1024:
             return None
         return bytes(content)
+
+    def _download_image_bytes(self, image_url: str) -> bytes | None:
+        return self.download_image_bytes(image_url)
 
     def _send_message(self, target: TelegramTarget, post: Post) -> None:
         payload: dict[str, Any] = {
@@ -589,6 +651,7 @@ class Telegram_Sender:
 
             status = getattr(response, "status_code", 200)
 
+            # Honor Telegram 429 Retry-After header or JSON parameters.retry_after.
             if status == 429:
                 retry_after = self._extract_retry_after(response)
                 last_error = f"Telegram 429 rate limit on {method} (retry_after={retry_after}s)"
@@ -597,6 +660,7 @@ class Telegram_Sender:
                     continue
                 raise TelegramError(last_error)
 
+            # Retry transient 5xx responses with exponential backoff.
             if status >= 500:
                 last_error = self._redact(
                     f"Telegram {status} server error on {method}"
@@ -606,6 +670,7 @@ class Telegram_Sender:
                     continue
                 raise TelegramError(last_error)
 
+            # Non-retryable 4xx error.
             if not (200 <= status < 300):
                 body_snippet = self._redact(str(getattr(response, "text", ""))[:300])
                 raise TelegramError(
