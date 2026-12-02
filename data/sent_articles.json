@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEpseExoSWlaSWRpR0t1Z2xuZC1RVVVhRlFRR19GSkJpdFoxTzc3RGZFZTdUclNJWXREM3pwUUhkaVpyUmpqUlRoVlgzcmp3QWtvY1Q0V3dEWlNLRFBOQXN4NG0wbk5pSTVueVJuVnVmVVBEaVF5NDhmLXFSRWp4Y0FsWEE3NjJiVWI1bFRJMGJEcUlPMlBF0gGaAUFVX3lxTE5EMkJMWmJXek9ScDNoLTVVcnJjX3EtS3RqRDFUT2FWWFl2VUF5alZha3ppSGVuaTRTdUpCd05Ob1RPMmNnaDhoN1RnUVN1NkhNRTFaaHZGeERQWFlqSlc2QjZHRi1pajc4UmxkM05fa0tScDRoWF96RFZBM0ZucnAwT1p2U2c3cl9lSVZKZ0FKUUxVWWppLUFGQXc?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Former Armenian President Arrested On Corruption Charges - Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEpseExoSWlaSWRpR0t1Z2xuZC1RVVVhRlFRR19GSkJpdFoxTzc3RGZFZTdUclNJWXREM3pwUUhkaVpyUmpqUlRoVlgzcmp3QWtvY1Q0V3dEWlNLRFBOQXN4NG0wbk5pSTVueVJuVnVmVVBEaVF5NDhmLXFSRWp4Y0FsWEE3NjJiVWI1bFRJMGJEcUlPMlBF0gGaAUFVX3lxTE5EMkJMWmJXek9ScDNoLTVVcnJjX3EtS3RqRDFUT2FWWFl2VUF5alZha3ppSGVuaTRTdUpCd05Ob1RPMmNnaDhoN1RnUVN1NkhNRTFaaHZGeERQWFlqSlc2QjZHRi1pajc4UmxkM05fa0tScDRoWF96RFZBM0ZucnAwT1p2U2c3cl9lSVZKZ0FKUUxVWWppLUFGQXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Radio Free Europe/Radio Liberty",
+      "pipeline": "crime",
+      "published_ts": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-02T09:49:34.936213+00:00",
+      "status": "sent",
+      "headline": "Mantan Presiden Armenia Ditangkap Atas Tuduhan Korupsi Berat",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5893783/lima-identitas-baru-terungkap-total-22-korban-kebakaran-pabrik-fam",
+      "title": "Lima identitas baru terungkap total 22 korban kebakaran pabrik FAM",
+      "url": "https://www.antaranews.com/berita/5893783/lima-identitas-baru-terungkap-total-22-korban-kebakaran-pabrik-fam",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 16:47:45 +0700",
+      "sent_ts": "2026-12-02T09:50:17.154123+00:00",
+      "status": "sent",
+      "headline": "Tim DVI Polda Banten Identifikasi 22 Korban Kebakaran PT FAM",
+      "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/news/1078534",
+      "title": "Armenia PM travels to Russia on working visit",
+      "url": "https://news.am/en/news/1078534",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 11:19:00 +0400",
+      "sent_ts": "2026-12-02T09:50:44.198346+00:00",
+      "status": "sent",
+      "headline": "PM Nikol Pashinyan Bertolak ke Rusia untuk Pertemuan Bilateral",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5893759/dpr-minta-investasi-asing-prioritas-bahan-baku-kendaraan-listrik-lokal",
+      "title": "DPR minta investasi asing prioritas bahan baku kendaraan listrik lokal",
+      "url": "https://www.antaranews.com/berita/5893759/dpr-minta-investasi-asing-prioritas-bahan-baku-kendaraan-listrik-lokal",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 16:42:30 +0700",
+      "sent_ts": "2026-12-02T09:51:16.548158+00:00",
+      "status": "sent",
+      "headline": "DPR Desak Investasi Asing EV Prioritaskan Kebutuhan Industri Domestik",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261202162313-12-1434199/pigai-minta-kapolri-evaluasi-kapolda-sultra-buntut-bentrok-kendari",
+      "title": "Pigai Minta Kapolri Evaluasi Kapolda Sultra Buntut Bentrok Kendari",
+      "url": "https://www.cnnindonesia.com/nasional/20261202162313-12-1434199/pigai-minta-kapolri-evaluasi-kapolda-sultra-buntut-bentrok-kendari",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 02 Dec 2026 16:47:26 +0700",
+      "sent_ts": "2026-12-02T09:51:44.923587+00:00",
+      "status": "sent",
+      "headline": "Menteri HAM Desak Kapolri Evaluasi Kapolda Sultra Pasca Bentrok Kendari",
+      "category": "security"
+    }
+  ]
+}
