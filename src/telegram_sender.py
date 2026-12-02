@@ -184,26 +184,35 @@ def format_post(
     )
 
     # Premium editorial layout:
-    # - When WNI relevance is present, keep the 2-paragraph summary clean and
-    #   highlight the WNI relevance inside a standout Telegram <blockquote>.
-    # - Otherwise, highlight the lead paragraph in a <blockquote>.
+    # - When a branded poster PNG is attached, Paragraph 1 and the WNI relevance
+    #   briefing are ALREADY rendered inside the poster. Keep the Telegram
+    #   caption crisp and non-redundant: headline + meta (for Telegram search),
+    #   only continuation paragraphs (paragraphs[1:]) if any, and source/footer.
+    # - Without a poster (video / raw photo / text-only), include the full body
+    #   and the standout WNI relevance <blockquote>.
     paragraphs = [p.strip() for p in re.split(r"\n\s*\n", clean_body_raw) if p.strip()]
-    if clean_relevance:
-        body_html = "\n\n".join(html.escape(p) for p in paragraphs)
-    elif len(paragraphs) >= 2:
-        lead_html = f"<blockquote>{html.escape(paragraphs[0])}</blockquote>"
-        rest_html = "\n\n".join(html.escape(p) for p in paragraphs[1:])
-        body_html = f"{lead_html}\n\n{rest_html}"
+    sections = [f"{header_line}\n{meta_line}"]
+
+    if poster_bytes:
+        extra_paragraphs = paragraphs[1:] if len(paragraphs) >= 2 else []
+        if extra_paragraphs:
+            sections.append("\n\n".join(html.escape(p) for p in extra_paragraphs))
     else:
-        body_html = html.escape(clean_body_raw)
+        if clean_relevance:
+            body_html = "\n\n".join(html.escape(p) for p in paragraphs)
+        elif len(paragraphs) >= 2:
+            lead_html = f"<blockquote>{html.escape(paragraphs[0])}</blockquote>"
+            rest_html = "\n\n".join(html.escape(p) for p in paragraphs[1:])
+            body_html = f"{lead_html}\n\n{rest_html}"
+        else:
+            body_html = html.escape(clean_body_raw)
+        sections.append(body_html)
 
-    sections = [f"{header_line}\n{meta_line}", body_html]
-
-    if clean_relevance:
-        sections.append(
-            "<blockquote>💡 <b>Kenapa relevan untuk WNI di Armenia:</b>\n"
-            f"{html.escape(clean_relevance)}</blockquote>"
-        )
+        if clean_relevance:
+            sections.append(
+                "<blockquote>💡 <b>Kenapa relevan untuk WNI di Armenia:</b>\n"
+                f"{html.escape(clean_relevance)}</blockquote>"
+            )
 
     # Embedded video link when there is no direct MP4 video.
     if embed_video and _is_http_url(embed_video) and not direct_video:
