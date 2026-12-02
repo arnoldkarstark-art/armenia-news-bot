@@ -1,0 +1,203 @@
+# Armenia & Indonesia News Bot Configuration
+gemini_model: "gemini-2.5-flash"          # or "gemini-3-flash-preview"
+http_timeout_seconds: 20                  # applied to all outbound HTTP
+max_published_per_run: 6                  # global publish cap across pipelines
+post_delay_seconds: 20                    # inter-post delay; 0 disables
+dry_run: false                            # sanitized previews, no Telegram send
+retention_days: 30                        # dedup pruning window
+log_level: "INFO"                         # DEBUG | INFO | WARNING | ERROR
+storage_path: "data/sent_articles.json"   # dedup store location
+
+# Telegram destinations: posts and daily digests are delivered to every target.
+# Supports channels (@channel), supergroups (@group), and forum topics (message_thread_id).
+telegram_targets:
+  - chat_id: "-1003753977960"
+    label: "Armenia Hari Ini (@ArmeniaUpdateID)"
+  - chat_id: "-1003992801500"
+    message_thread_id: 2351
+    label: "Indo-Armenia / News Update ID-AM"
+
+# Batch triage ranks all prefiltered candidates in ONE Gemini call and removes
+# semantic duplicates of recently published stories before full-text fetch/rewrite.
+triage:
+  enabled: true
+  min_importance: 6                       # 1-10 scale; skip low-impact filler
+  recent_headlines_context: 20            # recent sent headlines passed to triage
+  max_candidates: 30                      # cap candidates sent into a single triage call
+  title_similarity_threshold: 0.65        # local Jaccard dedup across outlets
+
+# Quiet hours send non-breaking news silently (disable_notification=true).
+# UTC+7 = WIB (Indonesia); UTC+4 = AMT (Armenia).
+quiet_hours:
+  enabled: true
+  timezone_offset_hours: 7
+  start_hour: 23                          # 23:00 WIB
+  end_hour: 6                             # 06:00 WIB
+
+footer:
+  enabled: true
+  text: "📢 @ArmeniaUpdateID"
+
+image:
+  min_width: 200
+  min_height: 200
+  reject_patterns: ["1x1", "pixel", "track", "logo", "sprite", "avatar", "icon"]
+  disable_link_preview: false
+  include_video: true                     # extract & send MP4 videos or add video button
+  poster_fallback: true                   # generate HD editorial poster when no video/photo exists
+  max_article_chars: 1800                 # clean lead article text extracted for Gemini
+  inline_buttons: true                    # add "Baca Sumber Asli" / "Tonton Video" buttons
+
+pipelines:
+  general:
+    enabled: true
+    flag: "🇦🇲"
+    region: "Armenia"
+    source_language: "en"
+    max_fetch: 10
+    max_publish: 3
+    body_word_limit: 120
+    feed_urls:
+      - "https://news.am/eng/rss/"
+      - "https://armenpress.am/en/rss"
+      - "https://hetq.am/en/rss"
+      - "https://oc-media.org/feed/"
+    keywords:
+      - armenia
+      - yerevan
+      - armenian government
+      - pashinyan
+      - politics
+      - economy
+      - military
+      - security
+      - border
+      - diplomacy
+      - foreign relations
+      - azerbaijan
+      - georgia
+      - russia
+      - turkey
+      - iran
+      - south caucasus
+      - visa
+      - flight
+      - diaspora
+    excluded_topics:
+      - archaeology
+      - fossil
+      - prehistoric
+      - ancient history
+      - science discovery
+      - wildlife
+      - animal
+      - entertainment
+      - celebrity
+      - sport
+      - football
+      - chess tournament
+      - tourism promotion
+      - monument
+      - festival
+      - culture
+      - lifestyle
+
+  crime:
+    enabled: true
+    flag: "🇦🇲"
+    region: "Armenia"
+    source_language: "en"
+    max_fetch: 12
+    max_publish: 2
+    body_word_limit: 100
+    feed_urls:
+      - "https://news.google.com/rss/search?q=(%22Armenia%22+OR+%22Yerevan%22)+(%22fraud%22+OR+%22scam%22+OR+%22gambling%22+OR+%22casino%22+OR+%22betting%22+OR+%22money+laundering%22+OR+%22arrest%22+OR+%22arrested%22+OR+%22investigation%22+OR+%22corruption%22+OR+%22police%22+OR+%22raid%22+OR+%22prosecution%22)&hl=en-US&gl=US&ceid=US:en"
+      - "https://hetq.am/en/rss"
+    keywords:
+      - fraud
+      - scam
+      - cybercrime
+      - gambling
+      - casino
+      - illegal betting
+      - money laundering
+      - corruption
+      - police investigation
+      - arrest
+      - prosecution
+      - raid
+      - organized crime
+      - deportation
+      - public safety
+      - detention
+      - smuggling
+    excluded_topics: []
+
+  indonesia:
+    enabled: true
+    flag: "🇮🇩"
+    region: "Indonesia"
+    source_language: "id"
+    max_fetch: 10
+    max_publish: 2
+    body_word_limit: 110
+    feed_urls:
+      - "https://www.antaranews.com/rss/terkini.xml"
+      - "https://www.cnnindonesia.com/nasional/rss"
+      - "https://www.cnnindonesia.com/ekonomi/rss"
+      - "https://rss.tempo.co/nasional"
+      - "https://news.detik.com/berita/rss"
+      - "https://www.cnbcindonesia.com/news/rss"
+    keywords:
+      - indonesia
+      - jakarta
+      - prabowo
+      - pemerintah
+      - presiden
+      - dpr
+      - menteri
+      - kementerian
+      - kebijakan
+      - ekonomi
+      - rupiah
+      - bank indonesia
+      - inflasi
+      - pajak
+      - subsidi
+      - bbm
+      - bencana
+      - gempa
+      - banjir
+      - gunung
+      - kpk
+      - korupsi
+      - polri
+      - kejaksaan
+      - tni
+      - hukum
+      - paspor
+      - imigrasi
+      - wni
+      - kemlu
+      - penerbangan
+      - kesehatan
+      - pendidikan
+      - keamanan
+    excluded_topics:
+      - zodiak
+      - ramalan
+      - selebriti
+      - artis
+      - gosip
+      - sinetron
+      - drakor
+      - resep
+      - kuliner
+      - wisata
+      - liga inggris
+      - liga spanyol
+      - sepak bola
+      - hasil pertandingan
+      - jadwal bola
+      - horoskop
+      - viral tiktok
