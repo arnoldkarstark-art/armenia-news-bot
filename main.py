@@ -178,9 +178,13 @@ class NewsBotOrchestrator:
         # ------------------------------------------------------------------
         # Stage 2: Batched Gemini Triage (1 call ranks & semantically dedups)
         # ------------------------------------------------------------------
+        # Interleave candidates round-robin across pipelines so Armenia feeds
+        # never crowd out Indonesia candidates before slicing max_candidates.
+        balanced_candidates = _interleave_by_pipeline(candidates)
+
         winners: list[tuple[Article, PipelineConfig]]
-        if self._config.triage.enabled and len(candidates) > 0:
-            batch = candidates[: self._config.triage.max_candidates]
+        if self._config.triage.enabled and len(balanced_candidates) > 0:
+            batch = balanced_candidates[: self._config.triage.max_candidates]
             recent = self._storage.recent_headlines(
                 limit=self._config.triage.recent_headlines_context
             )
@@ -222,7 +226,7 @@ class NewsBotOrchestrator:
                 )
                 winners = batch
         else:
-            winners = candidates
+            winners = balanced_candidates
 
         # ------------------------------------------------------------------
         # Stage 3: Enrich, Rewrite, Validate, and Publish winners
@@ -517,12 +521,17 @@ class NewsBotOrchestrator:
             and is_quiet_hours(self._config.quiet_hours, now=self._now())
         )
 
-        # Prepare HD editorial poster when no video/photo exists (and as lazy fallback).
+        # Prepare branded 1200x900 broadcast poster:
+        # - poster_mode == "always": composite the source photo (when available)
+        #   into a magazine-style editorial card, or render dark-mode typographic
+        #   card when no valid source photo exists.
+        # - poster_mode == "fallback": render poster only when no video/photo exists.
         lead_excerpt = (
             result.body.split("\n\n", 1)[0].strip() if result.body else ""
         )
+        poster_mode = (self._config.image.poster_mode or "always").strip().lower()
 
-        def _make_poster() -> bytes | None:
+        def _make_poster(source_image_bytes: bytes | None = None) -> bytes | None:
             return generate_news_poster(
                 result.headline,
                 category=result.category,
@@ -531,17 +540,24 @@ class NewsBotOrchestrator:
                 excerpt=lead_excerpt,
                 brand=self._brand_handle(),
                 date_label=self._now().strftime("%d %b %Y").upper(),
+                source_image_bytes=source_image_bytes,
             )
 
-        poster_bytes = (
-            _make_poster()
-            if (
-                self._config.image.poster_fallback
-                and not media.video_url
-                and not media.image_url
+        poster_bytes: bytes | None = None
+        if poster_mode == "always" and not media.video_url:
+            src_bytes = (
+                self._sender.download_image_bytes(media.image_url)
+                if media.image_url
+                else None
             )
-            else None
-        )
+            poster_bytes = _make_poster(source_image_bytes=src_bytes)
+        elif (
+            poster_mode == "fallback"
+            and self._config.image.poster_fallback
+            and not media.video_url
+            and not media.image_url
+        ):
+            poster_bytes = _make_poster(source_image_bytes=None)
 
         try:
             post = format_post(
@@ -625,6 +641,34 @@ class NewsBotOrchestrator:
             if token.startswith("@"):
                 return token
         return "@ArmeniaUpdateID"
+
+
+def _interleave_by_pipeline(
+    candidates: list[tuple[Article, PipelineConfig]],
+) -> list[tuple[Article, PipelineConfig]]:
+    """Round-robin interleave candidates across pipelines so every region gets fair triage slots."""
+    buckets: dict[str, list[tuple[Article, PipelineConfig]]] = {}
+    order: list[str] = []
+    for item in candidates:
+        name = item[1].name
+        if name not in buckets:
+            buckets[name] = []
+            order.append(name)
+        buckets[name].append(item)
+
+    interleaved: list[tuple[Article, PipelineConfig]] = []
+    idx = 0
+    while True:
+        added = False
+        for name in order:
+            bucket = buckets[name]
+            if idx < len(bucket):
+                interleaved.append(bucket[idx])
+                added = True
+        if not added:
+            break
+        idx += 1
+    return interleaved
 
 
 def build_services(
