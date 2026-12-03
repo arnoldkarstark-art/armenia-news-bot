@@ -162,3 +162,7 @@ jobs:
           else
             echo "No changes to data/sent_articles.json; skipping commit."
           fi
+
+      - name: News slot ready for ABC video relay
+        if: github.event_name == 'schedule' && github.event.schedule != '30 17 * * *'
+        run: echo "Scheduled news workflow completed."
