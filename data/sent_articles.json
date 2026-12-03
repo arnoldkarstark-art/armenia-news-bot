@@ -588,6 +588,54 @@
       "status": "sent",
       "headline": "DPR Duga Kerusuhan Kendari Melibatkan Mobilisasi Massa Terencana",
       "category": "security"
+    },
+    {
+      "id": "https://hetq.am/en/article/185917",
+      "title": "Armenia’s Civil Aviation Committee Suspends Armenian Airlines’ Operating Certificate",
+      "url": "https://hetq.am/en/article/185917",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 12:02:00 +0400",
+      "sent_ts": "2026-12-03T14:14:48.793891+00:00",
+      "status": "sent",
+      "headline": "Komite Penerbangan Sipil Armenia Bekukan Izin Maskapai Armenian Airlines",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261203191142-20-1434747/imigrasi-buka-10629-lowongan-cpns-untuk-lulusan-slta-hingga-s2",
+      "title": "Imigrasi Buka 10.629 Lowongan CPNS untuk Lulusan SLTA hingga S2",
+      "url": "https://www.cnnindonesia.com/nasional/20261203191142-20-1434747/imigrasi-buka-10629-lowongan-cpns-untuk-lulusan-slta-hingga-s2",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 19:50:52 +0700",
+      "sent_ts": "2026-12-03T14:15:20.850598+00:00",
+      "status": "sent",
+      "headline": "Kementerian Imigrasi Buka 10.629 Formasi CPNS 2026",
+      "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1078869",
+      "title": "OSCE Chairman-in-Office welcomes prospect of signing Armenia-Azerbaijan peace agreement",
+      "url": "https://news.am/en/news/1078869",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 15:33:00 +0400",
+      "sent_ts": "2026-12-03T14:15:52.735769+00:00",
+      "status": "sent",
+      "headline": "OSCE Sambut Positif Prospek Perjanjian Damai Armenia-Azerbaijan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRzZGSkhWSEF3b1hsTzRxQmMtSDN4V1BiNVBBdVZYWFdvSmhDOFJsWngzMVpROHVZX2VBUzAxeFhBNmh2VGpRQURNc1Z0ajR6S0tfS05UX2Z2V2cxM2hyZ0I4ZThOUkxRSmdGQWV3UFpub2txTnlvb19zUGU3MFB1RUtsaWVlUElGOUgwTVJmVWFaUzVrdjFvZmVNU3pJYmFDT2JEZFFB",
+      "title": "Armenia Approves Website Blocking Rules for Unlicensed Gambling Operators - iGamingToday.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRzZGSkhWSEF3b1hsTzRxQmMtSDN4V1BiNVBBdVZYWFdvSmhDOFJsWngzMVpROHVZX2VBUzAxeFhBNmh2VGpRQURNc1Z0ajR6S0tfS05UX2Z2V2cxM2hyZ0I4ZThOUkxRSmdGQWV3UFpub2txTnlvb19zUGU3MFB1RUtsaWVlUElGOUgwTVJmVWFaUzVrdjFvZmVNU3pJYmFDT2JEZFFB?oc=5",
+      "source": "iGamingToday.com",
+      "pipeline": "crime",
+      "published_ts": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "sent_ts": "2026-12-03T14:16:18.854009+00:00",
+      "status": "sent",
+      "headline": "Armenia Perketat Blokir Situs Judi Online Ilegal",
+      "category": "crime"
     }
   ]
 }
