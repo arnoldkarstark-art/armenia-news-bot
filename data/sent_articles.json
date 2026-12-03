@@ -636,6 +636,78 @@
       "status": "sent",
       "headline": "Armenia Perketat Blokir Situs Judi Online Ilegal",
       "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1078918",
+      "title": "FM: Azerbaijan welcomes start of TRIPP project work in Armenia",
+      "url": "https://news.am/en/news/1078918",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 18:32:00 +0400",
+      "sent_ts": "2026-12-03T16:00:55.863974+00:00",
+      "status": "sent",
+      "headline": "Azerbaijan Sambut Proyek TRIPP dan Puji Perdamaian Kaukasus",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREtJWG55QzJ3a2dLYUJGMHl6SVp2YkpfT0hiem1ncWI2amJybGN3OC0xSXMwQjNDN1RKS2V0eXc5YkpwLXpnS1Z3UC1NakJOYkczb3dCMFpBdnk1Y3lMdmZkajlPU0Y2QXRXaFJQU2RNZjBrM3c0V2pNMEZ6czFyZzNrM256ZVMyMHpidWcxUkNhMWd2Qkt0cW1VUFgyMF9lakE?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenia detains former President Kocharyan on corruption charges - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREtJWG55QzJ3a2dLYUJGMHl6SVp2YkpfT0hiem1ncWI2amJybGN3OC0xSXMwQjNDN1RKS2V0eXc5YkpwLXpnS1Z3UC1NakJOYkczb3dCMFpBdnk1Y3lMdmZkajlPU0Y2QXRXaFJQU2RNZjBrM3c0V2pNMEZ6czFyZzNrM256ZVMyMHpidWcxUkNhMWd2Qkt0cW1VUFgyMF9lakE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Euronews.com",
+      "pipeline": "crime",
+      "published_ts": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-03T16:01:37.892201+00:00",
+      "status": "sent",
+      "headline": "Eks Presiden Armenia Kocharyan Ditahan Atas Dugaan Kasus Korupsi",
+      "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1078912",
+      "title": "Trump comments on Nobel Peace Prize committee head’s dismissal, cites Azerbaijan leader’s statement",
+      "url": "https://news.am/en/news/1078912",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 17:59:00 +0400",
+      "sent_ts": "2026-12-03T16:02:19.008428+00:00",
+      "status": "sent",
+      "headline": "Trump Singgung Pernyataan Aliyev soal Perdamaian Kaukasus di White House",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5897547/pemprov-siapkan-langkah-kontingensi-bagi-warga-ntb-di-papua",
+      "title": "Pemprov siapkan langkah kontingensi bagi warga NTB di Papua",
+      "url": "https://www.antaranews.com/berita/5897547/pemprov-siapkan-langkah-kontingensi-bagi-warga-ntb-di-papua",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 22:52:31 +0700",
+      "sent_ts": "2026-12-03T16:03:26.506348+00:00",
+      "status": "sent",
+      "headline": "Pemprov NTB Siapkan Langkah Kontingensi Amankan Warga di Papua",
+      "category": "security"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5897503/danantara-indonesia-perluas-investasi-sektor-energi-di-new-asia-forum",
+      "title": "Danantara Indonesia perluas investasi sektor energi di New Asia Forum",
+      "url": "https://www.antaranews.com/video/5897503/danantara-indonesia-perluas-investasi-sektor-energi-di-new-asia-forum",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 22:47:20 +0700",
+      "sent_ts": "2026-12-03T16:04:03.206448+00:00",
+      "status": "sent",
+      "headline": "Danantara Jajaki Ekspansi Investasi Energi Senilai USD194 Miliar",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1078881",
+      "title": "US dollar exchange rate comparatively stable, euro slightly down in Armenia",
+      "url": "https://news.am/en/news/1078881",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 16:02:00 +0400",
+      "sent_ts": "2026-12-03T16:04:32.478237+00:00",
+      "status": "sent",
+      "headline": "Kurs Dolar AS Relatif Stabil Terhadap Dram Armenia",
+      "category": "economy"
     }
   ]
 }
