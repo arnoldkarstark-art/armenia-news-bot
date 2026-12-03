@@ -408,6 +408,66 @@
       "status": "sent",
       "headline": "DPR Janji Tampung Aspirasi Reuni 212 Usut Kasus KM 50",
       "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/video/1078690",
+      "title": "Pashinyan to Putin: Relations with Russia remain a strategic direction for Armenia",
+      "url": "https://news.am/en/video/1078690",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 20:32:00 +0400",
+      "sent_ts": "2026-12-03T05:37:16.507066+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Tegaskan Hubungan dengan Rusia Tetap Jadi Arah Strategis",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261203112004-532-1434490/prabowo-beber-proyek-raksasa-ri-giant-sea-wall-hingga-smart-cities",
+      "title": "Prabowo Beber Proyek Raksasa RI: Giant Sea Wall hingga Smart Cities",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203112004-532-1434490/prabowo-beber-proyek-raksasa-ri-giant-sea-wall-hingga-smart-cities",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 11:27:45 +0700",
+      "sent_ts": "2026-12-03T05:37:42.575993+00:00",
+      "status": "sent",
+      "headline": "Prabowo Umumkan Proyek Raksasa Giant Sea Wall dan Smart City",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261203105858-532-1434471/prabowo-cerita-bakal-tutup-650-bumn-di-forum-internasional",
+      "title": "Prabowo Cerita Bakal Tutup 650 BUMN di Forum Internasional",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203105858-532-1434471/prabowo-cerita-bakal-tutup-650-bumn-di-forum-internasional",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 11:12:12 +0700",
+      "sent_ts": "2026-12-03T05:38:08.734014+00:00",
+      "status": "sent",
+      "headline": "Presiden Prabowo Pangkas 650 BUMN hingga Akhir Tahun Ini",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261203121316-25-1434515/menko-pm-muhaimin-sambut-pengesahan-uu-reforma-agraria",
+      "title": "Menko PM Muhaimin Sambut Pengesahan UU Reforma Agraria",
+      "url": "https://www.cnnindonesia.com/nasional/20261203121316-25-1434515/menko-pm-muhaimin-sambut-pengesahan-uu-reforma-agraria",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 12:36:16 +0700",
+      "sent_ts": "2026-12-03T05:38:35.178688+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Sahkan UU Reforma Agraria untuk Putus Rantai Kemiskinan",
+      "category": "government"
+    },
+    {
+      "id": "https://hetq.am/en/article/185886",
+      "title": "Pashinyan Departs for Russia to Meet with Putin",
+      "url": "https://hetq.am/en/article/185886",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 13:25:00 +0400",
+      "sent_ts": "2026-12-03T05:39:00.853574+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Terbang ke Moskow Bahas Restriksi dan Hubungan Bilateral",
+      "category": "diplomacy"
     }
   ]
 }
