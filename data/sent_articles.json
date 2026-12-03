@@ -708,6 +708,78 @@
       "status": "sent",
       "headline": "Kurs Dolar AS Relatif Stabil Terhadap Dram Armenia",
       "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/video/1078819",
+      "title": "PM Pashinyan attributes Putin’s remarks about 3 million Armenians in Russia to Russian leader’s “lack of knowledge”",
+      "url": "https://news.am/en/video/1078819",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 15:25:00 +0400",
+      "sent_ts": "2026-12-03T18:31:59.400981+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Sebut Putin Kurang Data soal Diaspora Armenia di Rusia",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3E3UDR3YTZUdFo2b0hvd3pGRDdacENCVEdaalBweWl5WUhMdDUxSDNrYVFQU1N2QmdOUFhuanJ1dzZWR1pxZEFoWUg0LW5hSFJONmlUei1UQl8zd3B0bzVkWXoyZ2REenVJdHF2LWdJN2NKWnltaW93UlR0Rk12RGNRM096bXBjd2NzeDdubw?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Azeri Soldier Indicted After Arrest in Armenia - The Armenian Mirror-Spectator",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3E3UDR3YTZUdFo2b0hvd3pGRDdacENCVEdaalBweWl5WUhMdDUxSDNrYVFQU1N2QmdOUFhuanJ1dzZWR1pxZEFoWUg0LW5hSFJONmlUei1UQl8zd3B0bzVkWXoyZ2REenVJdHF2LWdJN2NKWnltaW93UlR0Rk12RGNRM096bXBjd2NzeDdubw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "The Armenian Mirror-Spectator",
+      "pipeline": "crime",
+      "published_ts": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-03T18:32:31.824650+00:00",
+      "status": "sent",
+      "headline": "Tentara Azerbaijan Didakwa Usai Ditangkap di Armenia",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261203174435-12-1434734/kejagung-segera-limpahkan-dadan-hindayana-ke-pengadilan",
+      "title": "Kejagung Segera Limpahkan Dadan Hindayana ke Pengadilan",
+      "url": "https://www.cnnindonesia.com/nasional/20261203174435-12-1434734/kejagung-segera-limpahkan-dadan-hindayana-ke-pengadilan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 21:47:37 +0700",
+      "sent_ts": "2026-12-03T18:33:04.882471+00:00",
+      "status": "sent",
+      "headline": "Kasus Korupsi Program Makan Bergizi Gratis Segera Disidangkan",
+      "category": "crime"
+    },
+    {
+      "id": "https://hetq.am/en/article/185911",
+      "title": "Armenian Billionaire and Opposition Leader Samvel Karapetyan Transferred from Detention to House Arrest",
+      "url": "https://hetq.am/en/article/185911",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 09:18:00 +0400",
+      "sent_ts": "2026-12-03T18:33:39.819779+00:00",
+      "status": "sent",
+      "headline": "Pengadilan Armenia Pindahkan Miliarder Oposisi Samvel Karapetyan ke Tahanan Rumah",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261203210835-532-1434783/prabowo-di-tengah-banjir-kebakaran-hutan-ekonomi-ri-tumbuh-54",
+      "title": "Prabowo: Di Tengah Banjir-Kebakaran Hutan, Ekonomi RI Tumbuh 5,4%",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203210835-532-1434783/prabowo-di-tengah-banjir-kebakaran-hutan-ekonomi-ri-tumbuh-54",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 21:12:16 +0700",
+      "sent_ts": "2026-12-03T18:34:14.431139+00:00",
+      "status": "sent",
+      "headline": "Prabowo Sebut Ekonomi RI Tumbuh 5,4 Persen di Tengah Bencana",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261203203923-92-1434778/danantara-jalani-uji-tuntas-untuk-jadi-pemegang-saham-bei",
+      "title": "Danantara Jalani Uji Tuntas untuk Jadi Pemegang Saham BEI",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203203923-92-1434778/danantara-jalani-uji-tuntas-untuk-jadi-pemegang-saham-bei",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 20:43:26 +0700",
+      "sent_ts": "2026-12-03T18:34:41.655431+00:00",
+      "status": "sent",
+      "headline": "Danantara Proses Uji Tuntas Jadi Pemegang Saham BEI",
+      "category": "economy"
     }
   ]
 }
