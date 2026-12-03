@@ -528,6 +528,66 @@
       "status": "sent",
       "headline": "Menhan Tinjau Wamena Pastikan Keamanan Pascarusuh Hoaks",
       "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1078814",
+      "title": "PM Pashinyan: From January 1, 2029, protection of border with Iran, Turkey will be transferred to Armenia National Security Service",
+      "url": "https://news.am/en/news/1078814",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 12:44:00 +0400",
+      "sent_ts": "2026-12-03T11:13:29.269526+00:00",
+      "status": "sent",
+      "headline": "Armenia Ambil Alih Keamanan Perbatasan dari Rusia Mulai 2029",
+      "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1078821",
+      "title": "Premier: Armenia seriously interested in building new nuclear plant in international consortium format",
+      "url": "https://news.am/en/news/1078821",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 12:57:00 +0400",
+      "sent_ts": "2026-12-03T11:13:57.317846+00:00",
+      "status": "sent",
+      "headline": "Armenia Jajaki Konsorsium Internasional Bangun PLTN Baru",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1078823",
+      "title": "Armenia Anti-Corruption Committee: Karabakh former interior minister detained",
+      "url": "https://news.am/en/news/1078823",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 12:54:00 +0400",
+      "sent_ts": "2026-12-03T11:14:24.572512+00:00",
+      "status": "sent",
+      "headline": "Eks Menteri Nagorno-Karabakh Ditahan Terkait Kasus Korupsi Besar",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261203132836-12-1434570/polri-diminta-jelaskan-hubungan-barbuk-senjata-di-kasus-makar",
+      "title": "Pakar Duga Polri Gamang Hadapi Kasus Makar Listyo",
+      "url": "https://www.cnnindonesia.com/nasional/20261203132836-12-1434570/polri-diminta-jelaskan-hubungan-barbuk-senjata-di-kasus-makar",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 17:58:05 +0700",
+      "sent_ts": "2026-12-03T11:14:59.535531+00:00",
+      "status": "sent",
+      "headline": "Pakar Pertanyakan Barang Bukti Senjata dalam Kasus Makar Eks Kapolri",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261203165608-32-1434694/komisi-iii-yakini-ada-cipta-kondisi-di-balik-kerusuhan-kendari",
+      "title": "Komisi III Yakini Ada Cipta Kondisi di Balik Kerusuhan Kendari",
+      "url": "https://www.cnnindonesia.com/nasional/20261203165608-32-1434694/komisi-iii-yakini-ada-cipta-kondisi-di-balik-kerusuhan-kendari",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 17:20:25 +0700",
+      "sent_ts": "2026-12-03T11:15:29.932534+00:00",
+      "status": "sent",
+      "headline": "DPR Duga Kerusuhan Kendari Melibatkan Mobilisasi Massa Terencana",
+      "category": "security"
     }
   ]
 }
