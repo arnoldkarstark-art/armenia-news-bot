@@ -118,6 +118,9 @@ def normalize_url(url: str) -> str:
     return urlunsplit((scheme, netloc, path, query, ""))
 
 
+CITIZEN_VIDEO_ID_PREFIX = "citizen-video:"
+
+
 def compute_article_id(article: Article, canonical_url: str = "") -> str:
     """Compute a stable ``Article_ID`` from canonical URL, GUID, or title hash."""
     norm_url = normalize_url(canonical_url) or normalize_url(article.link)
@@ -251,6 +254,8 @@ class Storage:
         if not title or threshold <= 0.0:
             return False
         for rec in self._records.values():
+            if rec.id.startswith(CITIZEN_VIDEO_ID_PREFIX):
+                continue
             if title_similarity(title, rec.title) >= threshold:
                 return True
             if rec.headline and title_similarity(title, rec.headline) >= threshold:
@@ -308,7 +313,7 @@ class Storage:
         if limit <= 0:
             return []
         ordered = sorted(
-            self._records.values(),
+            (rec for rec in self._records.values() if not rec.id.startswith(CITIZEN_VIDEO_ID_PREFIX)),
             key=lambda r: _parse_iso_ts(r.sent_ts) or datetime.min.replace(tzinfo=timezone.utc),
             reverse=True,
         )
@@ -332,6 +337,8 @@ class Storage:
 
         recent: list[tuple[datetime, SentRecord]] = []
         for rec in self._records.values():
+            if rec.id.startswith(CITIZEN_VIDEO_ID_PREFIX):
+                continue
             ts = _parse_iso_ts(rec.sent_ts)
             if ts is not None and ts >= cutoff:
                 recent.append((ts, rec))

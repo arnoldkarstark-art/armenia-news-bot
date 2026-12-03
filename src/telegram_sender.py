@@ -436,6 +436,8 @@ class Telegram_Sender:
                 )
                 return
             except TelegramError as exc:
+                if post.require_video:
+                    raise
                 if self._logger:
                     self._logger.warning(
                         "sendVideo failed (%s); falling back to photo/poster.",

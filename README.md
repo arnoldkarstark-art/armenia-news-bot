@@ -94,3 +94,37 @@ Edit [config.yaml](config.yaml) to:
 - Switch `gemini_model` (e.g., `"gemini-2.5-flash"` or `"gemini-3-flash-preview"`).
 - Enable/disable individual pipelines (`general`, `crime`, `indonesia`) or adjust `max_publish` / `feed_urls` / `keywords`.
 - Tune `triage.min_importance`, `quiet_hours`, `image.include_video`, or `footer.text`.
+
+### Curated eyewitness videos from Indonesia and Armenia
+
+Add one entry per approved clip to `data/citizen_videos.json`. The regular news
+run finishes the existing RSS and poster pipeline first, then sends at
+most one extra curated clip. RSS and poster limits still apply to RSS stories.
+Keep the queue empty when no clip is ready.
+
+```json
+[
+  {
+    "country": "AM",
+    "recorded_at": "2026-12-03T09:15:00+04:00",
+    "location": "Yerevan, Armenia",
+    "headline": "Judul berita dalam bahasa Indonesia",
+    "summary": "Jelaskan kejadian, dampaknya, dan informasi praktis untuk pembaca.",
+    "credit": "Nama atau akun perekam",
+    "source_url": "https://example.org/original-post",
+    "video_url": "https://example.org/approved-clip.mp4",
+    "reuse_approved": false
+  }
+]
+```
+
+Use `AM` for Armenia and `ID` for Indonesia. Enter the recording time
+with its UTC offset. Replace the example URLs with the original post and a
+direct HTTPS URL for an approved MP4 that Telegram can fetch. Set
+`reuse_approved` to `true` after verifying the location, time, source, and
+permission to republish. Clips older than 48 hours and clips already sent
+for the same source URL are skipped. Keep media URLs publicly readable and
+free of credentials. The Telegram sender retries eligible failures using
+its existing retry policy. A failed video does not fall back to a text post.
+
+For a preview run `python main.py --dry-run --pipeline all`.
