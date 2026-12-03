@@ -468,6 +468,66 @@
       "status": "sent",
       "headline": "Pashinyan Terbang ke Moskow Bahas Restriksi dan Hubungan Bilateral",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261203132759-20-1434569/5-warga-sulsel-jadi-korban-tewas-kerusuhan-di-wamena",
+      "title": "5 Warga Sulsel Jadi Korban Tewas Kerusuhan di Wamena",
+      "url": "https://www.cnnindonesia.com/nasional/20261203132759-20-1434569/5-warga-sulsel-jadi-korban-tewas-kerusuhan-di-wamena",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 14:00:03 +0700",
+      "sent_ts": "2026-12-03T07:13:31.222285+00:00",
+      "status": "sent",
+      "headline": "Polda Sulsel Jamin Keamanan Menyusul Kerusuhan Maut di Wamena",
+      "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1078713",
+      "title": "Risks of Armenia's possible withdrawal from Eurasian Economic Union have been calculated in advance, Russia deputy PM says",
+      "url": "https://news.am/en/news/1078713",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 22:26:00 +0400",
+      "sent_ts": "2026-12-03T07:13:55.830645+00:00",
+      "status": "sent",
+      "headline": "Rusia Hitung Risiko Potensi Keluarnya Armenia dari EAEU",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1078708",
+      "title": "Russia deputy defense minister: Keeping of Russian military base in Gyumri largely depends on Armenia's wish",
+      "url": "https://news.am/en/news/1078708",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 02 Dec 2026 21:58:00 +0400",
+      "sent_ts": "2026-12-03T07:14:21.788819+00:00",
+      "status": "sent",
+      "headline": "Nasib Pangkalan Militer Rusia di Gyumri Tergantung Yerevan",
+      "category": "security"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5895975/kemenkeu-potensi-pajak-tak-dipungut-2025-sebesar-rp5236-triliun",
+      "title": "Kemenkeu: Potensi pajak tak dipungut 2025 sebesar Rp523,6 triliun",
+      "url": "https://www.antaranews.com/berita/5895975/kemenkeu-potensi-pajak-tak-dipungut-2025-sebesar-rp5236-triliun",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 14:02:03 +0700",
+      "sent_ts": "2026-12-03T07:15:18.746140+00:00",
+      "status": "sent",
+      "headline": "Kemenkeu Catat Potensi Pajak Tak Dipungut 2025 Capai Rp523,6 Triliun",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261203130212-12-1434554/menhan-tinjau-wamena-usai-rusuh-fokus-pulihkan-keamanan-ekonomi",
+      "title": "Menhan Tinjau Wamena Usai Rusuh, Fokus Pulihkan Keamanan-Ekonomi",
+      "url": "https://www.cnnindonesia.com/nasional/20261203130212-12-1434554/menhan-tinjau-wamena-usai-rusuh-fokus-pulihkan-keamanan-ekonomi",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 03 Dec 2026 13:14:37 +0700",
+      "sent_ts": "2026-12-03T07:15:48.195505+00:00",
+      "status": "sent",
+      "headline": "Menhan Tinjau Wamena Pastikan Keamanan Pascarusuh Hoaks",
+      "category": "security"
     }
   ]
 }
