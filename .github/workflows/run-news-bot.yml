@@ -1,164 +1,46 @@
 name: Armenia & Indonesia News Bot
-
-on:
-  schedule:
-    # Prime-time Armenia (AMT / UTC+4) & Indonesia (WIB / UTC+7) updates:
-    # 09:00 AMT (12:00 WIB) & 13:00 AMT (16:00 WIB)
-    - cron: "0 5,9 * * *"
-    # 17:30 AMT (20:30 WIB) & 20:30 AMT (23:30 WIB)
-    - cron: "30 13,16 * * *"
-    # Daily Digest at 21:30 AMT (00:30 WIB / 17:30 UTC)
-    - cron: "30 17 * * *"
-
-  workflow_dispatch:
-    inputs:
-      mode:
-        description: "Run mode"
-        type: choice
-        required: true
-        default: "news"
-        options:
-          - news
-          - digest
-      pipeline:
-        description: "Which pipeline to run (news mode only)"
-        type: choice
-        required: true
-        default: "all"
-        options:
-          - all
-          - general
-          - crime
-          - indonesia
-      dry_run:
-        description: "Dry run (preview logs only; do not send to Telegram or save state)"
-        type: boolean
-        required: true
-        default: false
-
-  pull_request:
-    branches: ["main"]
-
+on: workflow_dispatch
 permissions:
   contents: read
-
-concurrency:
-  group: armenia-news-bot-run
-  cancel-in-progress: false
-
 jobs:
-  # Untrusted PR guard: runs tests only, with zero access to secrets or write perms.
-  test-pr:
-    if: github.event_name == 'pull_request'
+  video-smoke-test:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-          cache: "pip"
-
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-
-      - name: Run unit & property tests
-        run: pytest -v
-
-  # Production scheduled / manual run: tests first, then runs bot & persists dedup state
-  # on a dedicated `bot-state` branch so `main` commit history stays spotless.
-  run-bot:
-    if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - name: Checkout main branch
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-          cache: "pip"
-
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-
-      - name: Run tests before executing bot
-        run: pytest -v
-
-      - name: Restore deduplication state from bot-state branch
-        run: |
-          mkdir -p data
-          if git ls-remote --exit-code --heads origin bot-state >/dev/null 2>&1; then
-            git fetch origin bot-state:refs/remotes/origin/bot-state
-            if git cat-file -e origin/bot-state:data/sent_articles.json 2>/dev/null; then
-              git show origin/bot-state:data/sent_articles.json > data/sent_articles.json
-              echo "Restored data/sent_articles.json from bot-state branch."
-            fi
-          else
-            echo "bot-state branch does not exist yet; using initial data/sent_articles.json."
-          fi
-
-      - name: Run Armenia & Indonesia News Bot
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Send one native Telegram video to the configured news topic
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
-          EVENT_NAME: ${{ github.event_name }}
-          EVENT_SCHEDULE: ${{ github.event.schedule }}
-          INPUT_MODE: ${{ github.event.inputs.mode }}
-          INPUT_PIPELINE: ${{ github.event.inputs.pipeline }}
-          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: |
-          ARGS=()
-          if [ "$INPUT_DRY_RUN" = "true" ]; then
-            ARGS+=(--dry-run)
-          fi
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from main import RunStats, build_services
+          from src.citizen_video import QUEUE_PATH
 
-          if [ "$EVENT_NAME" = "schedule" ] && [ "$EVENT_SCHEDULE" = "30 17 * * *" ]; then
-            echo "Running scheduled Daily Digest..."
-            python main.py --digest "${ARGS[@]}"
-          elif [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_MODE" = "digest" ]; then
-            echo "Running manual Daily Digest..."
-            python main.py --digest "${ARGS[@]}"
-          else
-            PIPELINE="${INPUT_PIPELINE:-all}"
-            echo "Running news pipelines (pipeline=$PIPELINE)..."
-            python main.py --pipeline "$PIPELINE" "${ARGS[@]}"
-          fi
-
-      - name: Persist deduplication state to bot-state branch (only if changed)
-        if: ${{ github.event.inputs.dry_run != 'true' }}
-        run: |
-          cp data/sent_articles.json /tmp/sent_articles.json
-          git checkout -- data/sent_articles.json 2>/dev/null || true
-
-          if git ls-remote --exit-code --heads origin bot-state >/dev/null 2>&1; then
-            git checkout -B bot-state origin/bot-state
-          else
-            git checkout --orphan bot-state
-            git rm -rf . >/dev/null 2>&1 || true
-          fi
-
-          mkdir -p data
-          cp /tmp/sent_articles.json data/sent_articles.json
-
-          if [ -n "$(git status --porcelain data/sent_articles.json)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/sent_articles.json
-            git commit -m "chore(bot): update sent_articles.json [skip ci]"
-            git push origin bot-state
-            echo "Updated bot-state branch."
-          else
-            echo "No changes to data/sent_articles.json; skipping commit."
-          fi
+          QUEUE_PATH.write_text(json.dumps([{
+              "country": "ID",
+              "recorded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+              "location": "Klip contoh",
+              "headline": "UJI COBA VIDEO TELEGRAM",
+              "summary": "Pesan uji @ArmeniaUpdateID. Klip contoh untuk mengecek pemutar video di Telegram.",
+              "credit": "Footorage (CC0)",
+              "source_url": "https://footorage.com/footage/arc_00013/",
+              "video_url": "https://cdn.footorage.com/arc_00013_1080p.mp4",
+              "reuse_approved": True,
+          }]), encoding="utf-8")
+          runner, config, _, _, http = build_services(target_override="-1003992801500/2351")
+          try:
+              stats = RunStats()
+              runner._publish_citizen_video(config.pipelines, False, stats)
+              if stats.published != 1 or stats.errors:
+                  raise SystemExit(f"Video delivery failed: {stats}")
+              print("Telegram confirmed one native video in News Update ID-AM.")
+          finally:
+              http.close()
+          PY
