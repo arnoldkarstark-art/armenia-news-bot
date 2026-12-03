@@ -23,7 +23,7 @@ import logging
 import os
 import sys
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime, timezone
 from typing import Callable, Sequence
 
@@ -40,6 +40,7 @@ from src.config import (
     parse_telegram_targets,
     validate_required_env,
 )
+from src.citizen_video import read_citizen_videos
 from src.gemini_processor import (
     GeminiError,
     GeminiQuotaError,
@@ -57,7 +58,7 @@ from src.models import (
 from src.poster_generator import generate_news_poster
 from src.prefilter import passes_prefilter
 from src.rss_fetcher import FeedError, RSS_Fetcher, infer_source_name
-from src.storage import Storage, compute_article_id
+from src.storage import CITIZEN_VIDEO_ID_PREFIX, Storage, compute_article_id
 from src.telegram_sender import (
     FormatError,
     TelegramError,
@@ -108,6 +109,25 @@ class NewsBotOrchestrator:
         self._now = now_fn
 
     def run(
+        self,
+        *,
+        dry_run_override: bool | None = None,
+        pipeline_filter: str = "all",
+    ) -> RunStats:
+        stats = self._run_rss_news(
+            dry_run_override=dry_run_override, pipeline_filter=pipeline_filter
+        )
+        dry_run = self._config.dry_run if dry_run_override is None else dry_run_override
+        active_pipelines = [
+            pipeline
+            for pipeline in self._config.pipelines
+            if pipeline_filter == "all" or pipeline.name == pipeline_filter
+        ]
+        if active_pipelines:
+            self._publish_citizen_video(active_pipelines, dry_run, stats)
+        return stats
+
+    def _run_rss_news(
         self,
         *,
         dry_run_override: bool | None = None,
@@ -309,6 +329,65 @@ class NewsBotOrchestrator:
             )
 
         return stats
+
+    def _publish_citizen_video(
+        self,
+        pipelines: Sequence[PipelineConfig],
+        dry_run: bool,
+        stats: RunStats,
+    ) -> None:
+        if not self._config.image.include_video:
+            return
+
+        active = {pipeline.name: pipeline for pipeline in pipelines}
+        for article, result, media in read_citizen_videos(self._now(), self._logger):
+            pipeline = active.get(article.pipeline)
+            if pipeline is None:
+                continue
+            article_id = CITIZEN_VIDEO_ID_PREFIX + compute_article_id(article)
+            if self._storage.is_duplicate_for_send(article_id):
+                continue
+
+            try:
+                post = format_post(
+                    result,
+                    article,
+                    self._config.footer,
+                    pipeline=pipeline,
+                    media=media,
+                    disable_link_preview=self._config.image.disable_link_preview,
+                    inline_buttons=self._config.image.inline_buttons,
+                    disable_notification=is_quiet_hours(self._config.quiet_hours, now=self._now()),
+                    logger=self._logger,
+                )
+                if not dry_run and stats.published > 0 and self._config.post_delay_seconds > 0:
+                    self._sleep(self._config.post_delay_seconds)
+                sent = self._sender.send_post(replace(post, require_video=True), dry_run=dry_run)
+            except (FormatError, TelegramError) as exc:
+                stats.errors += 1
+                log_or_die(self._logger, logging.WARNING, "Citizen video failed: %s", exc)
+                continue
+
+            if sent:
+                self._storage.record_sent(
+                    SentRecord(
+                        id=article_id,
+                        title=article.title,
+                        url=article.link,
+                        source=article.source,
+                        pipeline=pipeline.name,
+                        published_ts=article.published,
+                        sent_ts=self._now().isoformat(),
+                        status="sent",
+                        headline=result.headline,
+                        category=result.category,
+                    )
+                )
+                self._storage.save()
+                stats.published += 1
+                return
+            if dry_run:
+                return
 
     def run_digest(
         self,

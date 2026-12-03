@@ -85,6 +85,7 @@ class Post:
     parse_mode: str = "HTML"
     reply_markup: dict[str, Any] | None = None
     disable_notification: bool = False
+    require_video: bool = False
 
 
 @dataclass(frozen=True)
