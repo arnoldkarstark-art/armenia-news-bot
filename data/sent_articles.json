@@ -852,6 +852,66 @@
       "status": "sent",
       "headline": "Parlemen Armenia Bahas RUU Wajib Registrasi IMEI Telepon Genggam",
       "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261204123408-20-1434933/menteri-ham-pigai-korban-tewas-kerusuhan-wamena-sekitar-30-orang",
+      "title": "Menteri HAM Pigai: Korban Tewas Kerusuhan Wamena Sekitar 30 Orang",
+      "url": "https://www.cnnindonesia.com/nasional/20261204123408-20-1434933/menteri-ham-pigai-korban-tewas-kerusuhan-wamena-sekitar-30-orang",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 12:41:19 +0700",
+      "sent_ts": "2026-12-04T05:50:04.005289+00:00",
+      "status": "sent",
+      "headline": "Kerusuhan Wamena Papua Renggut Puluhan Korban Jiwa",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261204103344-90-1434883/ri-temukan-logam-tanah-jarang-us-200-m-bidik-kekuatan-industri-global",
+      "title": "RI Temukan Logam Tanah Jarang US$200 M, Bidik Kekuatan Industri Global",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261204103344-90-1434883/ri-temukan-logam-tanah-jarang-us-200-m-bidik-kekuatan-industri-global",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 11:18:44 +0700",
+      "sent_ts": "2026-12-04T05:50:32.695225+00:00",
+      "status": "sent",
+      "headline": "Indonesia Temukan Cadangan Mineral Strategis Senilai US$200 Miliar",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1078939",
+      "title": "Armenia deputy FM, US assistant secretary of state discuss TRIPP project",
+      "url": "https://news.am/en/news/1078939",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 20:11:00 +0400",
+      "sent_ts": "2026-12-04T05:50:59.196401+00:00",
+      "status": "sent",
+      "headline": "Armenia dan AS Bahas Proyek TRIPP serta Kerja Sama Nuklir",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://hetq.am/en/article/185931",
+      "title": "Former Artsakh Interior Minister Karen Sargsyan Arrested on Embezzlement and Money Laundering Charges",
+      "url": "https://hetq.am/en/article/185931",
+      "source": "Hetq",
+      "pipeline": "crime",
+      "published_ts": "Thu, 03 Dec 2026 16:34:00 +0400",
+      "sent_ts": "2026-12-04T05:51:27.049806+00:00",
+      "status": "sent",
+      "headline": "Eks Menteri Dalam Negeri Artsakh Ditahan Terkait Kasus Korupsi",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261204121227-92-1434925/6-tahun-mangkrak-proyek-tol-terpanjang-ri-kini-berubah-jadi-getasik",
+      "title": "6 Tahun Mangkrak, Proyek Tol Terpanjang RI Kini Berubah Jadi Getasik",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261204121227-92-1434925/6-tahun-mangkrak-proyek-tol-terpanjang-ri-kini-berubah-jadi-getasik",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 12:38:03 +0700",
+      "sent_ts": "2026-12-04T05:51:54.184944+00:00",
+      "status": "sent",
+      "headline": "Proyek Tol Getaci Mangkrak Enam Tahun Dipangkas Jadi Getasik",
+      "category": "economy"
     }
   ]
 }
