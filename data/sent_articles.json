@@ -912,6 +912,78 @@
       "status": "sent",
       "headline": "Proyek Tol Getaci Mangkrak Enam Tahun Dipangkas Jadi Getasik",
       "category": "economy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdUw2NW9QNVZrMXhLS3FqZjlENG9idE9mc1R3Y19zcVV0YTBuM045ZXRvWXd2RGExWGRLQmc3UHlTWjNVdV9JeWZTeWE3a05NRTVhS2JEUGdVWnVPc24wWkxUZUxLYjQ2T3J0LVZwV0VlQkJ0c0RtSEZCbXdJTGdXTno1b0RValB4UFpOV0hrN004ZDNpU3pZVTc3WHlBdXB2MkN1RTN5Qm5IN2hvY1ZZdFV6c2NWTEw3YTRiX1ZyMGZuVEF5RjhHSjBzazNIejIxRlVMWHBB?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Council of Europe calls for improvements in money-laundering prosecutions and asset recovery in Armenia - Council of Europe",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdUw2NW9QNVZrMXhLS3FqZjlENG9idE9mc1R3Y19zcVV0YTBuM045ZXRvWXd2RGExWGRLQmc3UHlTWjNVdV9JeWZTeWE3a05NRTVhS2JEUGdVWnVPc24wWkxUZUxLYjQ2T3J0LVZwV0VlQkJ0c0RtSEZCbXdJTGdXTno1b0RValB4UFpOV0hrN004ZDNpU3pZVTc3WHlBdXB2MkN1RTN5Qm5IN2hvY1ZZdFV6c2NWTEw3YTRiX1ZyMGZuVEF5RjhHSjBzazNIejIxRlVMWHBB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Council of Europe",
+      "pipeline": "crime",
+      "published_ts": "Thu, 09 Jul 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-04T09:55:50.127242+00:00",
+      "status": "sent",
+      "headline": "Dewan Eropa Desak Armenia Perkuat Penegakan Hukum Pencucian Uang",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5898879/bupati-sukoharjo-nonaktif-etik-suryani-jalani-sidang-perdana-korupsi",
+      "title": "Bupati Sukoharjo nonaktif Etik Suryani jalani sidang perdana korupsi",
+      "url": "https://www.antaranews.com/video/5898879/bupati-sukoharjo-nonaktif-etik-suryani-jalani-sidang-perdana-korupsi",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 16:50:58 +0700",
+      "sent_ts": "2026-12-04T09:56:26.919539+00:00",
+      "status": "sent",
+      "headline": "Eks Bupati Sukoharjo Jalani Sidang Perdana Kasus Korupsi",
+      "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/video/1079024",
+      "title": "Armenia ex-President Robert Kocharyan announces need to include materials of principle importance in case materials",
+      "url": "https://news.am/en/video/1079024",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 11:50:00 +0400",
+      "sent_ts": "2026-12-04T09:56:53.904386+00:00",
+      "status": "sent",
+      "headline": "Mantan Presiden Armenia Robert Kocharyan Desak Bukti Baru Dimasukkan",
+      "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/news/1079022",
+      "title": "Armenia should start dialogue with “Western Azerbaijani community,” Aliyev says",
+      "url": "https://news.am/en/news/1079022",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 11:28:00 +0400",
+      "sent_ts": "2026-12-04T09:57:22.148111+00:00",
+      "status": "sent",
+      "headline": "Aliyev Tuntut Dialog Armenia dan Komunitas Azerbaijan Barat",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1079016",
+      "title": "Deputy FM reaffirms Armenia's readiness to actively engage in OSCE activities",
+      "url": "https://news.am/en/news/1079016",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 10:46:00 +0400",
+      "sent_ts": "2026-12-04T09:57:53.836294+00:00",
+      "status": "sent",
+      "headline": "Armenia Tegaskan Komitmen Aktif dalam Diplomasi dan Dialog OSCE",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5898855/bukan-sekadar-stok-beras-ini-strategi-pangan-hadapi-bencana",
+      "title": "Bukan sekadar stok beras, ini strategi pangan hadapi bencana",
+      "url": "https://www.antaranews.com/video/5898855/bukan-sekadar-stok-beras-ini-strategi-pangan-hadapi-bencana",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 16:48:46 +0700",
+      "sent_ts": "2026-12-04T09:58:26.486281+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Siagakan 14 Juta Kilogram Beras Antisipasi Bencana",
+      "category": "disaster"
     }
   ]
 }
