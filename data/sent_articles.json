@@ -984,6 +984,30 @@
       "status": "sent",
       "headline": "Pemerintah Siagakan 14 Juta Kilogram Beras Antisipasi Bencana",
       "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/news/1079120",
+      "title": "Armenia to assume Kimberley Process vice-chairmanship in 2027, chairmanship in 2028",
+      "url": "https://news.am/en/news/1079120",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 16:33:00 +0400",
+      "sent_ts": "2026-12-04T14:45:57.801676+00:00",
+      "status": "sent",
+      "headline": "Armenia Pegang Kendali Kimberley Process Tahun 2028",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261204203854-92-1435203/rupiah-tertekan-mendag-andalkan-ekspor-jaga-perdagangan",
+      "title": "Rupiah Tertekan, Mendag Andalkan Ekspor Jaga Perdagangan",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261204203854-92-1435203/rupiah-tertekan-mendag-andalkan-ekspor-jaga-perdagangan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 20:43:09 +0700",
+      "sent_ts": "2026-12-04T14:46:27.701638+00:00",
+      "status": "sent",
+      "headline": "Rupiah Tembus Rp18.400, Mendag Andalkan Ekspor Jaga Perdagangan",
+      "category": "economy"
     }
   ]
 }
