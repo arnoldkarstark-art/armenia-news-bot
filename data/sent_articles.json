@@ -1008,6 +1008,42 @@
       "status": "sent",
       "headline": "Rupiah Tembus Rp18.400, Mendag Andalkan Ekspor Jaga Perdagangan",
       "category": "economy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb19VS0UwbXZRejUtbGVlSW1fTXpxeE5EQUk2X1ppeFFFa1dUZDNmU1A3ZDA3T2ZvQXNvdHFXUDEyb2ZQOXluOW1ZZldkMU5YTmtDZ2k0UWZDTEJKZ0kyd2ZQN3B3Q2pGZEZveXU4aG93TWJiVV9FNDNNbk5pNGEzNFFXUlV2WFd4TDcwVmZrVG1ldk1CTHpMMXRyUUVyNjhydy0zeXNB?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenia’s former President Robert Kocharyan and son arrested on corruption charges - OC Media",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb19VS0UwbXZRejUtbGVlSW1fTXpxeE5EQUk2X1ppeFFFa1dUZDNmU1A3ZDA3T2ZvQXNvdHFXUDEyb2ZQOXluOW1ZZldkMU5YTmtDZ2k0UWZDTEJKZ0kyd2ZQN3B3Q2pGZEZveXU4aG93TWJiVV9FNDNNbk5pNGEzNFFXUlV2WFd4TDcwVmZrVG1ldk1CTHpMMXRyUUVyNjhydy0zeXNB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "OC Media",
+      "pipeline": "crime",
+      "published_ts": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-04T17:29:50.590226+00:00",
+      "status": "sent",
+      "headline": "Eks Presiden Armenia Robert Kocharyan dan Putranya Tersangkut Korupsi",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261204153429-20-1435057/puan-minta-masyarakat-tahan-diri-soal-kerusuhan-di-kendari-dan-papua",
+      "title": "Puan Minta Masyarakat Tahan Diri Soal Kerusuhan di Kendari dan Papua",
+      "url": "https://www.cnnindonesia.com/nasional/20261204153429-20-1435057/puan-minta-masyarakat-tahan-diri-soal-kerusuhan-di-kendari-dan-papua",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 23:30:14 +0700",
+      "sent_ts": "2026-12-04T17:30:22.683738+00:00",
+      "status": "sent",
+      "headline": "Ketua DPR Desak Dialog dan Jaminan Keamanan Pasca-Kerusuhan",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261204220916-12-1435216/jokowi-buka-suara-soal-orang-dekatnya-diperiksa-kasus-penyadapan-makar",
+      "title": "Jokowi Buka Suara soal Orang Dekatnya Diperiksa Kasus Penyadapan-Makar",
+      "url": "https://www.cnnindonesia.com/nasional/20261204220916-12-1435216/jokowi-buka-suara-soal-orang-dekatnya-diperiksa-kasus-penyadapan-makar",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 22:25:30 +0700",
+      "sent_ts": "2026-12-04T17:30:53.923176+00:00",
+      "status": "sent",
+      "headline": "Jokowi Bantah Terlibat Kasus Penyadapan dan Makar Eks Kapolri",
+      "category": "politics"
     }
   ]
 }
