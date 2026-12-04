@@ -780,6 +780,78 @@
       "status": "sent",
       "headline": "Danantara Proses Uji Tuntas Jadi Pemegang Saham BEI",
       "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/185916",
+      "title": "Pashinyan Details 2029 Russian Border Guard Withdrawal Following Putin Meeting, Downplays Trump’s Azerbaijan Move",
+      "url": "https://hetq.am/en/article/185916",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 12:30:00 +0400",
+      "sent_ts": "2026-12-04T04:29:13.307202+00:00",
+      "status": "sent",
+      "headline": "Armenia Targetkan Penarikan Penjaga Perbatasan Rusia pada 2029",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261204105818-12-1434892/kpk-panggil-lagi-sestama-bnpb-terkait-korupsi-dana-bencana",
+      "title": "KPK Panggil Lagi Sestama BNPB Terkait Korupsi Dana Bencana",
+      "url": "https://www.cnnindonesia.com/nasional/20261204105818-12-1434892/kpk-panggil-lagi-sestama-bnpb-terkait-korupsi-dana-bencana",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 11:04:37 +0700",
+      "sent_ts": "2026-12-04T04:29:42.846790+00:00",
+      "status": "sent",
+      "headline": "KPK Periksa Kembali Sestama BNPB Kasus Korupsi Dana Bencana",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261204101309-12-1434873/pembakaran-mapolres-bengkayang-6-polisi-dan-1-tni-terluka",
+      "title": "Pembakaran Mapolres Bengkayang, 6 Polisi dan 1 TNI Terluka",
+      "url": "https://www.cnnindonesia.com/nasional/20261204101309-12-1434873/pembakaran-mapolres-bengkayang-6-polisi-dan-1-tni-terluka",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 10:26:15 +0700",
+      "sent_ts": "2026-12-04T04:30:13.885799+00:00",
+      "status": "sent",
+      "headline": "Mapolres Bengkayang Dibakar Massa, Enam Polisi dan TNI Terluka",
+      "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1078879",
+      "title": "Justice minister, EU ambassador discuss Armenia's proposed constitution, holding public discussions on it",
+      "url": "https://news.am/en/news/1078879",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 15:57:00 +0400",
+      "sent_ts": "2026-12-04T04:30:40.893435+00:00",
+      "status": "sent",
+      "headline": "Armenia dan Uni Eropa Bahas Konstitusi Baru serta Liberalisasi Visa",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5898107/pergerakan-rupiah-dipengaruhi-ekspektasi-kenaikan-suku-bunga-fed",
+      "title": "Pergerakan rupiah dipengaruhi ekspektasi kenaikan suku bunga Fed",
+      "url": "https://www.antaranews.com/berita/5898107/pergerakan-rupiah-dipengaruhi-ekspektasi-kenaikan-suku-bunga-fed",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 11:14:16 +0700",
+      "sent_ts": "2026-12-04T04:31:12.650740+00:00",
+      "status": "sent",
+      "headline": "Kurs Rupiah Tertekan Kebijakan Suku Bunga The Fed",
+      "category": "economy"
+    },
+    {
+      "id": "https://oc-media.org/armenian-parliamentary-committee-backs-bill-linking-phone-ids-to-personal-data",
+      "title": "Armenian parliamentary committee backs bill linking phone IDs to personal data",
+      "url": "https://oc-media.org/armenian-parliamentary-committee-backs-bill-linking-phone-ids-to-personal-data/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Thu, 03 Dec 2026 14:21:16 +0000",
+      "sent_ts": "2026-12-04T04:31:40.313647+00:00",
+      "status": "sent",
+      "headline": "Parlemen Armenia Bahas RUU Wajib Registrasi IMEI Telepon Genggam",
+      "category": "government"
     }
   ]
 }
