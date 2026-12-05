@@ -1296,6 +1296,42 @@
       "status": "sent",
       "headline": "Pemerintah Siapkan Tiga Aspek Utama Kesejahteraan Rakyat Tahun 2027",
       "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1079320",
+      "title": "Alen Simonyan met with Hajiyev in Ganja",
+      "url": "https://news.am/en/news/1079320",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sat, 05 Dec 2026 20:02:48 +0400",
+      "sent_ts": "2026-12-05T17:21:39.666658+00:00",
+      "status": "sent",
+      "headline": "Pejabat Armenia dan Azerbaijan Gelar Pertemuan Strategis di Ganja",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWS13b3VwS0F3d1A2ekZmMkdraW9DLU84QjNnRU5tQjc0aDFaSnBoLTdrYWFHdHplbWpTVUV0TE1EaWxNSVktTmJfcnFtd3VHYkpTb1Q3cDkzbGxGNzVMVG81a0tfc09OSlQ2VWJzbDRnOVU1TVQ1Z2pnal9DMkJqVEJQOExPUVZLeG5Cd3dvLVQ2S3RhaUlma1psSQ?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenia revokes license of tycoon and opposition figure Tsarukyan’s casino - OC Media",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWS13b3VwS0F3d1A2ekZmMkdraW9DLU84QjNnRU5tQjc0aDFaSnBoLTdrYWFHdHplbWpTVUV0TE1EaWxNSVktTmJfcnFtd3VHYkpTb1Q3cDkzbGxGNzVMVG81a0tfc09OSlQ2VWJzbDRnOVU1TVQ1Z2pnal9DMkJqVEJQOExPUVZLeG5Cd3dvLVQ2S3RhaUlma1psSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "OC Media",
+      "pipeline": "crime",
+      "published_ts": "Tue, 23 Jun 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-05T17:22:13.311241+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Armenia Cabut Izin Kasino Milik Tokoh Oposisi Tsarukyan",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261205210154-12-1435415/kapolri-suyudi-soal-bahaya-hoaks-kita-bisa-terpecah-karena-satu-klik",
+      "title": "Kapolri Suyudi soal Bahaya Hoaks: Kita Bisa Terpecah Karena Satu Klik",
+      "url": "https://www.cnnindonesia.com/nasional/20261205210154-12-1435415/kapolri-suyudi-soal-bahaya-hoaks-kita-bisa-terpecah-karena-satu-klik",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 06 Dec 2026 00:01:29 +0700",
+      "sent_ts": "2026-12-05T17:22:43.361492+00:00",
+      "status": "sent",
+      "headline": "Kapolri Ingatkan Bahaya Hoaks yang Picu Perpecahan Nasional",
+      "category": "security"
     }
   ]
 }
