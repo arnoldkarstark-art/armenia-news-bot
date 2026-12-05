@@ -1224,6 +1224,78 @@
       "status": "sent",
       "headline": "Gunung Semeru Tujuh Kali Erupsi, Status Siaga Level III",
       "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/news/1079235",
+      "title": "Iran's Foreign Ministry comments on Aliyev's remarks about the country at the White House",
+      "url": "https://news.am/en/news/1079235",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sat, 05 Dec 2026 10:58:27 +0400",
+      "sent_ts": "2026-12-05T14:27:22.291436+00:00",
+      "status": "sent",
+      "headline": "Iran Protes Keras Pernyataan Aliyev di Gedung Putih",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaGVCWnN2dko0VGs1ZlVDaW1RdVhVemdZdVpYYzRnbkh0cURPTlRNOVRhcXVSQWZRbmhXTmwxcF9yNG1LODN1Y3AtT01vM05GazBiNk9rb0FrQ0g5WjViNWtRd3FSQno3N3dfbHVZVkN3Z0FNblNvblhPRzRwMkxRRXNIbDQ5cVk?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenia Unveils Raid Footage in Ex-Tax Chief Probe - Organized Crime and Corruption Reporting Project | OCCRP",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaGVCWnN2dko0VGs1ZlVDaW1RdVhVemdZdVpYYzRnbkh0cURPTlRNOVRhcXVSQWZRbmhXTmwxcF9yNG1LODN1Y3AtT01vM05GazBiNk9rb0FrQ0g5WjViNWtRd3FSQno3N3dfbHVZVkN3Z0FNblNvblhPRzRwMkxRRXNIbDQ5cVk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Organized Crime and Corruption Reporting Project | OCCRP",
+      "pipeline": "crime",
+      "published_ts": "Thu, 10 Sep 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-05T14:27:48.928882+00:00",
+      "status": "sent",
+      "headline": "Aparat Armenia Rilis Rekaman Penggerebekan Terkait Kasus Mantan Kepala Pajak",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5901319/pos-pga-imbau-warga-waspadai-potensi-banjir-lahar-dingin-karangetang",
+      "title": "Pos PGA imbau warga waspadai potensi banjir lahar dingin Karangetang",
+      "url": "https://www.antaranews.com/berita/5901319/pos-pga-imbau-warga-waspadai-potensi-banjir-lahar-dingin-karangetang",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 05 Dec 2026 21:22:48 +0700",
+      "sent_ts": "2026-12-05T14:28:20.448485+00:00",
+      "status": "sent",
+      "headline": "Gunung Karangetang Siaga, Warga Diminta Waspadai Banjir Lahar Dingin",
+      "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/video/1079171",
+      "title": "Georgian opposition party leader: Russia offered Georgia more favorable terms for natural gas supplies than Azerbaijan",
+      "url": "https://news.am/en/video/1079171",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 18:30:00 +0400",
+      "sent_ts": "2026-12-05T14:28:47.128201+00:00",
+      "status": "sent",
+      "headline": "Moskow Tawarkan Gas Murah ke Georgia, Tantang Dominasi SOCAR Azerbaijan",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5901315/densus-88-sebut-satu-teroris-ditangkap-di-jateng-eks-napiter",
+      "title": "Densus 88 sebut satu teroris ditangkap di Jateng eks napiter",
+      "url": "https://www.antaranews.com/berita/5901315/densus-88-sebut-satu-teroris-ditangkap-di-jateng-eks-napiter",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 05 Dec 2026 21:22:29 +0700",
+      "sent_ts": "2026-12-05T14:29:16.314599+00:00",
+      "status": "sent",
+      "headline": "Densus 88 Tangkap Eks Napiter Jaringan ISIS di Jawa Tengah",
+      "category": "security"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5901303/muhaimin-pemerintah-siapkan-tiga-aspek-unggulan-sejahterakan-rakyat",
+      "title": "Muhaimin: Pemerintah siapkan tiga aspek unggulan sejahterakan rakyat",
+      "url": "https://www.antaranews.com/berita/5901303/muhaimin-pemerintah-siapkan-tiga-aspek-unggulan-sejahterakan-rakyat",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 05 Dec 2026 21:14:23 +0700",
+      "sent_ts": "2026-12-05T14:29:56.703121+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Siapkan Tiga Aspek Utama Kesejahteraan Rakyat Tahun 2027",
+      "category": "government"
     }
   ]
 }
