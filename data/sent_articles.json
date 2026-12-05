@@ -1140,6 +1140,66 @@
       "status": "sent",
       "headline": "Pertamina Siagakan Satgas dan Pasokan Energi Nataru 2026",
       "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261205114924-20-1435284/pasutri-warga-probolinggo-korban-kerusuhan-wamena-papua-dimakamkan",
+      "title": "Pasutri Warga Probolinggo Korban Kerusuhan Wamena Papua Dimakamkan",
+      "url": "https://www.cnnindonesia.com/nasional/20261205114924-20-1435284/pasutri-warga-probolinggo-korban-kerusuhan-wamena-papua-dimakamkan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 05 Dec 2026 12:05:34 +0700",
+      "sent_ts": "2026-12-05T05:48:59.207796+00:00",
+      "status": "sent",
+      "headline": "Korban Tewas Kerusuhan Wamena Asal Probolinggo Dimakamkan",
+      "category": "security"
+    },
+    {
+      "id": "https://oc-media.org/pashinyan-says-political-issues-behind-russias-restrictions-on-armenian-exports-are-resolved",
+      "title": "Pashinyan says ‘political issues’ behind Russia’s restrictions on Armenian exports are resolved",
+      "url": "https://oc-media.org/pashinyan-says-political-issues-behind-russias-restrictions-on-armenian-exports-are-resolved/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 12:38:32 +0000",
+      "sent_ts": "2026-12-05T05:49:28.834569+00:00",
+      "status": "sent",
+      "headline": "Pashinyan: Hambatan Ekspor Armenia ke Rusia Resmi Diselesaikan",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/185957",
+      "title": "Armenian Foreign Minister, French Ambassador Discuss Strategic Partnership, Regional Peace, TRIPP Project",
+      "url": "https://hetq.am/en/article/185957",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 16:41:00 +0400",
+      "sent_ts": "2026-12-05T05:50:18.953074+00:00",
+      "status": "sent",
+      "headline": "Armenia dan Prancis Perkuat Kemitraan Strategis Serta Stabilitas Kawasan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://hetq.am/en/article/185946",
+      "title": "Displaced Artsakh Serviceman Denied Military Contract Extension Over Family’s Lack of Armenian Citizenship",
+      "url": "https://hetq.am/en/article/185946",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 10:28:00 +0400",
+      "sent_ts": "2026-12-05T05:50:46.222962+00:00",
+      "status": "sent",
+      "headline": "Eks-Militer Artsakh Terancam Kehilangan Kontrak Karena Status Kewarganegaraan Keluarga",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261205105111-20-1435269/seruan-damai-untuk-papua-dari-pemerintah-hingga-organisasi-keagamaan",
+      "title": "Seruan Damai untuk Papua dari Pemerintah hingga Organisasi Keagamaan",
+      "url": "https://www.cnnindonesia.com/nasional/20261205105111-20-1435269/seruan-damai-untuk-papua-dari-pemerintah-hingga-organisasi-keagamaan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 05 Dec 2026 11:20:11 +0700",
+      "sent_ts": "2026-12-05T05:51:13.710795+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Serukan Perdamaian Nasional Usai 64 Korban Jiwa",
+      "category": "security"
     }
   ]
 }
