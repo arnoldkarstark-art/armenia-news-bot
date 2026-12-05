@@ -1104,6 +1104,42 @@
       "status": "sent",
       "headline": "Armenia dan Latvia Perkuat Kerja Sama Ekonomi dan Isu EU",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://oc-media.org/explainer-is-the-russian-military-going-to-leave-armenia",
+      "title": "Explainer | Is the Russian military going to leave Armenia?",
+      "url": "https://oc-media.org/explainer-is-the-russian-military-going-to-leave-armenia/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 14:20:14 +0000",
+      "sent_ts": "2026-12-05T04:32:58.420159+00:00",
+      "status": "sent",
+      "headline": "Yerevan dan Moskow Bahas Tenggat Penarikan Pasukan Rusia",
+      "category": "security"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2dXRE1KV2hJaVRaUy01ZG56eUNWT1Y1N24wTzExRHpMTndBMGJCQkJLM193dlhkeVlQUWdoZU1PVzBmaWNzaDBnQlpjLVJrQ0Y5TkoyZ2pBWTE5VzdzWGFWU3pxRVVvb3J5RVBQQWE3cmRiUGF2eENPczBYN2E1TGNzZ0tOaDVFNG94UWxaRElqRUxGdm9VVHdqd1FiYUZWMTI2Q3Y0SFhFb3kwbm16eTd6Z2dpX2lF?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenian Opposition Politician, 46, Arrested Days Before Election Dies in Prison - The Armenian Report",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2dXRE1KV2hJaVRaUy01ZG56eUNWT1Y1N24wTzExRHpMTndBMGJCQkJLM193dlhkeVlQUWdoZU1PVzBmaWNzaDBnQlpjLVJrQ0Y5TkoyZ2pBWTE5VzdzWGFWU3pxRVVvb3J5RVBQQWE3cmRiUGF2eENPczBYN2E1TGNzZ0tOaDVFNG94UWxaRElqRUxGdm9VVHdqd1FiYUZWMTI2Q3Y0SFhFb3kwbm16eTd6Z2dpX2lF?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "The Armenian Report",
+      "pipeline": "crime",
+      "published_ts": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "sent_ts": "2026-12-05T04:33:25.782653+00:00",
+      "status": "sent",
+      "headline": "Politikus Oposisi Armenia Meninggal Dunia di Tahanan Jelang Pemilu",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261204194752-85-1435179/pertamina-siapkan-pasokan-bbm-untuk-nataru-2026-2027",
+      "title": "Pertamina Siapkan Pasokan BBM untuk Nataru 2026/2027",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261204194752-85-1435179/pertamina-siapkan-pasokan-bbm-untuk-nataru-2026-2027",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 04 Dec 2026 19:53:50 +0700",
+      "sent_ts": "2026-12-05T04:34:00.817784+00:00",
+      "status": "sent",
+      "headline": "Pertamina Siagakan Satgas dan Pasokan Energi Nataru 2026",
+      "category": "economy"
     }
   ]
 }
