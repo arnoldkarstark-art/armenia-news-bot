@@ -1044,6 +1044,66 @@
       "status": "sent",
       "headline": "Jokowi Bantah Terlibat Kasus Penyadapan dan Makar Eks Kapolri",
       "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/news/1079117",
+      "title": "US Congress members warn of further Azerbaijan aggression against Armenia after Trump’s decision to lift Section 907",
+      "url": "https://news.am/en/news/1079117",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 16:30:00 +0400",
+      "sent_ts": "2026-12-05T03:22:36.059337+00:00",
+      "status": "sent",
+      "headline": "Kongres AS Kecam Keputusan Trump Cabut Sanksi Azerbaijan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261204201124-32-1435187/bocoran-draf-tap-mpr-pemberhentian-gibran-ada-putusan-mk-ma-kemendik",
+      "title": "Bocoran Draf TAP MPR Pemberhentian Gibran: Ada Putusan MK-MA-Kemendik",
+      "url": "https://www.cnnindonesia.com/nasional/20261204201124-32-1435187/bocoran-draf-tap-mpr-pemberhentian-gibran-ada-putusan-mk-ma-kemendik",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 05 Dec 2026 07:50:00 +0700",
+      "sent_ts": "2026-12-05T03:23:10.711901+00:00",
+      "status": "sent",
+      "headline": "MPR Susun Draf TAP Pemberhentian Gibran Muat Putusan MK dan MA",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5900359/harga-emas-antam-sabtu-ini-naik-rp15000-ke-rp2540-juta-per-gram",
+      "title": "Harga emas Antam Sabtu ini naik Rp15.000 ke Rp2,540 juta per gram",
+      "url": "https://www.antaranews.com/berita/5900359/harga-emas-antam-sabtu-ini-naik-rp15000-ke-rp2540-juta-per-gram",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 05 Dec 2026 09:40:16 +0700",
+      "sent_ts": "2026-12-05T03:23:46.075889+00:00",
+      "status": "sent",
+      "headline": "Harga Emas Antam Naik ke Rp2,54 Juta per Gram",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261205093443-12-1435250/pegawai-bandara-ilu-ditembak-otk-tni-polri-evakuasi-jenazah",
+      "title": "Pegawai Bandara Ilu Tewas Ditembak OTK di Puncak Jaya",
+      "url": "https://www.cnnindonesia.com/nasional/20261205093443-12-1435250/pegawai-bandara-ilu-ditembak-otk-tni-polri-evakuasi-jenazah",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 05 Dec 2026 10:10:10 +0700",
+      "sent_ts": "2026-12-05T03:24:18.193971+00:00",
+      "status": "sent",
+      "headline": "Pegawai Bandara Ilu Papua Tengah Tewas Ditembak OTK",
+      "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1079114",
+      "title": "Armenia, Latvia FMs confer on further steps to boost economic ties",
+      "url": "https://news.am/en/news/1079114",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 16:11:00 +0400",
+      "sent_ts": "2026-12-05T03:24:52.582078+00:00",
+      "status": "sent",
+      "headline": "Armenia dan Latvia Perkuat Kerja Sama Ekonomi dan Isu EU",
+      "category": "diplomacy"
     }
   ]
 }
