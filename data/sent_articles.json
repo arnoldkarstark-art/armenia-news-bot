@@ -1428,6 +1428,54 @@
       "status": "sent",
       "headline": "Pemprov DKI Gandeng KPK Perkuat Birokrasi Bersih dan Transparan",
       "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261206185210-12-1435631/kapolri-papua-sudah-aman-sebagian-pengungsi-sudah-kembali-ke-rumah",
+      "title": "Kapolri: Papua Sudah Aman, Sebagian Pengungsi Sudah Kembali ke Rumah",
+      "url": "https://www.cnnindonesia.com/nasional/20261206185210-12-1435631/kapolri-papua-sudah-aman-sebagian-pengungsi-sudah-kembali-ke-rumah",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 06 Dec 2026 19:50:16 +0700",
+      "sent_ts": "2026-12-06T14:24:07.414932+00:00",
+      "status": "sent",
+      "headline": "Kapolri Pastikan Papua Kondusif, Sebagian Pengungsi Kembali ke Rumah",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261206180703-12-1435625/kapolri-5-orang-ditangkap-jadi-tersangka-penyebar-hoaks-soal-papua",
+      "title": "Kapolri: 5 Orang Ditangkap, Jadi Tersangka Penyebar Hoaks soal Papua",
+      "url": "https://www.cnnindonesia.com/nasional/20261206180703-12-1435625/kapolri-5-orang-ditangkap-jadi-tersangka-penyebar-hoaks-soal-papua",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 06 Dec 2026 18:15:30 +0700",
+      "sent_ts": "2026-12-06T14:24:36.200870+00:00",
+      "status": "sent",
+      "headline": "Polri Tetapkan Lima Tersangka Penyebar Hoaks Kerusuhan Papua",
+      "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1079420",
+      "title": "Strong Armenia Calls on U.S. to Clarify Former Ambassador Matthew Bryza’s Statements on “Western Azerbaijan”",
+      "url": "https://news.am/en/news/1079420",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sun, 06 Dec 2026 15:59:00 +0400",
+      "sent_ts": "2026-12-06T14:25:01.532797+00:00",
+      "status": "sent",
+      "headline": "Armenia Desak AS Klarifikasi Pernyataan Mantan Duta Besar Bryza",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://hetq.am/en/article/185975",
+      "title": "Vatican’s Rare Ouster of Armenian Catholic Patriarch Fuels Questions Over Church Assets",
+      "url": "https://hetq.am/en/article/185975",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Sun, 06 Dec 2026 00:18:00 +0400",
+      "sent_ts": "2026-12-06T14:25:27.865958+00:00",
+      "status": "sent",
+      "headline": "Vika Copot Patriark Katolik Armenia, Isu Aset Gereja Mengemuka",
+      "category": "government"
     }
   ]
 }
