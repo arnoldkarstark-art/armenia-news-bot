@@ -1476,6 +1476,54 @@
       "status": "sent",
       "headline": "Vika Copot Patriark Katolik Armenia, Isu Aset Gereja Mengemuka",
       "category": "government"
+    },
+    {
+      "id": "https://hetq.am/en/article/185619",
+      "title": "Azerbaijan Occupies 37% of Nature Sanctuary Near Armenia’s Jermuk Resort",
+      "url": "https://hetq.am/en/article/185619",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Sun, 06 Dec 2026 18:44:00 +0400",
+      "sent_ts": "2026-12-06T17:21:37.983161+00:00",
+      "status": "sent",
+      "headline": "Militer Azerbaijan Duduki Sebagian Kawasan Konservasi Vayots Dzor",
+      "category": "security"
+    },
+    {
+      "id": "https://oc-media.org/aliyev-ties-lasting-peace-to-return-of-hundreds-of-thousands-of-western-azerbaijanis-to-armenia",
+      "title": "Aliyev ties ‘lasting peace’ to return of hundreds of thousands of ‘Western Azerbaijanis’ to Armenia",
+      "url": "https://oc-media.org/aliyev-ties-lasting-peace-to-return-of-hundreds-of-thousands-of-western-azerbaijanis-to-armenia/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Sat, 05 Dec 2026 09:17:11 +0000",
+      "sent_ts": "2026-12-06T17:22:09.087347+00:00",
+      "status": "sent",
+      "headline": "Aliyev Kaitkan Damai Permanen Pemulangan Azerbaijan Barat ke Armenia",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1079124",
+      "title": "Ameriabank Named Armenia’s Best Bank for Real Estate by Euromoney for the Third Consecutive Year",
+      "url": "https://news.am/en/news/1079124",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 16:49:07 +0400",
+      "sent_ts": "2026-12-06T17:22:38.783643+00:00",
+      "status": "sent",
+      "headline": "Euromoney Nobatkan Ameriabank Sebagai Bank Properti Terbaik Armenia 2026",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5902843/pelindo-tawarkan-lima-proyek-strategis-ke-investor-global",
+      "title": "Pelindo tawarkan lima proyek strategis ke investor global",
+      "url": "https://www.antaranews.com/berita/5902843/pelindo-tawarkan-lima-proyek-strategis-ke-investor-global",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 06 Dec 2026 23:44:32 +0700",
+      "sent_ts": "2026-12-06T17:23:05.968904+00:00",
+      "status": "sent",
+      "headline": "Pelindo Tawarkan Lima Proyek Strategis ke Investor Global di Bali",
+      "category": "economy"
     }
   ]
 }
