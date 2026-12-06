@@ -1380,6 +1380,54 @@
       "status": "sent",
       "headline": "Pemerintah Pangkas Subsidi Upah 2026 Menjadi Rp 600 Ribu",
       "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261206125014-20-1435535/prabowo-sebut-ri-kurang-55-ribu-dokter-spesialis-mau-buat-10-fakultas",
+      "title": "Prabowo Sebut RI Kurang 55 Ribu Dokter Spesialis, Mau Buat 10 Fakultas",
+      "url": "https://www.cnnindonesia.com/nasional/20261206125014-20-1435535/prabowo-sebut-ri-kurang-55-ribu-dokter-spesialis-mau-buat-10-fakultas",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 06 Dec 2026 13:40:00 +0700",
+      "sent_ts": "2026-12-06T09:41:50.870655+00:00",
+      "status": "sent",
+      "headline": "Prabowo Ungkap Defisit 55 Ribu Dokter Spesialis, Pacu Fakultas Baru",
+      "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1079127",
+      "title": "Court lifts travel ban on Catholicos of All Armenians (VIDEO)",
+      "url": "https://news.am/en/news/1079127",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 16:54:00 +0400",
+      "sent_ts": "2026-12-06T09:42:17.797187+00:00",
+      "status": "sent",
+      "headline": "Pengadilan Cabut Pencegahan Keluar Negeri Katolik Karekin II",
+      "category": "crime"
+    },
+    {
+      "id": "https://hetq.am/en/article/185943",
+      "title": "The Death of Section 907 and the Collapse of a Diaspora Illusion",
+      "url": "https://hetq.am/en/article/185943",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Fri, 04 Dec 2026 07:59:00 +0400",
+      "sent_ts": "2026-12-06T09:42:44.965666+00:00",
+      "status": "sent",
+      "headline": "AS Hapus Hambatan Bantuan Baku, Perimbangan Kaukasus Selatan Bergeser",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261206150850-25-1435565/tekankan-integritas-pramono-gandeng-kpk-kawal-pemerintahan-dki",
+      "title": "Tekankan Integritas, Pramono Gandeng KPK Kawal Pemerintahan DKI",
+      "url": "https://www.cnnindonesia.com/nasional/20261206150850-25-1435565/tekankan-integritas-pramono-gandeng-kpk-kawal-pemerintahan-dki",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 06 Dec 2026 15:41:50 +0700",
+      "sent_ts": "2026-12-06T09:43:13.731388+00:00",
+      "status": "sent",
+      "headline": "Pemprov DKI Gandeng KPK Perkuat Birokrasi Bersih dan Transparan",
+      "category": "government"
     }
   ]
 }
