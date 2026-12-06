@@ -1332,6 +1332,54 @@
       "status": "sent",
       "headline": "Kapolri Ingatkan Bahaya Hoaks yang Picu Perpecahan Nasional",
       "category": "security"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYnE5Q2I0RWRaWjZNd1c3WkhLejAyUk5GX2lGTWVQYTNpMWYtRmxXMFpvVGxUaF9WM2tCNU9KbWFiNVdTVFhSR1FjVHZTMjBqVjBjazFzU0tIWkt3eVUydG02R2Jna2I3NDc2dGtMY2ZvZ0lKSHpRZHI2SXdrRGZUcFg4Tmd1bXVqM2taMG9iRzBHcmdDczA4ZTNhdVNEYUtRdXZ4UlhUS0VfbkNsZUREbVNjUHdBMk9JN1VHOFMzTW01ek01?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Six Detained in Armenia Corruption Case, Including Former President Kocharyan - caspiannews.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYnE5Q2I0RWRaWjZNd1c3WkhLejAyUk5GX2lGTWVQYTNpMWYtRmxXMFpvVGxUaF9WM2tCNU9KbWFiNVdTVFhSR1FjVHZTMjBqVjBjazFzU0tIWkt3eVUydG02R2Jna2I3NDc2dGtMY2ZvZ0lKSHpRZHI2SXdrRGZUcFg4Tmd1bXVqM2taMG9iRzBHcmdDczA4ZTNhdVNEYUtRdXZ4UlhUS0VfbkNsZUREbVNjUHdBMk9JN1VHOFMzTW01ek01?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "caspiannews.com",
+      "pipeline": "crime",
+      "published_ts": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-06T05:47:25.809446+00:00",
+      "status": "sent",
+      "headline": "Eks Presiden Kocharyan Ditahan Terkait Kasus Korupsi Besar di Armenia",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnbcindonesia.com/news/20261206123007-4-791464/prabowo-dirikan-badan-pengadaan-belanja-negara-pelantikan-pekan-depan",
+      "title": "Prabowo Dirikan Badan Pengadaan Belanja Negara, Pelantikan Pekan Depan",
+      "url": "https://www.cnbcindonesia.com/news/20261206123007-4-791464/prabowo-dirikan-badan-pengadaan-belanja-negara-pelantikan-pekan-depan",
+      "source": "CNBC Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 06 Dec 2026 12:45:22 +0700",
+      "sent_ts": "2026-12-06T05:47:52.437190+00:00",
+      "status": "sent",
+      "headline": "Prabowo Bentuk Badan Pengadaan Belanja Negara Tekan Kebocoran Anggaran",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261206102446-20-1435493/polri-ungkap-akar-masalah-bentrok-maut-di-aceh-dipicu-konflik-agraria",
+      "title": "Polri Ungkap Akar Masalah Bentrok Maut di Aceh, Dipicu Konflik Agraria",
+      "url": "https://www.cnnindonesia.com/nasional/20261206102446-20-1435493/polri-ungkap-akar-masalah-bentrok-maut-di-aceh-dipicu-konflik-agraria",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 06 Dec 2026 11:20:02 +0700",
+      "sent_ts": "2026-12-06T05:48:19.800624+00:00",
+      "status": "sent",
+      "headline": "Mabes Polri Sebut Bentrok Maut di Aceh Dipicu Sengketa Agraria",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnbcindonesia.com/news/20261206115332-4-791455/pengumuman-bantuan-subsidi-upah-2026-dipangkas-jadi-rp-600-ribu",
+      "title": "Pengumuman! Bantuan Subsidi Upah 2026 Dipangkas Jadi Rp 600 Ribu",
+      "url": "https://www.cnbcindonesia.com/news/20261206115332-4-791455/pengumuman-bantuan-subsidi-upah-2026-dipangkas-jadi-rp-600-ribu",
+      "source": "CNBC Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 06 Dec 2026 12:15:00 +0700",
+      "sent_ts": "2026-12-06T05:48:47.718350+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Pangkas Subsidi Upah 2026 Menjadi Rp 600 Ribu",
+      "category": "economy"
     }
   ]
 }
