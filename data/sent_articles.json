@@ -1524,6 +1524,78 @@
       "status": "sent",
       "headline": "Pelindo Tawarkan Lima Proyek Strategis ke Investor Global di Bali",
       "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1079396",
+      "title": "Kremlin informs on which projects the majority of Armenia, Russia leaders’ talks were devoted to",
+      "url": "https://news.am/en/news/1079396",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sun, 06 Dec 2026 13:52:00 +0400",
+      "sent_ts": "2026-12-07T05:57:29.245534+00:00",
+      "status": "sent",
+      "headline": "Putin dan Pashinyan Bahas Proyek Nuklir hingga Kereta Api",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5903423/yusril-setuju-prinsip-penerapan-dwikewarganegaraan-bagi-wni",
+      "title": "Yusril setuju prinsip penerapan dwikewarganegaraan bagi WNI",
+      "url": "https://www.antaranews.com/berita/5903423/yusril-setuju-prinsip-penerapan-dwikewarganegaraan-bagi-wni",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 07 Dec 2026 12:44:40 +0700",
+      "sent_ts": "2026-12-07T05:58:16.517489+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Buka Peluang Kebijakan Dwikewarganegaraan Terbatas bagi WNI",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261207123956-625-1435827/pln-tawarkan-22-proyek-plts-dan-bess-di-new-asia-forum-2026",
+      "title": "PLN Tawarkan 22 Proyek PLTS dan BESS di New Asia Forum 2026",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261207123956-625-1435827/pln-tawarkan-22-proyek-plts-dan-bess-di-new-asia-forum-2026",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 07 Dec 2026 12:51:20 +0700",
+      "sent_ts": "2026-12-07T05:58:43.128358+00:00",
+      "status": "sent",
+      "headline": "PLN Tawarkan 22 Proyek Energi Bersih di Bali",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1079462",
+      "title": "Armenia PM leaves for Jordan on working visit",
+      "url": "https://news.am/en/news/1079462",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sun, 06 Dec 2026 20:48:00 +0400",
+      "sent_ts": "2026-12-07T05:59:08.898679+00:00",
+      "status": "sent",
+      "headline": "PM Nikol Pashinyan Bertolak ke Yordania Bahas Isu Kemanusiaan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1079349",
+      "title": "Armenia defense minister arrives in China on working visit",
+      "url": "https://news.am/en/news/1079349",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sun, 06 Dec 2026 09:00:00 +0400",
+      "sent_ts": "2026-12-07T05:59:34.711135+00:00",
+      "status": "sent",
+      "headline": "Menhan Armenia Suren Papikyan Kunjungan Kerja Strategis ke Tiongkok",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261207115825-20-1435816/prabowo-terbang-ke-palembang-resmikan-rumah-sakit-dan-psel",
+      "title": "Prabowo Terbang ke Palembang, Resmikan Rumah Sakit dan PSEL",
+      "url": "https://www.cnnindonesia.com/nasional/20261207115825-20-1435816/prabowo-terbang-ke-palembang-resmikan-rumah-sakit-dan-psel",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 07 Dec 2026 12:03:40 +0700",
+      "sent_ts": "2026-12-07T06:00:02.780528+00:00",
+      "status": "sent",
+      "headline": "Presiden Prabowo Resmikan RS Kanker dan PSEL Palembang",
+      "category": "government"
     }
   ]
 }
