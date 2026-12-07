@@ -1596,6 +1596,42 @@
       "status": "sent",
       "headline": "Presiden Prabowo Resmikan RS Kanker dan PSEL Palembang",
       "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261207153539-20-1435909/2-desa-di-bener-meriah-aceh-terisolasi-usai-diterjang-banjir-susulan",
+      "title": "2 Desa di Bener Meriah Aceh Terisolasi Usai Diterjang Banjir Susulan",
+      "url": "https://www.cnnindonesia.com/nasional/20261207153539-20-1435909/2-desa-di-bener-meriah-aceh-terisolasi-usai-diterjang-banjir-susulan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 07 Dec 2026 15:52:47 +0700",
+      "sent_ts": "2026-12-07T10:02:27.331472+00:00",
+      "status": "sent",
+      "headline": "Banjir Bandang Susulan Isolasi Dua Desa di Bener Meriah Aceh",
+      "category": "disaster"
+    },
+    {
+      "id": "https://hetq.am/en/article/185974",
+      "title": "Armenian, Azerbaijani Officials Hold Peace Talks, Tour Ganja",
+      "url": "https://hetq.am/en/article/185974",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Sat, 05 Dec 2026 23:30:00 +0400",
+      "sent_ts": "2026-12-07T10:02:53.792075+00:00",
+      "status": "sent",
+      "headline": "Pejabat Armenia dan Azerbaijan Gelar Pertemuan Damai Lanjutan di Ganja",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1079537",
+      "title": "Interior minister: Armenia's goal is to have open but secure borders, effectively manage migration processes",
+      "url": "https://news.am/en/news/1079537",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 07 Dec 2026 13:21:09 +0400",
+      "sent_ts": "2026-12-07T10:03:22.126488+00:00",
+      "status": "sent",
+      "headline": "Armenia Tegaskan Komitmen Perkuat Keamanan Perbatasan dan Manajemen Migrasi",
+      "category": "diplomacy"
     }
   ]
 }
