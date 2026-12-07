@@ -1680,6 +1680,78 @@
       "status": "sent",
       "headline": "Armenia Serahkan 1.254 Surat Tahanan ke Pihak Azerbaijan",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdThDMUQ4NUlIUVdLc1dYQno4aDBPR2owVU9GTWYtamxkdEhMSE9ZR0VmUmlhSnM5VU9oQ0pfcnYzWFdTaFh5U2Q0OGhxNVJqb01mTjVDM2MzbnNWczhfbHlzNFRUYTZPcU9EQVNBa3FLeUUtb1FlUGdzQV9ydGtUTzRHOWxHSWhMZGtkVVB0bk5CMllSZlJhT1hXU2xyZ9IBowFBVV95cUxNemtiVlBCZnJZUW1ndFdxTmhQckVlOFVkcU9pbEozZWdVNXROcGxWZzhJTHVRaklDeFBQemthVnZFY1FVTWFzeVd5NUZ5SkJrNWVieFlPeXpHeXpmRUR5TGJrang5NnhkS2NBM1QtVlU5SVBZNlc2emRTVy1LMmZiTS1pMEVuNUhfNXlZSGFiMHJyem1ja090TjJ3MHlkREEyU0FF?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenian opposition members arrested after contesting election - PBS",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdThDMUQ4NUlIUVdLc1dYQno4aDBPR2owVU9GTWYtamxkdEhMSE9ZR0VmUmlhSnM5VU9oQ0pfcnYzWFdTaFh5U2Q0OGhxNVJqb01mTjVDM2MzbnNWczhfbHlzNFRUYTZPcU9EQVNBa3FLeUUtb1FlUGdzQV9ydGtUTzRHOWxHSWhMZGtkVVB0bk5CMllSZlJhT1hXU2xyZ9IBowFBVV95cUxNemtiVlBCZnJZUW1ndFdxTmhQckVlOFVkcU9pbEozZWdVNXROcGxWZzhJTHVRaklDeFBQemthVnZFY1FVTWFzeVd5NUZ5SkJrNWVieFlPeXpHeXpmRUR5TGJrang5NnhkS2NBM1QtVlU5SVBZNlc2emRTVy1LMmZiTS1pMEVuNUhfNXlZSGFiMHJyem1ja090TjJ3MHlkREEyU0FF?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "PBS",
+      "pipeline": "crime",
+      "published_ts": "Fri, 19 Jun 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-07T17:30:40.381202+00:00",
+      "status": "sent",
+      "headline": "Tokoh Oposisi Armenia Ditangkap Usai Kontestasi Pemilu",
+      "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1079618",
+      "title": "FM: Tehran believes Israel, with possible US assistance, was behind protests in Iran last winter",
+      "url": "https://news.am/en/news/1079618",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 07 Dec 2026 17:37:27 +0400",
+      "sent_ts": "2026-12-07T17:31:55.615964+00:00",
+      "status": "sent",
+      "headline": "Menlu Iran Tuding Israel dan AS Dalangi Protes Musim Dingin",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261207150551-32-1435895/ruu-perlindungan-sistem-peradilan-anak-disepakati-jadi-inisiatif-dpr",
+      "title": "RUU Perlindungan dan Sistem Peradilan Anak Disepakati Jadi Inisiatif DPR",
+      "url": "https://www.cnnindonesia.com/nasional/20261207150551-32-1435895/ruu-perlindungan-sistem-peradilan-anak-disepakati-jadi-inisiatif-dpr",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 00:00:05 +0700",
+      "sent_ts": "2026-12-07T17:33:28.819684+00:00",
+      "status": "sent",
+      "headline": "DPR Setujui RUU Perlindungan Anak Masuk Tahap Inisiatif",
+      "category": "government"
+    },
+    {
+      "id": "https://hetq.am/en/article/186004",
+      "title": "Armenia’s Judicial Council Ousts Judge Over Recusal in Catholicos Karekin II Case",
+      "url": "https://hetq.am/en/article/186004",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 07 Dec 2026 12:51:00 +0400",
+      "sent_ts": "2026-12-07T17:34:38.747928+00:00",
+      "status": "sent",
+      "headline": "Dewan Yudisial Armenia Pecat Hakim Kasus Catholicos Karekin II",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261207202423-12-1436043/polri-sita-rp3-m-uang-dolar-as-singapura-dari-kasus-makar-listyo-cs",
+      "title": "Polri Sita Rp3 M dan Uang Dolar AS-Singapura dari Kasus Makar Listyo Cs",
+      "url": "https://www.cnnindonesia.com/nasional/20261207202423-12-1436043/polri-sita-rp3-m-uang-dolar-as-singapura-dari-kasus-makar-listyo-cs",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 07 Dec 2026 22:00:45 +0700",
+      "sent_ts": "2026-12-07T17:35:12.485602+00:00",
+      "status": "sent",
+      "headline": "Bareskrim Sita Rp3 Miliar dan Puluhan Senjata di Kasus Makar",
+      "category": "security"
+    },
+    {
+      "id": "https://hetq.am/en/article/185992",
+      "title": "Armenian PM Nikol Pashinyan Arrives in Jordan for Global Summit on Humanitarian Law",
+      "url": "https://hetq.am/en/article/185992",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 07 Dec 2026 10:31:00 +0400",
+      "sent_ts": "2026-12-07T17:37:37.184032+00:00",
+      "status": "sent",
+      "headline": "PM Pashinyan Hadiri KTT Kemanusiaan Global di Yordania",
+      "category": "diplomacy"
     }
   ]
 }
