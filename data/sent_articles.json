@@ -1884,6 +1884,78 @@
       "status": "sent",
       "headline": "Pengadilan Armenia Perintahkan Eks Direktur Bayar Denda $1,6 Juta",
       "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5908007/pemerintah-siapkan-stimulus-ekonomi-untuk-jaga-daya-beli",
+      "title": "Pemerintah siapkan stimulus ekonomi untuk jaga daya beli",
+      "url": "https://www.antaranews.com/berita/5908007/pemerintah-siapkan-stimulus-ekonomi-untuk-jaga-daya-beli",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 21:35:37 +0700",
+      "sent_ts": "2026-12-08T14:43:08.524468+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Siapkan Program Stimulus Ekonomi dan Bantuan Pangan 2027",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/video/1079868",
+      "title": "Investigation into criminal case against Armenia former President Robert Kocharyan completed, will soon be sent to court, lawyer says",
+      "url": "https://news.am/en/video/1079868",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 08 Dec 2026 16:37:59 +0400",
+      "sent_ts": "2026-12-08T14:43:58.797520+00:00",
+      "status": "sent",
+      "headline": "Kasus Korupsi Mantan Presiden Kocharyan Segera Disidangkan",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261208192229-12-1436488/kpk-ungkap-materi-pemeriksaan-terhadap-letjen-suharyanto",
+      "title": "KPK Ungkap Materi Pemeriksaan Terhadap Letjen Suharyanto",
+      "url": "https://www.cnnindonesia.com/nasional/20261208192229-12-1436488/kpk-ungkap-materi-pemeriksaan-terhadap-letjen-suharyanto",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 19:39:24 +0700",
+      "sent_ts": "2026-12-08T14:44:26.571723+00:00",
+      "status": "sent",
+      "headline": "KPK Periksa Kepala BNPB Letjen Suharyanto Terkait Korupsi Dana Bencana",
+      "category": "crime"
+    },
+    {
+      "id": "https://hetq.am/en/article/186047",
+      "title": "Armenian Defense Minister Reviews Advanced Weaponry at Airshow China 2026",
+      "url": "https://hetq.am/en/article/186047",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Tue, 08 Dec 2026 12:53:00 +0400",
+      "sent_ts": "2026-12-08T14:44:52.836813+00:00",
+      "status": "sent",
+      "headline": "Menhan Armenia Suren Papikyan Tinjau Teknologi Militer di China",
+      "category": "security"
+    },
+    {
+      "id": "https://hetq.am/en/article/186045",
+      "title": "Armenia Plans to Add Automated E-Gates at Border Checkpoints",
+      "url": "https://hetq.am/en/article/186045",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Tue, 08 Dec 2026 12:37:00 +0400",
+      "sent_ts": "2026-12-08T14:45:19.645258+00:00",
+      "status": "sent",
+      "headline": "Armenia Segera Pasang Gerbang Elektronik Otomatis di Perbatasan",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261208182231-32-1436468/fraksi-pkb-desak-pemerintah-setop-pinjol-itu-bisnis-lintah-darat",
+      "title": "Fraksi PKB Desak Pemerintah Setop Pinjol: Itu Bisnis Lintah Darat",
+      "url": "https://www.cnnindonesia.com/nasional/20261208182231-32-1436468/fraksi-pkb-desak-pemerintah-setop-pinjol-itu-bisnis-lintah-darat",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 19:13:12 +0700",
+      "sent_ts": "2026-12-08T14:45:49.023059+00:00",
+      "status": "sent",
+      "headline": "Fraksi PKB Desak Penghentian Total Praktik Pinjaman Daring",
+      "category": "economy"
     }
   ]
 }
