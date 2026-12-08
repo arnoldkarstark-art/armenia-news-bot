@@ -1956,6 +1956,54 @@
       "status": "sent",
       "headline": "Fraksi PKB Desak Penghentian Total Praktik Pinjaman Daring",
       "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1079910",
+      "title": "FM: Neighboring countries are Iran's key partners in shaping region's future",
+      "url": "https://news.am/en/news/1079910",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 08 Dec 2026 17:58:20 +0400",
+      "sent_ts": "2026-12-08T17:32:30.066909+00:00",
+      "status": "sent",
+      "headline": "Iran Tegaskan Negara Tetangga Kunci Utama Keamanan Kawasan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5908379/kementerian-pu-terjunkan-tim-identifikasi-penanganan-banjir-di-sumut",
+      "title": "Kementerian PU terjunkan tim identifikasi penanganan banjir di Sumut",
+      "url": "https://www.antaranews.com/berita/5908379/kementerian-pu-terjunkan-tim-identifikasi-penanganan-banjir-di-sumut",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 09 Dec 2026 00:06:47 +0700",
+      "sent_ts": "2026-12-08T17:35:17.197084+00:00",
+      "status": "sent",
+      "headline": "Kementerian PU Kerahkan Tim Tanggap Darurat Atasi Banjir Deli Serdang",
+      "category": "disaster"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261208195932-12-1436503/kejagung-tetapkan-pt-psmi-tersangka-kasus-lahan-inhutani-v",
+      "title": "Kejagung Tetapkan PT PSMI Tersangka Kasus Lahan Inhutani V",
+      "url": "https://www.cnnindonesia.com/nasional/20261208195932-12-1436503/kejagung-tetapkan-pt-psmi-tersangka-kasus-lahan-inhutani-v",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 23:15:25 +0700",
+      "sent_ts": "2026-12-08T17:37:31.527015+00:00",
+      "status": "sent",
+      "headline": "Kejagung Tetapkan PT PSMI Tersangka Korupsi Lahan Inhutani V",
+      "category": "crime"
+    },
+    {
+      "id": "https://oc-media.org/dozens-of-protesters-detained-after-azerbaijan-sentences-opposition-leader-ali-karimli-to-17-years",
+      "title": "Dozens of protesters detained after Azerbaijan sentences opposition leader Ali Karimli to 17 years",
+      "url": "https://oc-media.org/dozens-of-protesters-detained-after-azerbaijan-sentences-opposition-leader-ali-karimli-to-17-years/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Tue, 08 Dec 2026 12:41:32 +0000",
+      "sent_ts": "2026-12-08T17:38:20.016346+00:00",
+      "status": "sent",
+      "headline": "Tokoh Oposisi Azerbaijan Divonis 17 Tahun, Puluhan Pendukung Ditahan",
+      "category": "security"
     }
   ]
 }
