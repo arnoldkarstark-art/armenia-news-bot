@@ -1752,6 +1752,78 @@
       "status": "sent",
       "headline": "PM Pashinyan Hadiri KTT Kemanusiaan Global di Yordania",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1079688",
+      "title": "Turkey announces imminent opening of border crossing with Armenia",
+      "url": "https://news.am/en/news/1079688",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 07 Dec 2026 21:45:00 +0400",
+      "sent_ts": "2026-12-08T05:50:26.100650+00:00",
+      "status": "sent",
+      "headline": "Turki Segera Buka Perbatasan Alican dengan Armenia",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWc1alZfVk5OSk55VTZpWWs5dWJwaDJxaXpPZlhPak9FZl9oanBtcm92MVd0cWZycTU2UkpNTEJ6TlZUdFlXbUdpcmpOeVBCQXpsbld1dm0xTkp6Y3NaOWlwY010U2o2cE1xajJGMFFRX21NajNnNy1HYzZReE04YWZ1b19ZMVhaQ3c?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenia detains Moscow-friendly ex-president in anti-corruption probe - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWc1alZfVk5OSk55VTZpWWs5dWJwaDJxaXpPZlhPak9FZl9oanBtcm92MVd0cWZycTU2UkpNTEJ6TlZUdFlXbUdpcmpOeVBCQXpsbld1dm0xTkp6Y3NaOWlwY010U2o2cE1xajJGMFFRX21NajNnNy1HYzZReE04YWZ1b19ZMVhaQ3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "The Kyiv Independent",
+      "pipeline": "crime",
+      "published_ts": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-08T05:51:10.722672+00:00",
+      "status": "sent",
+      "headline": "Eks Presiden Pro-Rusia Ditahan Terkait Korupsi",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5906091/kementan-tim-terpadu-dibentuk-jaga-stabilitas-stok-dan-harga-kedelai",
+      "title": "Kementan: Tim terpadu dibentuk jaga stabilitas stok dan harga kedelai",
+      "url": "https://www.antaranews.com/berita/5906091/kementan-tim-terpadu-dibentuk-jaga-stabilitas-stok-dan-harga-kedelai",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 12:48:04 +0700",
+      "sent_ts": "2026-12-08T05:53:46.489480+00:00",
+      "status": "sent",
+      "headline": "Kementan Bentuk Tim Terpadu Jaga Stabilitas Stok dan Harga Kedelai",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1079662",
+      "title": "Example of Azerbaijan, which has occupied Karabakh, adopted as benchmark in Ukraine army",
+      "url": "https://news.am/en/news/1079662",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 07 Dec 2026 20:01:00 +0400",
+      "sent_ts": "2026-12-08T05:54:12.192740+00:00",
+      "status": "sent",
+      "headline": "Militer Ukraina Jadikan Penguasaan Karabakh oleh Azerbaijan Sebagai Tolok Ukur",
+      "category": "security"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5906079/pemerintah-targetkan-isrm-berlaku-efektif-1-januari-2027",
+      "title": "Pemerintah targetkan ISRM berlaku efektif 1 Januari 2027",
+      "url": "https://www.antaranews.com/berita/5906079/pemerintah-targetkan-isrm-berlaku-efektif-1-januari-2027",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 12:44:04 +0700",
+      "sent_ts": "2026-12-08T05:54:56.337400+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Targetkan Sistem ISRM Ekspor-Impor Berlaku Januari 2027",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5906071/indonesia-terima-tiga-unit-stasiun-pemantau-kualitas-udara-dari-korsel",
+      "title": "Indonesia terima tiga unit stasiun pemantau kualitas udara dari Korsel",
+      "url": "https://www.antaranews.com/berita/5906071/indonesia-terima-tiga-unit-stasiun-pemantau-kualitas-udara-dari-korsel",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 12:41:50 +0700",
+      "sent_ts": "2026-12-08T05:55:36.097295+00:00",
+      "status": "sent",
+      "headline": "Indonesia Terima Hibah Tiga Unit Pemantau Kualitas Udara Korsel",
+      "category": "government"
     }
   ]
 }
