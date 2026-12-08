@@ -1824,6 +1824,66 @@
       "status": "sent",
       "headline": "Indonesia Terima Hibah Tiga Unit Pemantau Kualitas Udara Korsel",
       "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1079800",
+      "title": "Armenia PM: Cooperation with Iran, Georgia in logistics is gaining special importance",
+      "url": "https://news.am/en/news/1079800",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 08 Dec 2026 13:14:47 +0400",
+      "sent_ts": "2026-12-08T09:56:42.711427+00:00",
+      "status": "sent",
+      "headline": "Armenia Perkuat Logistik Regional Lewat Poros Iran dan Georgia",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261208153133-25-1436364/waka-komisi-ix-dpr-dorong-revisi-uu-k3-pascakebakaran-pabrik-cikande",
+      "title": "Waka Komisi IX DPR Dorong Revisi UU K3 Pascakebakaran Pabrik Cikande",
+      "url": "https://www.cnnindonesia.com/nasional/20261208153133-25-1436364/waka-komisi-ix-dpr-dorong-revisi-uu-k3-pascakebakaran-pabrik-cikande",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 15:58:33 +0700",
+      "sent_ts": "2026-12-08T09:57:11.582313+00:00",
+      "status": "sent",
+      "headline": "DPR Dorong Revisi UU K3 Pascakebakaran Maut Pabrik Cikande",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261208154559-78-1436370/rupiah-loyo-ke-rp18402-per-dolar-as-selasa-sore",
+      "title": "Rupiah Loyo ke Rp18.402 per Dolar AS Selasa Sore",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261208154559-78-1436370/rupiah-loyo-ke-rp18402-per-dolar-as-selasa-sore",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 08 Dec 2026 16:15:10 +0700",
+      "sent_ts": "2026-12-08T09:57:39.058083+00:00",
+      "status": "sent",
+      "headline": "Rupiah Ditutup Melemah ke Level Rp18.402 per Dolar AS",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186025",
+      "title": "Anti-Corruption Court Orders Seizure of $69,400 From Former Armenian Culture Minister",
+      "url": "https://hetq.am/en/article/186025",
+      "source": "Hetq",
+      "pipeline": "crime",
+      "published_ts": "Mon, 07 Dec 2026 17:51:00 +0400",
+      "sent_ts": "2026-12-08T09:58:09.115845+00:00",
+      "status": "sent",
+      "headline": "Pengadilan Armenia Sita Rp1,1 Miliar dari Eks Menteri Kebudayaan",
+      "category": "crime"
+    },
+    {
+      "id": "https://hetq.am/en/article/186027",
+      "title": "Court Orders Ex-Water Association Director to Pay $1.6 Million Over Dismantled Irrigation Pipeline",
+      "url": "https://hetq.am/en/article/186027",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 07 Dec 2026 18:35:00 +0400",
+      "sent_ts": "2026-12-08T09:58:35.463179+00:00",
+      "status": "sent",
+      "headline": "Pengadilan Armenia Perintahkan Eks Direktur Bayar Denda $1,6 Juta",
+      "category": "crime"
     }
   ]
 }
