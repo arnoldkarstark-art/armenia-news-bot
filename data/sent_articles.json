@@ -2064,6 +2064,54 @@
       "status": "sent",
       "headline": "Armenia Resmi Sahkan Konvensi ILO 190, Lindungi Hak Pekerja",
       "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261209160004-12-1436828/kapolri-ada-39-aksi-ricuh-di-5-provinsi-papua-imbas-hoaks-kendari",
+      "title": "Kapolri: Ada 39 Aksi Ricuh di 5 Provinsi Papua Imbas Hoaks Kendari",
+      "url": "https://www.cnnindonesia.com/nasional/20261209160004-12-1436828/kapolri-ada-39-aksi-ricuh-di-5-provinsi-papua-imbas-hoaks-kendari",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 09 Dec 2026 16:32:37 +0700",
+      "sent_ts": "2026-12-09T10:32:41.286078+00:00",
+      "status": "sent",
+      "headline": "Kapolri Ungkap 62 Korban Jiwa Akibat Kericuhan Berbau Hoaks di Papua",
+      "category": "security"
+    },
+    {
+      "id": "https://hetq.am/en/article/186030",
+      "title": "A Trap Disguised as Reform: Armenia’s Draft Constitution Threatens Free Media",
+      "url": "https://hetq.am/en/article/186030",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 07 Dec 2026 22:59:00 +0400",
+      "sent_ts": "2026-12-09T10:33:07.045015+00:00",
+      "status": "sent",
+      "headline": "Rancangan Konstitusi Armenia Ancam Kebebasan Pers Lewat Pasal Transparansi",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261209151936-12-1436795/kpk-periksa-sekjen-dan-dirjen-usut-kasus-di-kementerian-atr-bpn",
+      "title": "KPK Periksa Sekjen dan Dirjen Usut Kasus di Kementerian ATR/BPN",
+      "url": "https://www.cnnindonesia.com/nasional/20261209151936-12-1436795/kpk-periksa-sekjen-dan-dirjen-usut-kasus-di-kementerian-atr-bpn",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 09 Dec 2026 15:27:01 +0700",
+      "sent_ts": "2026-12-09T10:33:35.534466+00:00",
+      "status": "sent",
+      "headline": "KPK Periksa Pejabat Tinggi ATR/BPN Terkait Kasus Suap HGB",
+      "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1080079",
+      "title": "Armenia finance minister: Government public debt increased by 5-6 times in 2008-2027",
+      "url": "https://news.am/en/news/1080079",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 09 Dec 2026 12:08:00 +0400",
+      "sent_ts": "2026-12-09T10:34:02.832436+00:00",
+      "status": "sent",
+      "headline": "Utang Publik Armenia Diproyeksi Melonjak Enam Kali Lipat pada 2027",
+      "category": "economy"
     }
   ]
 }
