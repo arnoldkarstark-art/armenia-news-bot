@@ -2112,6 +2112,78 @@
       "status": "sent",
       "headline": "Utang Publik Armenia Diproyeksi Melonjak Enam Kali Lipat pada 2027",
       "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1080183",
+      "title": "Premier: Armenia government considering options to support families of casualties of fuel station explosion near Karabakh capital Stepanakert in September 2023",
+      "url": "https://news.am/en/news/1080183",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 09 Dec 2026 18:04:38 +0400",
+      "sent_ts": "2026-12-09T15:17:39.856331+00:00",
+      "status": "sent",
+      "headline": "Armenia Kaji Opsi Bantuan Korban Ledakan Depo Bahan Bakar",
+      "category": "government"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IQ1l1QXNMYUs4emZpR0kwRWN2dlN6Nk1vMWppRklUUG0zaWRHdlBvMXZpR2k1Um9mT29lLWZBMkotUEFEaGtkWHJBcw?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Transparency International flags stagnation in Armenia’s anti-corruption efforts - CIVILNET",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IQ1l1QXNMYUs4emZpR0kwRWN2dlN6Nk1vMWppRklUUG0zaWRHdlBvMXZpR2k1Um9mT29lLWZBMkotUEFEaGtkWHJBcw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "CIVILNET",
+      "pipeline": "crime",
+      "published_ts": "Wed, 09 Dec 2026 10:08:07 GMT",
+      "sent_ts": "2026-12-09T15:18:22.598803+00:00",
+      "status": "sent",
+      "headline": "Upaya Antikorupsi Armenia Mandek, Transparansi Internasional Beri Peringatan Keras",
+      "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1080174",
+      "title": "PM: There is court decision that opposition Strong Armenia party must refute information about 300,000 Azerbaijanis",
+      "url": "https://news.am/en/news/1080174",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 09 Dec 2026 17:09:00 +0400",
+      "sent_ts": "2026-12-09T15:19:39.051178+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Tegaskan Partai Oposisi Harus Ralat Isu 300 Ribu Warga Azerbaijan",
+      "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/news/1080165",
+      "title": "Outgoing Russian ambassador to Armenia pays farewell visit to First President Levon Ter-Petrosyan",
+      "url": "https://news.am/en/news/1080165",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 09 Dec 2026 16:44:00 +0400",
+      "sent_ts": "2026-12-09T15:20:09.271265+00:00",
+      "status": "sent",
+      "headline": "Dubes Rusia untuk Armenia Sergey Kopyrkin Gelar Pertemuan Perpisahan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261209205110-20-1436959/naik-hercules-50-warga-jatim-dievakuasi-dari-papua-tiba-di-malang",
+      "title": "Naik Hercules, 50 Warga Jatim Dievakuasi dari Papua Tiba di Malang",
+      "url": "https://www.cnnindonesia.com/nasional/20261209205110-20-1436959/naik-hercules-50-warga-jatim-dievakuasi-dari-papua-tiba-di-malang",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 09 Dec 2026 22:14:28 +0700",
+      "sent_ts": "2026-12-09T15:21:34.554426+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Evakuasi Puluhan Warga Jatim Terdampak Kerusuhan Papua",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261209201812-12-1436951/eks-direktur-kpk-pemberantasan-korupsi-ri-alami-sunset-di-era-jokowi",
+      "title": "Eks Direktur KPK: Pemberantasan Korupsi RI Alami Sunset di Era Jokowi",
+      "url": "https://www.cnnindonesia.com/nasional/20261209201812-12-1436951/eks-direktur-kpk-pemberantasan-korupsi-ri-alami-sunset-di-era-jokowi",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 09 Dec 2026 20:29:16 +0700",
+      "sent_ts": "2026-12-09T15:22:08.240223+00:00",
+      "status": "sent",
+      "headline": "Eks Pejabat KPK Sebut Pemberantasan Korupsi Alami Penurunan Signifikan",
+      "category": "politics"
     }
   ]
 }
