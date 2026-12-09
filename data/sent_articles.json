@@ -2184,6 +2184,18 @@
       "status": "sent",
       "headline": "Eks Pejabat KPK Sebut Pemberantasan Korupsi Alami Penurunan Signifikan",
       "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261209205814-12-1436963/hakordia-2026-advokat-desak-pengembalian-uang-negara-dari-koruptor",
+      "title": "Hakordia 2026, Advokat Desak Pengembalian Uang Negara dari Koruptor",
+      "url": "https://www.cnnindonesia.com/nasional/20261209205814-12-1436963/hakordia-2026-advokat-desak-pengembalian-uang-negara-dari-koruptor",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 09 Dec 2026 22:45:51 +0700",
+      "sent_ts": "2026-12-09T17:59:39.628116+00:00",
+      "status": "sent",
+      "headline": "Advokat Desak Optimalisasi Pemulihan Aset Negara di Hakordia 2026",
+      "category": "crime"
     }
   ]
 }
