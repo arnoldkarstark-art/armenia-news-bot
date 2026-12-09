@@ -2004,6 +2004,66 @@
       "status": "sent",
       "headline": "Tokoh Oposisi Azerbaijan Divonis 17 Tahun, Puluhan Pendukung Ditahan",
       "category": "security"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5909115/prabowo-sebut-investasi-hilirisasi-ri-butuh-hingga-us700-miliar",
+      "title": "Prabowo sebut investasi hilirisasi RI butuh hingga US$700 miliar",
+      "url": "https://www.antaranews.com/berita/5909115/prabowo-sebut-investasi-hilirisasi-ri-butuh-hingga-us700-miliar",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 09 Dec 2026 13:26:19 +0700",
+      "sent_ts": "2026-12-09T06:28:27.781627+00:00",
+      "status": "sent",
+      "headline": "Prabowo: Program Hilirisasi Industri Nasional Butuh US$700 Miliar",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186060",
+      "title": "Heavy Snow and Freezing Temps Hit Armenia as Mediterranean Storm Moves In",
+      "url": "https://hetq.am/en/article/186060",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Tue, 08 Dec 2026 17:10:00 +0400",
+      "sent_ts": "2026-12-09T06:28:54.522235+00:00",
+      "status": "sent",
+      "headline": "Badai Mediterania Lumpuhkan Armenia, Yerevan Dilanda Salju Lebar",
+      "category": "disaster"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261209120102-32-1436679/ruu-pidana-mati-dibahas-cepat-ini-enam-poin-utamanya",
+      "title": "RUU Pidana Mati Dibahas Cepat, Ini Enam Poin Utamanya",
+      "url": "https://www.cnnindonesia.com/nasional/20261209120102-32-1436679/ruu-pidana-mati-dibahas-cepat-ini-enam-poin-utamanya",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 09 Dec 2026 12:20:15 +0700",
+      "sent_ts": "2026-12-09T06:29:22.123305+00:00",
+      "status": "sent",
+      "headline": "DPR dan Pemerintah Sepakat Sahkan RUU Pidana Mati",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261209123912-532-1436693/prabowo-resmikan-pabrik-baterai-kendaraan-listrik-ketiga-di-karawang",
+      "title": "Prabowo Resmikan Pabrik Baterai Kendaraan Listrik Ketiga di Karawang",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261209123912-532-1436693/prabowo-resmikan-pabrik-baterai-kendaraan-listrik-ketiga-di-karawang",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 09 Dec 2026 12:44:11 +0700",
+      "sent_ts": "2026-12-09T06:29:49.912148+00:00",
+      "status": "sent",
+      "headline": "Presiden Prabowo Resmikan Pabrik Baterai EV Ketiga di Karawang",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186006",
+      "title": "Armenia Enacts Global Treaty to Combat Workplace Violence and Harassment",
+      "url": "https://hetq.am/en/article/186006",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 07 Dec 2026 13:30:00 +0400",
+      "sent_ts": "2026-12-09T06:30:16.186643+00:00",
+      "status": "sent",
+      "headline": "Armenia Resmi Sahkan Konvensi ILO 190, Lindungi Hak Pekerja",
+      "category": "government"
     }
   ]
 }
