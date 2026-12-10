@@ -2316,6 +2316,78 @@
       "status": "sent",
       "headline": "OJK dan BEI Rilis Portal Transparansi Pasar Modal Terintegrasi",
       "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/video/1080529",
+      "title": "Armenia PM: Practical application of principles of equality of rights within EAEU is important",
+      "url": "https://news.am/en/video/1080529",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 18:53:00 +0400",
+      "sent_ts": "2026-12-10T15:21:40.288843+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Desak Penerapan Prinsip Setara dalam Pasar Tunggal EAEU",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRF9fdmxVUVlWcFQzTlhuUW54ZVZHa2pIdVE5MFlpYXdqdXh3a3NKZ2FNUnhUdG9rTzZPLXZHejAxWlhiNS12NVVVbVc0cHMyRS15WTIyazVHVzRiLW5xU2w3Q3dNR1VBVmpjdmV3dzVIRUR4djlkSWJ4R2owWTFXTlU2SE15QnFMQ1YySTQ5dUtBWGpXYTZkYnR3cWYtU3RsMlFZQW45N2pISmU5dXlyUkx0Q3VvRTZTM1JnX3dnTFlQdUYwWURYclJYTk93WmpTcFB5UUZCS2UxSkJPcGRvbUtlUXFQMTZKR3VjREpIeGwydl9GMXFMMHdzWlRLMGxCQkV6VHJtNnM?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Failure of reforms in Armenia: Corruption, repression and electoral violations raise serious concerns among international organizations-ANALYSIS - Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRF9fdmxVUVlWcFQzTlhuUW54ZVZHa2pIdVE5MFlpYXdqdXh3a3NKZ2FNUnhUdG9rTzZPLXZHejAxWlhiNS12NVVVbVc0cHMyRS15WTIyazVHVzRiLW5xU2w3Q3dNR1VBVmpjdmV3dzVIRUR4djlkSWJ4R2owWTFXTlU2SE15QnFMQ1YySTQ5dUtBWGpXYTZkYnR3cWYtU3RsMlFZQW45N2pISmU5dXlyUkx0Q3VvRTZTM1JnX3dnTFlQdUYwWURYclJYTk93WmpTcFB5UUZCS2UxSkJPcGRvbUtlUXFQMTZKR3VjREpIeGwydl9GMXFMMHdzWlRLMGxCQkV6VHJtNnM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Apa.az",
+      "pipeline": "crime",
+      "published_ts": "Thu, 10 Dec 2026 10:36:00 GMT",
+      "sent_ts": "2026-12-10T15:22:07.728437+00:00",
+      "status": "sent",
+      "headline": "Korupsi dan Represi di Armenia Picu Sorotan Organisasi Internasional",
+      "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1080469",
+      "title": "Exclusive Interview: Iran’s Deputy FM Saeed Khatibzadeh on TRIPP, Regional Connectivity, and Tensions with the U.S.",
+      "url": "https://news.am/en/news/1080469",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 18:35:00 +0400",
+      "sent_ts": "2026-12-10T15:22:37.138526+00:00",
+      "status": "sent",
+      "headline": "Iran-Armenia Bahas Proyek Strategis dan Keamanan Regional Kaukasus",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1080519",
+      "title": "Eurasian Intergovernmental Council meeting kicks off in Moscow, Armenia premier also attending",
+      "url": "https://news.am/en/news/1080519",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 18:30:00 +0400",
+      "sent_ts": "2026-12-10T15:23:04.901010+00:00",
+      "status": "sent",
+      "headline": "PM Pashinyan Hadiri Pertemuan Dewan Antar Pemerintah EAEU di Moskow",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5913495/keamanan-papua-membaik-pemprov-sulsel-fokus-tangani-warga-rentan",
+      "title": "Keamanan Papua membaik, Pemprov Sulsel fokus tangani warga rentan",
+      "url": "https://www.antaranews.com/video/5913495/keamanan-papua-membaik-pemprov-sulsel-fokus-tangani-warga-rentan",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 10 Dec 2026 22:07:19 +0700",
+      "sent_ts": "2026-12-10T15:23:36.055924+00:00",
+      "status": "sent",
+      "headline": "Pemprov Sulsel Evakuasi Seribu Warga Rentan Seiring Kondisi Papua",
+      "category": "security"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5913503/tiga-warga-bangkalan-berhasil-pulang-dari-papua-pasca-kerusuhan",
+      "title": "Tiga warga Bangkalan berhasil pulang dari Papua pasca-kerusuhan",
+      "url": "https://www.antaranews.com/berita/5913503/tiga-warga-bangkalan-berhasil-pulang-dari-papua-pasca-kerusuhan",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 10 Dec 2026 22:06:52 +0700",
+      "sent_ts": "2026-12-10T15:24:16.620835+00:00",
+      "status": "sent",
+      "headline": "Pemkab Bangkalan Pulangkan Tiga Warga Pasca-Kerusuhan Papua",
+      "category": "security"
     }
   ]
 }
