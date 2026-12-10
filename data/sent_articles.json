@@ -2268,6 +2268,54 @@
       "status": "sent",
       "headline": "Menhan Armenia Perluas Kerja Sama Militer ke Vietnam",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1080340",
+      "title": "There will be border delimitation at rather long section in Armenia’s Syunik Province, premier says",
+      "url": "https://news.am/en/news/1080340",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 11:02:00 +0400",
+      "sent_ts": "2026-12-10T10:36:32.761903+00:00",
+      "status": "sent",
+      "headline": "Armenia Bersiap Delimitasi Perbatasan Syunik dan Ambil Alih Pos",
+      "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1080344",
+      "title": "Armenia to get $250M loan from Asian Development Bank",
+      "url": "https://news.am/en/news/1080344",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 11:20:00 +0400",
+      "sent_ts": "2026-12-10T10:36:59.280652+00:00",
+      "status": "sent",
+      "headline": "Armenia Tarik Pinjaman $250 Juta dari ADB",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261210160308-12-1437278/saksi-akui-terima-uang-terima-kasih-urus-dokumen-imigrasi-rp30-juta",
+      "title": "Saksi Akui Terima Uang 'Terima Kasih' Urus Dokumen Imigrasi Rp30 Juta",
+      "url": "https://www.cnnindonesia.com/nasional/20261210160308-12-1437278/saksi-akui-terima-uang-terima-kasih-urus-dokumen-imigrasi-rp30-juta",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 10 Dec 2026 16:30:59 +0700",
+      "sent_ts": "2026-12-10T10:37:27.752141+00:00",
+      "status": "sent",
+      "headline": "Eks Pejabat Imigrasi Jakpus Akui Terima Pungutan Liar Dokumen",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261210163314-92-1437320/ojk-bei-luncurkan-portal-transparansi-investor-bisa-cek-pemilik-saham",
+      "title": "OJK-BEI Luncurkan Portal Transparansi, Investor Bisa Cek Pemilik Saham",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261210163314-92-1437320/ojk-bei-luncurkan-portal-transparansi-investor-bisa-cek-pemilik-saham",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 10 Dec 2026 17:10:22 +0700",
+      "sent_ts": "2026-12-10T10:37:56.229447+00:00",
+      "status": "sent",
+      "headline": "OJK dan BEI Rilis Portal Transparansi Pasar Modal Terintegrasi",
+      "category": "economy"
     }
   ]
 }
