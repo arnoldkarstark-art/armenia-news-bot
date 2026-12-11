@@ -2424,6 +2424,66 @@
       "status": "sent",
       "headline": "PM Pashinyan Gugat Media Lokal Terkait Biaya Perawatan Keluarga",
       "category": "politics"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5914535/bpkh-gandeng-kpk-dan-polri-perkuat-pencegahan-korupsi-dana-haji",
+      "title": "BPKH gandeng KPK dan Polri perkuat pencegahan korupsi dana haji",
+      "url": "https://www.antaranews.com/berita/5914535/bpkh-gandeng-kpk-dan-polri-perkuat-pencegahan-korupsi-dana-haji",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 11 Dec 2026 13:23:29 +0700",
+      "sent_ts": "2026-12-11T06:27:28.396535+00:00",
+      "status": "sent",
+      "headline": "BPKH Gandeng KPK dan Polri Perkuat Pengelolaan Dana Haji",
+      "category": "government"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5914511/dialog-wamenhan-dubes-tiongkok-buka-peluang-kerja-sama-pertahanan",
+      "title": "Dialog Wamenhan-Dubes Tiongkok buka peluang kerja sama pertahanan",
+      "url": "https://www.antaranews.com/berita/5914511/dialog-wamenhan-dubes-tiongkok-buka-peluang-kerja-sama-pertahanan",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 11 Dec 2026 13:14:01 +0700",
+      "sent_ts": "2026-12-11T06:28:16.705925+00:00",
+      "status": "sent",
+      "headline": "Wamenhan Bahas Kerja Sama Pertahanan Bersama Dubes Tiongkok",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186119",
+      "title": "Russia Summons Azerbaijani Ambassador Over Baku Conference on Ethnic Minorities",
+      "url": "https://hetq.am/en/article/186119",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 14:18:00 +0400",
+      "sent_ts": "2026-12-11T06:28:43.927974+00:00",
+      "status": "sent",
+      "headline": "Moskow Panggil Duber Azerbaijan Terkait Isu Minoritas dan Separatisme",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1080562",
+      "title": "EU Special Representative for South Caucasus to visit Armenia next week",
+      "url": "https://news.am/en/news/1080562",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 22:12:00 +0400",
+      "sent_ts": "2026-12-11T06:29:12.454682+00:00",
+      "status": "sent",
+      "headline": "Utusan Khusus Uni Eropa Siap Kunjungi Armenia Pekan Depan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1080535",
+      "title": "Armenia-Iran Strategic Cooperation Development Fund office opens in Yerevan (PHOTOS)",
+      "url": "https://news.am/en/news/1080535",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 19:45:00 +0400",
+      "sent_ts": "2026-12-11T06:29:38.742896+00:00",
+      "status": "sent",
+      "headline": "Kantor Dana Kerja Sama Armenia-Iran Resmi Dibuka di Yerevan",
+      "category": "diplomacy"
     }
   ]
 }
