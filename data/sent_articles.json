@@ -2628,6 +2628,66 @@
       "status": "sent",
       "headline": "Amran Sulaiman Terpilih Jadi Wakil Presiden RI Pengganti Gibran",
       "category": "politics"
+    },
+    {
+      "id": "https://hetq.am/en/article/186149",
+      "title": "Armenian Parliament Debates Mandatory Mobile Phone IMEI Registration to Curb Smuggling",
+      "url": "https://hetq.am/en/article/186149",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 13:25:00 +0400",
+      "sent_ts": "2026-12-11T17:59:53.081554+00:00",
+      "status": "sent",
+      "headline": "Parlemen Armenia Godok Aturan IMEI Wajib Tekan Ponsel Ilegal",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261211200052-22-1437886/foto-2000-personel-tni-polri-siaga-amankan-wamena",
+      "title": "FOTO: 2.000 Personel TNI-Polri Siaga Amankan Wamena",
+      "url": "https://www.cnnindonesia.com/nasional/20261211200052-22-1437886/foto-2000-personel-tni-polri-siaga-amankan-wamena",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 11 Dec 2026 23:45:07 +0700",
+      "sent_ts": "2026-12-11T18:00:27.322438+00:00",
+      "status": "sent",
+      "headline": "2.000 Personel TNI-Polri Disiagakan Amankan Wamena",
+      "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1080744",
+      "title": "Karabakh former interior minister released from pretrial detention in Armenia, returns 208,125,000 drams to the state",
+      "url": "https://news.am/en/news/1080744",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 17:05:00 +0400",
+      "sent_ts": "2026-12-11T18:01:01.488600+00:00",
+      "status": "sent",
+      "headline": "Eks Mendagri Karabakh Bebas Usai Kembalikan Dana Negara 208 Juta Dram",
+      "category": "crime"
+    },
+    {
+      "id": "https://hetq.am/en/article/186147",
+      "title": "Armenian Tax Authorities Uncover $3.34M Shadow Turnover at Yerevan Jewelry Store",
+      "url": "https://hetq.am/en/article/186147",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 15:55:00 +0400",
+      "sent_ts": "2026-12-11T18:01:35.144111+00:00",
+      "status": "sent",
+      "headline": "SRC Armenia Bongkar Skandal Pajak Toko Perhiasan Mewah di Yerevan",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261211221639-20-1437949/pendaftar-lowongan-polisi-hutan-capai-191-ribu-orang",
+      "title": "Pendaftar Lowongan Polisi Hutan Capai 191 Ribu Orang",
+      "url": "https://www.cnnindonesia.com/nasional/20261211221639-20-1437949/pendaftar-lowongan-polisi-hutan-capai-191-ribu-orang",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 12 Dec 2026 00:02:50 +0700",
+      "sent_ts": "2026-12-11T18:02:09.344174+00:00",
+      "status": "sent",
+      "headline": "Kementerian Kehutanan Buka 70 Ribu Formasi Polisi Hutan Baru",
+      "category": "government"
     }
   ]
 }
