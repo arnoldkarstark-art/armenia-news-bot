@@ -2556,6 +2556,78 @@
       "status": "sent",
       "headline": "Andi Amran Sulaiman Resmi Dilantik Sebagai Wakil Presiden Baru",
       "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/news/1080715",
+      "title": "France ambassadors to Armenia, Georgia, Azerbaijan meet in Tbilisi",
+      "url": "https://news.am/en/news/1080715",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 16:27:00 +0400",
+      "sent_ts": "2026-12-11T15:11:30.125869+00:00",
+      "status": "sent",
+      "headline": "Dubes Prancis untuk Armenia dan Kaukasus Selatan Gelar Pertemuan Strategis",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1080720",
+      "title": "US dollar exchange rate increases slightly, euro falls in Armenia",
+      "url": "https://news.am/en/news/1080720",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 16:02:00 +0400",
+      "sent_ts": "2026-12-11T15:11:57.157614+00:00",
+      "status": "sent",
+      "headline": "Dolar AS Menguat Tipis Terhadap Dram Armenia",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1080721",
+      "title": "Armenia premier has short interviews with Russia TV channels, in Moscow (VIDEO)",
+      "url": "https://news.am/en/news/1080721",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 15:55:00 +0400",
+      "sent_ts": "2026-12-11T15:12:28.085092+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Gelar Wawancara Singkat dengan Media Rusia di Moskow",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261211193909-32-1437866/gerindra-minta-amran-tancap-gas-kawal-program-strategis-prabowo",
+      "title": "Gerindra Minta Amran Tancap Gas Kawal Program Strategis Prabowo",
+      "url": "https://www.cnnindonesia.com/nasional/20261211193909-32-1437866/gerindra-minta-amran-tancap-gas-kawal-program-strategis-prabowo",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 11 Dec 2026 21:47:29 +0700",
+      "sent_ts": "2026-12-11T15:13:20.733722+00:00",
+      "status": "sent",
+      "headline": "Andi Amran Sulaiman Resmi Terpilih Jadi Wakil Presiden RI",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261211210135-32-1437937/ekonom-respons-soal-terpilihnya-wapres-amran-sulaiman",
+      "title": "Ekonom Respons Soal Terpilihnya Wapres Amran Sulaiman",
+      "url": "https://www.cnnindonesia.com/nasional/20261211210135-32-1437937/ekonom-respons-soal-terpilihnya-wapres-amran-sulaiman",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 11 Dec 2026 21:06:01 +0700",
+      "sent_ts": "2026-12-11T15:13:47.446609+00:00",
+      "status": "sent",
+      "headline": "Ekonom Desak Wapres Amran Sulaiman Fokus Stabilkan Rupiah",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261211202816-32-1437903/cerita-ketua-dpd-ada-keinginan-prabowo-wapres-dipilih-musyawarah",
+      "title": "Cerita Ketua DPD, Ada Keinginan Prabowo Wapres Dipilih Musyawarah",
+      "url": "https://www.cnnindonesia.com/nasional/20261211202816-32-1437903/cerita-ketua-dpd-ada-keinginan-prabowo-wapres-dipilih-musyawarah",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 11 Dec 2026 20:52:14 +0700",
+      "sent_ts": "2026-12-11T15:14:21.993358+00:00",
+      "status": "sent",
+      "headline": "Amran Sulaiman Terpilih Jadi Wakil Presiden RI Pengganti Gibran",
+      "category": "politics"
     }
   ]
 }
