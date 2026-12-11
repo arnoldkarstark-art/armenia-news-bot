@@ -2484,6 +2484,78 @@
       "status": "sent",
       "headline": "Kantor Dana Kerja Sama Armenia-Iran Resmi Dibuka di Yerevan",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1080653",
+      "title": "Deputy FM: Russia ready to help normalize Azerbaijan-Armenia relations",
+      "url": "https://news.am/en/news/1080653",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 12:15:00 +0400",
+      "sent_ts": "2026-12-11T10:30:38.039032+00:00",
+      "status": "sent",
+      "headline": "Moskow Nyatakan Siap Bantu Normalisasi Hubungan Yerevan dan Baku",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5915311/ketua-mpr-sebut-keikhlasan-sugiono-jadi-teladan-kebangsaan",
+      "title": "Ketua MPR sebut keikhlasan Sugiono jadi teladan kebangsaan",
+      "url": "https://www.antaranews.com/berita/5915311/ketua-mpr-sebut-keikhlasan-sugiono-jadi-teladan-kebangsaan",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 11 Dec 2026 17:27:22 +0700",
+      "sent_ts": "2026-12-11T10:31:15.509522+00:00",
+      "status": "sent",
+      "headline": "Andi Amran Sulaiman Ditetapkan sebagai Wakil Presiden RI",
+      "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/news/1080652",
+      "title": "Economic ties within EAEU have become guarantee of Armenia's stability, Russia deputy FM says",
+      "url": "https://news.am/en/news/1080652",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 12:10:00 +0400",
+      "sent_ts": "2026-12-11T10:31:41.392196+00:00",
+      "status": "sent",
+      "headline": "Moskow Sebut Integrasi EAEU Jamin Stabilitas Ekonomi Armenia",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1080650",
+      "title": "Russia deputy FM: “Trump Route” project may become serious challenge for South Caucasus stability",
+      "url": "https://news.am/en/news/1080650",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 12:05:00 +0400",
+      "sent_ts": "2026-12-11T10:32:08.453319+00:00",
+      "status": "sent",
+      "headline": "Rusia Nilai Proyek TRIPP AS Berisiko Guncang Stabilitas Kaukasus Selatan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5915299/prabowo-terima-kasih-ke-amran-dan-sugiono-telah-jalankan-demokrasi",
+      "title": "Prabowo terima kasih ke Amran dan Sugiono telah jalankan demokrasi",
+      "url": "https://www.antaranews.com/berita/5915299/prabowo-terima-kasih-ke-amran-dan-sugiono-telah-jalankan-demokrasi",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 11 Dec 2026 17:23:40 +0700",
+      "sent_ts": "2026-12-11T10:32:35.521830+00:00",
+      "status": "sent",
+      "headline": "MPR Resmi Tetapkan Amran Sulaiman sebagai Wakil Presiden Baru",
+      "category": "government"
+    },
+    {
+      "id": "https://www.antaranews.com/foto/5915295/andi-amran-sulaiman-resmi-sebagai-wakil-presiden-sisa-masa-jabatan-2024-2029",
+      "title": "Andi Amran Sulaiman resmi sebagai Wakil Presiden sisa masa jabatan 2024-2029",
+      "url": "https://www.antaranews.com/foto/5915295/andi-amran-sulaiman-resmi-sebagai-wakil-presiden-sisa-masa-jabatan-2024-2029",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 11 Dec 2026 17:23:38 +0700",
+      "sent_ts": "2026-12-11T10:33:15.707256+00:00",
+      "status": "sent",
+      "headline": "Andi Amran Sulaiman Resmi Dilantik Sebagai Wakil Presiden Baru",
+      "category": "politics"
     }
   ]
 }
