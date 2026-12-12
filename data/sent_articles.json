@@ -2688,6 +2688,66 @@
       "status": "sent",
       "headline": "Kementerian Kehutanan Buka 70 Ribu Formasi Polisi Hutan Baru",
       "category": "government"
+    },
+    {
+      "id": "https://hetq.am/en/article/186120",
+      "title": "Pashinyan Travels to Moscow for Eurasian and CIS Summits",
+      "url": "https://hetq.am/en/article/186120",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 14:08:00 +0400",
+      "sent_ts": "2026-12-12T06:17:10.100775+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Bertolak ke Moskow Hadiri KTT Ekonomi EAEU dan CIS",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261212115448-25-1438022/nataru-2026-di-dki-tarif-transum-rp1-dan-pesta-diskon-akhir-tahun",
+      "title": "Nataru 2026 di DKI: Tarif Transum Rp1 dan Pesta Diskon Akhir Tahun",
+      "url": "https://www.cnnindonesia.com/nasional/20261212115448-25-1438022/nataru-2026-di-dki-tarif-transum-rp1-dan-pesta-diskon-akhir-tahun",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 12 Dec 2026 11:57:38 +0700",
+      "sent_ts": "2026-12-12T06:17:38.647807+00:00",
+      "status": "sent",
+      "headline": "DKI Jakarta Berlakukan Tarif Transportasi Rp1 Selama Nataru 2026",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261212104248-97-1438005/prabowo-perkuat-posisi-petani-pangkas-mata-rantai-perdagangan-pangan",
+      "title": "Prabowo Perkuat Posisi Petani, Pangkas Mata Rantai Perdagangan Pangan",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261212104248-97-1438005/prabowo-perkuat-posisi-petani-pangkas-mata-rantai-perdagangan-pangan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 12 Dec 2026 11:21:05 +0700",
+      "sent_ts": "2026-12-12T06:18:06.082627+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Pangkas Rantai Pasok Pangan Nasional Demi Kesejahteraan Petani",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186154",
+      "title": "Moscow Insists Armenia Retains CSTO Security Guarantees Despite Suspension",
+      "url": "https://hetq.am/en/article/186154",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 16:15:00 +0400",
+      "sent_ts": "2026-12-12T06:18:32.679005+00:00",
+      "status": "sent",
+      "headline": "Moskow Tegaskan Jaminan Keamanan CSTO untuk Armenia Tetap Berlaku",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186139",
+      "title": "Armenia and Lithuania Hold First Ministerial Meeting on EU Integration",
+      "url": "https://hetq.am/en/article/186139",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 23:49:00 +0400",
+      "sent_ts": "2026-12-12T06:18:59.755817+00:00",
+      "status": "sent",
+      "headline": "Armenia dan Lithuania Gelar Pertemuan Perdana Integrasi Uni Eropa",
+      "category": "diplomacy"
     }
   ]
 }
