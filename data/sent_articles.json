@@ -2748,6 +2748,66 @@
       "status": "sent",
       "headline": "Armenia dan Lithuania Gelar Pertemuan Perdana Integrasi Uni Eropa",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1080754",
+      "title": "ArmSwissBank: Supporting the Development of Armenian Manufacturing",
+      "url": "https://news.am/en/news/1080754",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 17:25:38 +0400",
+      "sent_ts": "2026-12-12T10:05:50.482678+00:00",
+      "status": "sent",
+      "headline": "ArmSwissBank Dorong Modernisasi Industri Manufaktur Armenia",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186118",
+      "title": "Pashinyan Discusses Moscow Trip, Proposes Election Deal with Opposition",
+      "url": "https://hetq.am/en/article/186118",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 10 Dec 2026 13:26:00 +0400",
+      "sent_ts": "2026-12-12T10:06:57.463264+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Lawat ke Moskow dan Ajukan Tawaran Politik Domestik",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5917251/menhub-truk-sumbu-tiga-angkut-bbm-sembako-tetap-beroperasi-di-nataru",
+      "title": "Menhub: Truk sumbu tiga angkut BBM-sembako tetap beroperasi di Nataru",
+      "url": "https://www.antaranews.com/berita/5917251/menhub-truk-sumbu-tiga-angkut-bbm-sembako-tetap-beroperasi-di-nataru",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 12 Dec 2026 16:36:25 +0700",
+      "sent_ts": "2026-12-12T10:07:46.517966+00:00",
+      "status": "sent",
+      "headline": "Aturan Logistik Nataru: Truk BBM dan Sembako Tetap Beroperasi",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261212152553-32-1438073/amran-bicara-soal-penggantinya-sebagai-menteri-pertanian",
+      "title": "Amran Bicara soal Penggantinya sebagai Menteri Pertanian",
+      "url": "https://www.cnnindonesia.com/nasional/20261212152553-32-1438073/amran-bicara-soal-penggantinya-sebagai-menteri-pertanian",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 12 Dec 2026 17:00:00 +0700",
+      "sent_ts": "2026-12-12T10:08:31.571303+00:00",
+      "status": "sent",
+      "headline": "Wapres Amran Serahkan Kursi Menteri Pertanian pada Presiden Prabowo",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261212144834-32-1438065/sugiono-bangga-dan-bahagia-amran-jadi-wapres-ri",
+      "title": "Sugiono Bangga dan Bahagia Amran Jadi Wapres RI",
+      "url": "https://www.cnnindonesia.com/nasional/20261212144834-32-1438065/sugiono-bangga-dan-bahagia-amran-jadi-wapres-ri",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 12 Dec 2026 14:55:33 +0700",
+      "sent_ts": "2026-12-12T10:09:08.843265+00:00",
+      "status": "sent",
+      "headline": "Andi Amran Sulaiman Resmi Terpilih Jadi Wakil Presiden RI",
+      "category": "politics"
     }
   ]
 }
