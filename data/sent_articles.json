@@ -2856,6 +2856,54 @@
       "status": "sent",
       "headline": "Pemprov DKI Alokasikan 10 Persen Kuota LPDP untuk Timur Tengah",
       "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261212191351-12-1438143/50-anak-terindikasi-terpapar-ekstremisme-densus-88-gandeng-pemda-dki",
+      "title": "50 Anak Terindikasi Terpapar Ekstremisme, Densus 88 Gandeng Pemda DKI",
+      "url": "https://www.cnnindonesia.com/nasional/20261212191351-12-1438143/50-anak-terindikasi-terpapar-ekstremisme-densus-88-gandeng-pemda-dki",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 12 Dec 2026 23:50:29 +0700",
+      "sent_ts": "2026-12-12T17:34:19.306799+00:00",
+      "status": "sent",
+      "headline": "Densus 88 Ungkap 50 Anak di Jakarta Terpapar Ekstremisme",
+      "category": "security"
+    },
+    {
+      "id": "https://oc-media.org/armenian-court-orders-former-president-robert-kocharyan-to-apologise-for-calling-alen-simonyan-stupid",
+      "title": "Armenian court orders former President Robert Kocharyan to apologise for calling Alen Simonyan ‘stupid’",
+      "url": "https://oc-media.org/armenian-court-orders-former-president-robert-kocharyan-to-apologise-for-calling-alen-simonyan-stupid/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 15:26:03 +0000",
+      "sent_ts": "2026-12-12T17:34:45.397214+00:00",
+      "status": "sent",
+      "headline": "Pengadilan Armenia Perintahkan Eks-Presiden Kocharyan Minta Maaf ke Simonyan",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261212204949-12-1438153/kpk-dalami-dugaan-tiga-kakanwil-beri-uang-untuk-tersangka-korupsi-bpn",
+      "title": "KPK Dalami Dugaan Tiga Kakanwil Beri Uang untuk Tersangka Korupsi BPN",
+      "url": "https://www.cnnindonesia.com/nasional/20261212204949-12-1438153/kpk-dalami-dugaan-tiga-kakanwil-beri-uang-untuk-tersangka-korupsi-bpn",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 12 Dec 2026 23:20:18 +0700",
+      "sent_ts": "2026-12-12T17:35:13.493712+00:00",
+      "status": "sent",
+      "headline": "KPK Periksa Tiga Kakanwil BPN Terkait Aliran Dana Korupsi",
+      "category": "crime"
+    },
+    {
+      "id": "https://oc-media.org/baku-accuses-russia-of-supporting-separatism-after-moscow-slams-conference-on-circassian-genocide",
+      "title": "Baku accuses Russia of supporting separatism after Moscow slams conference on Circassian Genocide",
+      "url": "https://oc-media.org/baku-accuses-russia-of-supporting-separatism-after-moscow-slams-conference-on-circassian-genocide/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 11 Dec 2026 12:03:19 +0000",
+      "sent_ts": "2026-12-12T17:35:39.849677+00:00",
+      "status": "sent",
+      "headline": "Ketegangan Baku-Moskow Meningkat Pasca Konferensi Isu Kaukasus Utara",
+      "category": "diplomacy"
     }
   ]
 }
