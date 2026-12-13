@@ -2928,6 +2928,42 @@
       "status": "sent",
       "headline": "Sekjen PDIP Hasto Bongkar Dugaan Tekanan Kepolisian Terkait Pemecatan Jokowi",
       "category": "politics"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5918339/helikopter-tni-ad-jatuh-di-ciwidey-dua-personel-gugur",
+      "title": "Helikopter TNI AD jatuh di Ciwidey, dua personel gugur",
+      "url": "https://www.antaranews.com/video/5918339/helikopter-tni-ad-jatuh-di-ciwidey-dua-personel-gugur",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 13 Dec 2026 16:50:21 +0700",
+      "sent_ts": "2026-12-13T10:14:59.196274+00:00",
+      "status": "sent",
+      "headline": "Helikopter TNI AD Jatuh di Ciwidey, Dua Personel Gugur",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261213165338-20-1438337/banjir-rendam-parung-panjang-hingga-15-meter-warga-dievakuasi",
+      "title": "Banjir Rendam Parung Panjang hingga 1,5 Meter, Warga Dievakuasi",
+      "url": "https://www.cnnindonesia.com/nasional/20261213165338-20-1438337/banjir-rendam-parung-panjang-hingga-15-meter-warga-dievakuasi",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 13 Dec 2026 17:06:07 +0700",
+      "sent_ts": "2026-12-13T10:15:26.966614+00:00",
+      "status": "sent",
+      "headline": "Banjir 1,5 Meter Rendam Bogor, BPBD Evakuasi Warga Terjebak",
+      "category": "disaster"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1peDBEXzI1aUE1VzBJaEdHbDlmSWFoYldvVk9hOW8yejhuVnFzZ0o5NE1aU19ZbUN5WnU3SDFpcnBvNHB0c1dYWkxyYTJLWm9KZHfSAVdBVV95cUxQUl9HdkloYUFTVk0wMVJwaWl3dzJiYTVQcmdzU092QTBlYlBuTmxwSllXUkF3bGNncWZka1NRSzNycWo4aE1rSGZOSFRuVW8yX1l0Q3R5SGc?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Foreign national arrested in Armenia in opium smuggling case - Armenpress",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1peDBEXzI1aUE1VzBJaEdHbDlmSWFoYldvVk9hOW8yejhuVnFzZ0o5NE1aU19ZbUN5WnU3SDFpcnBvNHB0c1dYWkxyYTJLWm9KZHfSAVdBVV95cUxQUl9HdkloYUFTVk0wMVJwaWl3dzJiYTVQcmdzU092QTBlYlBuTmxwSllXUkF3bGNncWZka1NRSzNycWo4aE1rSGZOSFRuVW8yX1l0Q3R5SGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Armenpress",
+      "pipeline": "crime",
+      "published_ts": "Thu, 10 Dec 2026 07:03:00 GMT",
+      "sent_ts": "2026-12-13T10:15:53.828209+00:00",
+      "status": "sent",
+      "headline": "Warga Asing Ditangkap Terkait Kasus Penyelundupan Opium di Armenia",
+      "category": "crime"
     }
   ]
 }
