@@ -3000,6 +3000,18 @@
       "status": "sent",
       "headline": "Banjir 120 Cm Rendam Tangerang, Seratus Keluarga Dievakuasi",
       "category": "disaster"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261213141227-532-1438294/djp-perdana-terima-pajak-mbg-di-lampung-dan-bengkulu",
+      "title": "DJP Perdana Terima Pajak MBG di Lampung dan Bengkulu",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261213141227-532-1438294/djp-perdana-terima-pajak-mbg-di-lampung-dan-bengkulu",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 13 Dec 2026 15:15:16 +0700",
+      "sent_ts": "2026-12-13T17:34:53.547245+00:00",
+      "status": "sent",
+      "headline": "DJP Catat Penyetoran Pajak Perdana Program Makan Bergizi Gratis",
+      "category": "economy"
     }
   ]
 }
