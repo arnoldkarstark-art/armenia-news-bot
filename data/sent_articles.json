@@ -3012,6 +3012,54 @@
       "status": "sent",
       "headline": "DJP Catat Penyetoran Pajak Perdana Program Makan Bergizi Gratis",
       "category": "economy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5919471/pemerintah-investasi-hong-kong-di-ri-capai-128-miliar-dolar-as?page=all",
+      "title": "Pemerintah: Investasi Hong Kong di RI capai 12,8 miliar dolar AS",
+      "url": "https://www.antaranews.com/berita/5919471/pemerintah-investasi-hong-kong-di-ri-capai-128-miliar-dolar-as?page=all",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 14 Dec 2026 13:47:34 +0700",
+      "sent_ts": "2026-12-14T06:56:38.279236+00:00",
+      "status": "sent",
+      "headline": "Investasi Hong Kong di Indonesia Tembus 12,8 Miliar Dolar AS",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261214125008-32-1438575/dpr-sahkan-ruu-tata-cara-pelaksanaan-pidana-mati-besok",
+      "title": "DPR Sahkan RUU Tata Cara Pelaksanaan Pidana Mati Besok",
+      "url": "https://www.cnnindonesia.com/nasional/20261214125008-32-1438575/dpr-sahkan-ruu-tata-cara-pelaksanaan-pidana-mati-besok",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 14 Dec 2026 12:57:21 +0700",
+      "sent_ts": "2026-12-14T06:57:05.958980+00:00",
+      "status": "sent",
+      "headline": "DPR Percepat Pengesahan RUU Tata Cara Pelaksanaan Pidana Mati",
+      "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1081045",
+      "title": "Armenia-Greece defense consultations held in Athens",
+      "url": "https://news.am/en/news/1081045",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sun, 13 Dec 2026 16:18:00 +0400",
+      "sent_ts": "2026-12-14T06:57:32.117451+00:00",
+      "status": "sent",
+      "headline": "Armenia dan Yunani Perkuat Kerja Sama Pertahanan di Athena",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261214120140-32-1438545/menteri-ham-pigai-usul-amendemen-uud-agar-ri-punya-3-wapres",
+      "title": "Menteri HAM Pigai Usul Amendemen UUD Agar RI Punya 3 Wapres",
+      "url": "https://www.cnnindonesia.com/nasional/20261214120140-32-1438545/menteri-ham-pigai-usul-amendemen-uud-agar-ri-punya-3-wapres",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 14 Dec 2026 12:21:43 +0700",
+      "sent_ts": "2026-12-14T06:57:59.617321+00:00",
+      "status": "sent",
+      "headline": "Menteri HAM Natalius Pigai Usulkan Tiga Wakil Presiden Lewat Amendemen UUD",
+      "category": "politics"
     }
   ]
 }
