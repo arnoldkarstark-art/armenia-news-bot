@@ -3168,6 +3168,42 @@
       "status": "sent",
       "headline": "HRW Desak Yerevan Batalkan RUU Registrasi Wajib Ponsel",
       "category": "government"
+    },
+    {
+      "id": "https://oc-media.org/monday-14-december-2026",
+      "title": "Monday, 14 December 2026",
+      "url": "https://oc-media.org/monday-14-december-2026/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Mon, 14 Dec 2026 08:40:02 +0000",
+      "sent_ts": "2026-12-14T17:59:46.649169+00:00",
+      "status": "sent",
+      "headline": "Trump Jamu Pemimpin Armenia dan Azerbaijan di Miami untuk Damai Kaukasus",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5921003/kemenkeu-cermati-kondisi-ekonomi-terkait-opsi-penyesuaian-harga-bbm",
+      "title": "Kemenkeu cermati kondisi ekonomi terkait opsi penyesuaian harga BBM",
+      "url": "https://www.antaranews.com/berita/5921003/kemenkeu-cermati-kondisi-ekonomi-terkait-opsi-penyesuaian-harga-bbm",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 15 Dec 2026 00:19:12 +0700",
+      "sent_ts": "2026-12-14T18:00:26.873500+00:00",
+      "status": "sent",
+      "headline": "Kemenkeu Buka Opsi Penyesuaian Harga BBM Pertimbangkan Dinamika Global",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261214173341-532-1438746/realisasi-anggaran-mbg-capai-rp1943-t-hingga-november-2026",
+      "title": "Realisasi Anggaran MBG Capai Rp194,3 T hingga November 2026",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261214173341-532-1438746/realisasi-anggaran-mbg-capai-rp1943-t-hingga-november-2026",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 14 Dec 2026 18:31:11 +0700",
+      "sent_ts": "2026-12-14T18:00:54.399655+00:00",
+      "status": "sent",
+      "headline": "Realisasi Anggaran Makan Bergizi Gratis Tembus Rp194,3 Triliun",
+      "category": "economy"
     }
   ]
 }
