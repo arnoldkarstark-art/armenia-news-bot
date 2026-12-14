@@ -3060,6 +3060,42 @@
       "status": "sent",
       "headline": "Menteri HAM Natalius Pigai Usulkan Tiga Wakil Presiden Lewat Amendemen UUD",
       "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261214161647-25-1438704/karding-teken-protokol-durian-segar-indonesia-resmi-masuk-china",
+      "title": "Karding Teken Protokol, Durian Segar Indonesia Resmi Masuk China",
+      "url": "https://www.cnnindonesia.com/nasional/20261214161647-25-1438704/karding-teken-protokol-durian-segar-indonesia-resmi-masuk-china",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 14 Dec 2026 16:45:09 +0700",
+      "sent_ts": "2026-12-14T10:43:26.935866+00:00",
+      "status": "sent",
+      "headline": "Durian Segar Indonesia Resmi Masuk Pasar China",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261214152313-532-1438666/prabowo-targetkan-hanya-70-bumn-tersisa-per-agustus-2027",
+      "title": "Prabowo Targetkan Hanya 70 BUMN Tersisa per Agustus 2027",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261214152313-532-1438666/prabowo-targetkan-hanya-70-bumn-tersisa-per-agustus-2027",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 14 Dec 2026 15:31:34 +0700",
+      "sent_ts": "2026-12-14T10:43:54.545502+00:00",
+      "status": "sent",
+      "headline": "Prabowo Pangkas BUMN Tinggal 70 Entitas pada Agustus 2027",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1081143",
+      "title": "Artsakh Union files complaint with Armenia Prosecutor General’s Office over Tatul Asilyan’s hate speech against Karabakh Armenians",
+      "url": "https://news.am/en/news/1081143",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 14 Dec 2026 10:35:00 +0400",
+      "sent_ts": "2026-12-14T10:44:20.603947+00:00",
+      "status": "sent",
+      "headline": "Artsakh Union Laporkan Ujaran Kebencian terhadap Pengungsi Karabakh",
+      "category": "crime"
     }
   ]
 }
