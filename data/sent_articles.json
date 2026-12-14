@@ -3096,6 +3096,78 @@
       "status": "sent",
       "headline": "Artsakh Union Laporkan Ujaran Kebencian terhadap Pengungsi Karabakh",
       "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5920723/kasad-percepat-pemulihan-infrastruktur-pascabencana-di-bener-meriah",
+      "title": "Kasad percepat pemulihan infrastruktur pascabencana di Bener Meriah",
+      "url": "https://www.antaranews.com/video/5920723/kasad-percepat-pemulihan-infrastruktur-pascabencana-di-bener-meriah",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 14 Dec 2026 22:25:52 +0700",
+      "sent_ts": "2026-12-14T15:31:19.039196+00:00",
+      "status": "sent",
+      "headline": "TNI AD Percepat Pemulihan Infrastruktur Pascabencana di Bener Meriah",
+      "category": "disaster"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5920835/barantin-perbaiki-tata-kelola-sarang-burung-walet-demi-ekspor-ke-china",
+      "title": "Barantin perbaiki tata kelola sarang burung walet demi ekspor ke China",
+      "url": "https://www.antaranews.com/berita/5920835/barantin-perbaiki-tata-kelola-sarang-burung-walet-demi-ekspor-ke-china",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 14 Dec 2026 22:24:32 +0700",
+      "sent_ts": "2026-12-14T15:32:06.496249+00:00",
+      "status": "sent",
+      "headline": "Barantin Perketat Standar Ekspor Sarang Burung Walet ke China",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1081234",
+      "title": "PM Pashinyan trusted by 23% of respondents in Armenia, as per IRI survey",
+      "url": "https://news.am/en/news/1081234",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 14 Dec 2026 15:54:00 +0400",
+      "sent_ts": "2026-12-14T15:32:44.129799+00:00",
+      "status": "sent",
+      "headline": "Survei IRI Ungkap Tingkat Kepercayaan Publik Armenia pada Pashinyan",
+      "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/news/1081227",
+      "title": "Court completes consideration of PM Pashinyan's lawsuit against opposition Bright Armenia party chairman Edmon Marukyan, premier will not be summoned to court",
+      "url": "https://news.am/en/news/1081227",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 14 Dec 2026 15:48:00 +0400",
+      "sent_ts": "2026-12-14T15:33:30.854734+00:00",
+      "status": "sent",
+      "headline": "Pengadilan Rampungkan Gugatan PM Pashinyan Terhadap Politikus Oposisi",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261214215826-32-1438840/amran-sulaiman-tak-pernah-ada-di-mimpi-anak-petani-menjadi-wapres",
+      "title": "Amran Sulaiman: Tak Pernah Ada di Mimpi Anak Petani Menjadi Wapres",
+      "url": "https://www.cnnindonesia.com/nasional/20261214215826-32-1438840/amran-sulaiman-tak-pernah-ada-di-mimpi-anak-petani-menjadi-wapres",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 14 Dec 2026 22:20:07 +0700",
+      "sent_ts": "2026-12-14T15:34:05.377530+00:00",
+      "status": "sent",
+      "headline": "Andi Amran Sulaiman Resmi Jabat Wakil Presiden RI",
+      "category": "politics"
+    },
+    {
+      "id": "https://hetq.am/en/article/186301",
+      "title": "International Watchdog Urges Armenia to Reject Mandatory Phone Registration Bill",
+      "url": "https://hetq.am/en/article/186301",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 14 Dec 2026 18:23:52 +0400",
+      "sent_ts": "2026-12-14T15:34:33.154650+00:00",
+      "status": "sent",
+      "headline": "HRW Desak Yerevan Batalkan RUU Registrasi Wajib Ponsel",
+      "category": "government"
     }
   ]
 }
