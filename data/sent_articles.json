@@ -3420,6 +3420,42 @@
       "status": "sent",
       "headline": "Bareskrim Polri Tetapkan Tiga Perwira Tinggi Tersangka Makar",
       "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5922962/dpr-rapat-dengan-menkeu-bi-jaga-stabilitas-ekonomi-jelang-ganti-tahun",
+      "title": "DPR rapat dengan Menkeu-BI jaga stabilitas ekonomi jelang ganti tahun",
+      "url": "https://www.antaranews.com/berita/5922962/dpr-rapat-dengan-menkeu-bi-jaga-stabilitas-ekonomi-jelang-ganti-tahun",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 16 Dec 2026 00:29:02 +0700",
+      "sent_ts": "2026-12-15T17:57:52.837241+00:00",
+      "status": "sent",
+      "headline": "DPR dan Pemerintah Perkuat Koordinasi Jaga Stabilitas Ekonomi Akhir Tahun",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1081522",
+      "title": "IMF: Armenia’s ongoing rapprochement with Azerbaijan, Turkey provides significant trade opportunities",
+      "url": "https://news.am/en/news/1081522",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 15 Dec 2026 17:44:00 +0400",
+      "sent_ts": "2026-12-15T17:58:19.486004+00:00",
+      "status": "sent",
+      "headline": "IMF Nilai Normalisasi Armenia Buka Peluang Perdagangan Besar",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186319",
+      "title": "Hospitalized Shooting Victim Files AMD 5 Million Claim Against Azerbaijani Soldier",
+      "url": "https://hetq.am/en/article/186319",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Tue, 15 Dec 2026 17:33:37 +0400",
+      "sent_ts": "2026-12-15T17:58:45.094690+00:00",
+      "status": "sent",
+      "headline": "Korban Penembakan Militer Azerbaijan Ajukan Gugatan Rp198 Juta",
+      "category": "security"
     }
   ]
 }
