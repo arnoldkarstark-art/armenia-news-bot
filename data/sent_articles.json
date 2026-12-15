@@ -3276,6 +3276,78 @@
       "status": "sent",
       "headline": "Kementerian HAM Fasilitasi Rekonsiliasi 50 Tokoh Papua di Kendari",
       "category": "national"
+    },
+    {
+      "id": "https://news.am/en/news/1081424",
+      "title": "European Commission commissioner welcomes progress in Armenia-EU visa liberalization process",
+      "url": "https://news.am/en/news/1081424",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 15 Dec 2026 12:04:00 +0400",
+      "sent_ts": "2026-12-15T10:29:56.184026+00:00",
+      "status": "sent",
+      "headline": "Armenia dan Uni Eropa Percepat Negosiasi Visa Bebas Hambatan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1081393",
+      "title": "Hrair Balian Publishes Analytical Report on Governance Models for Armenia’s New Constitution",
+      "url": "https://news.am/en/news/1081393",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 15 Dec 2026 10:36:00 +0400",
+      "sent_ts": "2026-12-15T10:30:23.413667+00:00",
+      "status": "sent",
+      "headline": "Pakar Rilis Laporan Model Tata Kelola Konstitusi Baru Armenia",
+      "category": "government"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5922227/bnpt-kaji-220-buku-berisi-ajaran-radikal-sitaan-densus-88-polri",
+      "title": "BNPT kaji 220 buku berisi ajaran radikal sitaan Densus 88 Polri",
+      "url": "https://www.antaranews.com/berita/5922227/bnpt-kaji-220-buku-berisi-ajaran-radikal-sitaan-densus-88-polri",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 15 Dec 2026 17:20:03 +0700",
+      "sent_ts": "2026-12-15T10:31:06.375640+00:00",
+      "status": "sent",
+      "headline": "BNPT Kaji 220 Buku Radikal Sitaan Densus 88 Polri",
+      "category": "security"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5922218/menteri-umkm-waspadai-produk-impor-yang-dijual-dengan-merek-lokal",
+      "title": "Menteri UMKM: Waspadai produk impor yang dijual dengan merek lokal",
+      "url": "https://www.antaranews.com/berita/5922218/menteri-umkm-waspadai-produk-impor-yang-dijual-dengan-merek-lokal",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 15 Dec 2026 17:18:32 +0700",
+      "sent_ts": "2026-12-15T10:31:55.989273+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Perketat Pengawasan Produk Impor Berlabel Lokal Demi UMKM",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261215164725-12-1439197/hakim-tak-terima-gugatan-junaedi-saibih-terkait-ganti-rugi-rp1002-m",
+      "title": "Hakim Tak Terima Gugatan Junaedi Saibih Terkait Ganti Rugi Rp100,2 M",
+      "url": "https://www.cnnindonesia.com/nasional/20261215164725-12-1439197/hakim-tak-terima-gugatan-junaedi-saibih-terkait-ganti-rugi-rp1002-m",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 15 Dec 2026 17:15:32 +0700",
+      "sent_ts": "2026-12-15T10:32:29.238164+00:00",
+      "status": "sent",
+      "headline": "Gugatan Ganti Rugi Rp100,2 Miliar Advokat Junaedi Saibih Ditolak PN Jakpus",
+      "category": "crime"
+    },
+    {
+      "id": "https://hetq.am/en/article/186299",
+      "title": "Armenia and Greece Sign 2027 Defense Cooperation Plan in Athens",
+      "url": "https://hetq.am/en/article/186299",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 14 Dec 2026 16:43:21 +0400",
+      "sent_ts": "2026-12-15T10:32:55.403316+00:00",
+      "status": "sent",
+      "headline": "Armenia dan Yunani Teken Kerja Sama Pertahanan 2027",
+      "category": "diplomacy"
     }
   ]
 }
