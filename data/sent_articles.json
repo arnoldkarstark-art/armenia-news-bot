@@ -3348,6 +3348,78 @@
       "status": "sent",
       "headline": "Armenia dan Yunani Teken Kerja Sama Pertahanan 2027",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1081535",
+      "title": "EXCLUSIVE: Heineken Preparing to Enter the Armenian Beer Market; Talks Underway with Gyumri Beer",
+      "url": "https://news.am/en/news/1081535",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 15 Dec 2026 19:00:20 +0400",
+      "sent_ts": "2026-12-15T15:13:33.556992+00:00",
+      "status": "sent",
+      "headline": "Raksasa Bir Dunia Heineken Siap Masuk Pasar Armenia",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1081516",
+      "title": "ArmSwissBank presents findings on innovative and green project opportunities in Armenia",
+      "url": "https://news.am/en/news/1081516",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 15 Dec 2026 17:28:58 +0400",
+      "sent_ts": "2026-12-15T15:14:05.829358+00:00",
+      "status": "sent",
+      "headline": "ArmSwissBank Rilis Proyek Investasi Hijau Senilai GCF di Yerevan",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1081509",
+      "title": "Armenia Central Bank buys record amount of foreign currency, governor explains reason",
+      "url": "https://news.am/en/news/1081509",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 15 Dec 2026 17:10:00 +0400",
+      "sent_ts": "2026-12-15T15:14:36.814235+00:00",
+      "status": "sent",
+      "headline": "Bank Sentral Armenia Borong Valas Senilai US$ 2 Miliar",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261215213804-12-1439309/grup-wa-garda-melati-ahrie-sonta-lapor-kondisi-emosional-presiden",
+      "title": "Grup WA 'Garda Melati' Ahrie Sonta: Lapor Kondisi Emosional Presiden",
+      "url": "https://www.cnnindonesia.com/nasional/20261215213804-12-1439309/grup-wa-garda-melati-ahrie-sonta-lapor-kondisi-emosional-presiden",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 15 Dec 2026 21:43:24 +0700",
+      "sent_ts": "2026-12-15T15:15:07.043586+00:00",
+      "status": "sent",
+      "headline": "Bareskrim Polri Bongkar Grup WhatsApp Terkait Dugaan Makar Presiden",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261215212852-12-1439307/peran-3-tersangka-baru-kasus-makar-cari-info-kesehatan-presiden",
+      "title": "Peran 3 Tersangka Baru Kasus Makar: Cari Info Kesehatan Presiden",
+      "url": "https://www.cnnindonesia.com/nasional/20261215212852-12-1439307/peran-3-tersangka-baru-kasus-makar-cari-info-kesehatan-presiden",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 15 Dec 2026 21:36:15 +0700",
+      "sent_ts": "2026-12-15T15:15:34.093992+00:00",
+      "status": "sent",
+      "headline": "Bareskrim Tetapkan Tiga Perwira Polri Tersangka Baru Kasus Makar",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261215182701-12-1439234/polri-tetapkan-3-tersangka-baru-makar-irjen-dedy-murti-dan-dua-kombes",
+      "title": "Polri Tetapkan 3 Tersangka Baru Makar: Irjen Dedy Murti dan Dua Kombes",
+      "url": "https://www.cnnindonesia.com/nasional/20261215182701-12-1439234/polri-tetapkan-3-tersangka-baru-makar-irjen-dedy-murti-dan-dua-kombes",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 15 Dec 2026 20:30:39 +0700",
+      "sent_ts": "2026-12-15T15:16:18.214357+00:00",
+      "status": "sent",
+      "headline": "Bareskrim Polri Tetapkan Tiga Perwira Tinggi Tersangka Makar",
+      "category": "crime"
     }
   ]
 }
