@@ -3204,6 +3204,78 @@
       "status": "sent",
       "headline": "Realisasi Anggaran Makan Bergizi Gratis Tembus Rp194,3 Triliun",
       "category": "economy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFVIVk1XZDE1UGpkVW0wMVY2djZQUUhMVHluQzFVYkpUMHZQeWQ1bUhHc2NldGJLWkJHeEZweTJtVmMwYmlvQjBOMlAxOGxPSWlLcjVTN1JUemktempBcnRoYnAyN0Y1SmtmcHRIOXFpdWpSSnJrQndtTG5GMFh6Vl9ZSWo4ZE95dkZtMlZybHptRlFZQy1ZT0ZRSnpITTB2M2xJ?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "A former Armenian president is detained in a corruption investigation - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFVIVk1XZDE1UGpkVW0wMVY2djZQUUhMVHluQzFVYkpUMHZQeWQ1bUhHc2NldGJLWkJHeEZweTJtVmMwYmlvQjBOMlAxOGxPSWlLcjVTN1JUemktempBcnRoYnAyN0Y1SmtmcHRIOXFpdWpSSnJrQndtTG5GMFh6Vl9ZSWo4ZE95dkZtMlZybHptRlFZQy1ZT0ZRSnpITTB2M2xJ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "AP News",
+      "pipeline": "crime",
+      "published_ts": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-15T06:28:00.164282+00:00",
+      "status": "sent",
+      "headline": "Mantan Presiden Armenia Ditahan Terkait Kasus Korupsi",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/foto/5921627/luapan-sungai-rendam-permukiman-ribuan-keluarga-terdampak-banjir-di-tangerang",
+      "title": "Luapan sungai rendam permukiman, ribuan keluarga terdampak banjir di Tangerang",
+      "url": "https://www.antaranews.com/foto/5921627/luapan-sungai-rendam-permukiman-ribuan-keluarga-terdampak-banjir-di-tangerang",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 15 Dec 2026 13:24:40 +0700",
+      "sent_ts": "2026-12-15T06:29:06.017642+00:00",
+      "status": "sent",
+      "headline": "Banjir Luapan Sungai Rendam 1.552 Keluarga di Kabupaten Tangerang",
+      "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/video/1081315",
+      "title": "Armenia premier addresses at G20 summit: Something even greater awaits us, the TRIPP project",
+      "url": "https://news.am/en/video/1081315",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 14 Dec 2026 23:02:00 +0400",
+      "sent_ts": "2026-12-15T06:29:31.505689+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Hadiri KTT G20 di AS, Gaungkan Proyek Konektivitas TRIPP",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1081311",
+      "title": "Armenian MFA spox: Cement imported from Turkey to Armenia by rail",
+      "url": "https://news.am/en/news/1081311",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 14 Dec 2026 22:39:00 +0400",
+      "sent_ts": "2026-12-15T06:29:59.482587+00:00",
+      "status": "sent",
+      "headline": "Semen Impor Turki Masuk Armenia Lewat Jalur Kereta",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1081297",
+      "title": "Armenia PM takes part in G20 “family photo” with world leaders",
+      "url": "https://news.am/en/news/1081297",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 14 Dec 2026 20:46:00 +0400",
+      "sent_ts": "2026-12-15T06:30:29.439813+00:00",
+      "status": "sent",
+      "headline": "PM Pashinyan Hadiri Foto Bersama Pemimpin G20 di Miami",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261215123926-20-1439041/menteri-ham-50-tokoh-papua-berangkat-ke-kendari-untuk-rekonsiliasi",
+      "title": "Menteri HAM: 50 Tokoh Papua Berangkat ke Kendari untuk Rekonsiliasi",
+      "url": "https://www.cnnindonesia.com/nasional/20261215123926-20-1439041/menteri-ham-50-tokoh-papua-berangkat-ke-kendari-untuk-rekonsiliasi",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 15 Dec 2026 13:01:44 +0700",
+      "sent_ts": "2026-12-15T06:31:15.870792+00:00",
+      "status": "sent",
+      "headline": "Kementerian HAM Fasilitasi Rekonsiliasi 50 Tokoh Papua di Kendari",
+      "category": "national"
     }
   ]
 }
