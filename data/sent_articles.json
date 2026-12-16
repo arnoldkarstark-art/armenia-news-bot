@@ -3504,6 +3504,18 @@
       "status": "sent",
       "headline": "Bareskrim Dalami Isu Keracunan MBG dalam Kasus Makar Prabowo",
       "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1081626",
+      "title": "Newspaper: Trump didn’t know who would pay for TRIPP project, but now he has $350M in investors – what changed in 2 weeks?",
+      "url": "https://news.am/en/news/1081626",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 16 Dec 2026 08:44:00 +0400",
+      "sent_ts": "2026-12-16T09:40:25.273542+00:00",
+      "status": "sent",
+      "headline": "Proyek Transportasi TRIPP Amankan Komitmen Investasi Rp5,6 Triliun",
+      "category": "economy"
     }
   ]
 }
