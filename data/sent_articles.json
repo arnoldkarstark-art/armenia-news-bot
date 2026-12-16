@@ -3456,6 +3456,54 @@
       "status": "sent",
       "headline": "Korban Penembakan Militer Azerbaijan Ajukan Gugatan Rp198 Juta",
       "category": "security"
+    },
+    {
+      "id": "https://news.am/en/video/1081543",
+      "title": "Trump announces new era in Armenia-Azerbaijan relations",
+      "url": "https://news.am/en/video/1081543",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 15 Dec 2026 19:07:00 +0400",
+      "sent_ts": "2026-12-16T05:29:21.343329+00:00",
+      "status": "sent",
+      "headline": "Trump Tengahi Deklarasi Damai Bersejarah Armenia dan Azerbaijan di AS",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261216075333-20-1439380/imigrasi-bandara-soetta-gagalkan-35-wni-jadi-tentara-rusia",
+      "title": "Imigrasi Bandara Soetta Gagalkan 35 WNI Jadi Tentara Rusia",
+      "url": "https://www.cnnindonesia.com/nasional/20261216075333-20-1439380/imigrasi-bandara-soetta-gagalkan-35-wni-jadi-tentara-rusia",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 16 Dec 2026 11:12:55 +0700",
+      "sent_ts": "2026-12-16T05:29:52.461335+00:00",
+      "status": "sent",
+      "headline": "Imigrasi Bandara Soetta Gagalkan 35 WNI Jadi Tentara Rusia",
+      "category": "security"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYTF6TlBiNWFhLWxRWG1zcWJ0X1J1NWFrWGJkX2xHU3I3eTRoSGZldmVhSUZVbXpoX29zb1laZVRvNk5rNzM5dTNOTjlzZnpHMUZFY3FVb1BwYzFjbzZPcURDaDJ6TnNIaEE2MXoxRExRNnNDRzhlaldKSEV1ZzBoNWY2NTJDMEQ3UWJOU0ExT0FVMGVUZXFWUUwwMHRtcmhSN0FDOS1xQ0NCaHRLX0FhSWcwbUlDbFVfZlFaVGtlQkRmYlRPQ29EazQ3TVVEdmRsZkNzOURwa9IB3AFBVV95cUxOYkdhSHVYSjFrNGhWUi1kZk5TQUsycXBqVno5VDZZSG9tMV81RzFKX25PZm5oczliaTVGcTd2UlZnclFZLW1xa0xJTVNLb3JkTEdfNVdPSVlHNndDcXp1ZzYwbldOQm5HTGxHM2JERXNSRHRtTmgtaC0yVGhpVXpVTTgtNnR3QmZ1SEkxbzdwNzAwdnVsTHA0OUVsYXVHVXZDU3ktTk9kemNJMi03NThPZ3VjUGFER2lweEY1eHJZNTBKVmNaamZRVEZ6ZDB0dTc2NHQ4LTc0LWNqaEVi?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Samvel Karapetyan Arrested in Connection with $170 Million Financial Misconduct at Armenia’s Electric Networks - MassisPost",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYTF6TlBiNWFhLWxRWG1zcWJ0X1J1NWFrWGJkX2xHU3I3eTRoSGZldmVhSUZVbXpoX29zb1laZVRvNk5rNzM5dTNOTjlzZnpHMUZFY3FVb1BwYzFjbzZPcURDaDJ6TnNIaEE2MXoxRExRNnNDRzhlaldKSEV1ZzBoNWY2NTJDMEQ3UWJOU0ExT0FVMGVUZXFWUUwwMHRtcmhSN0FDOS1xQ0NCaHRLX0FhSWcwbUlDbFVfZlFaVGtlQkRmYlRPQ29EazQ3TVVEdmRsZkNzOURwa9IB3AFBVV95cUxOYkdhSHVYSjFrNGhWUi1kZk5TQUsycXBqVno5VDZZSG9tMV81RzFKX25PZm5oczliaTVGcTd2UlZnclFZLW1xa0xJTVNLb3JkTEdfNVdPSVlHNndDcXp1ZzYwbldOQm5HTGxHM2JERXNSRHRtTmgtaC0yVGhpVXpVTTgtNnR3QmZ1SEkxbzdwNzAwdnVsTHA0OUVsYXVHVXZDU3ktTk9kemNJMi03NThPZ3VjUGFER2lweEY1eHJZNTBKVmNaamZRVEZ6ZDB0dTc2NHQ4LTc0LWNqaEVi?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "MassisPost",
+      "pipeline": "crime",
+      "published_ts": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "sent_ts": "2026-12-16T05:30:20.224218+00:00",
+      "status": "sent",
+      "headline": "Tokoh Bisnis Samvel Karapetyan Ditangkap Terkait Skandal Listrik $170 Juta",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261216113103-12-1439466/keracunan-mbg-masuk-bahan-penyidikan-kasus-makar-ke-prabowo",
+      "title": "Keracunan MBG Masuk Bahan Penyidikan Kasus Makar ke Prabowo",
+      "url": "https://www.cnnindonesia.com/nasional/20261216113103-12-1439466/keracunan-mbg-masuk-bahan-penyidikan-kasus-makar-ke-prabowo",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 16 Dec 2026 11:51:11 +0700",
+      "sent_ts": "2026-12-16T05:30:48.295949+00:00",
+      "status": "sent",
+      "headline": "Bareskrim Dalami Isu Keracunan MBG dalam Kasus Makar Prabowo",
+      "category": "security"
     }
   ]
 }
