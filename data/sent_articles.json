@@ -3696,6 +3696,42 @@
       "status": "sent",
       "headline": "Kemenhaj Wajibkan Pelunasan Dam di Indonesia untuk Pengajuan Visa Haji",
       "category": "government"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5926298/oecd-pertumbuhan-ekonomi-ri-kuartal-iii-2026-tertinggi-kedua-di-g20",
+      "title": "OECD: Pertumbuhan ekonomi RI kuartal III-2026 tertinggi kedua di G20",
+      "url": "https://www.antaranews.com/berita/5926298/oecd-pertumbuhan-ekonomi-ri-kuartal-iii-2026-tertinggi-kedua-di-g20",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 17 Dec 2026 21:02:45 +0700",
+      "sent_ts": "2026-12-17T14:22:55.671377+00:00",
+      "status": "sent",
+      "headline": "OECD: Pertumbuhan Ekonomi RI Kuartal III-2026 Tertinggi Kedua di G20",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261217200929-12-1440204/irjen-abdul-karim-dipecat-buntut-intervensi-mutasi-kapolresta-bengkulu",
+      "title": "Irjen Abdul Karim Dipecat Buntut Intervensi Mutasi Kapolresta Bengkulu",
+      "url": "https://www.cnnindonesia.com/nasional/20261217200929-12-1440204/irjen-abdul-karim-dipecat-buntut-intervensi-mutasi-kapolresta-bengkulu",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 17 Dec 2026 20:15:53 +0700",
+      "sent_ts": "2026-12-17T14:23:27.787960+00:00",
+      "status": "sent",
+      "headline": "Eks Kadiv Propam Irjen Abdul Karim Dipecat Terkait Intervensi Mutasi",
+      "category": "crime"
+    },
+    {
+      "id": "https://oc-media.org/armenian-opposition-signs-declaration-vowing-not-to-vote-for-constitution-referendum",
+      "title": "Armenian opposition signs declaration vowing not to vote for constitution referendum",
+      "url": "https://oc-media.org/armenian-opposition-signs-declaration-vowing-not-to-vote-for-constitution-referendum/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Thu, 17 Dec 2026 14:04:20 +0000",
+      "sent_ts": "2026-12-17T14:24:03.126054+00:00",
+      "status": "sent",
+      "headline": "Oposisi Armenia Tolak Referendum Konstitusi Baru",
+      "category": "politics"
     }
   ]
 }
