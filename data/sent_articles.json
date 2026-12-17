@@ -3624,6 +3624,42 @@
       "status": "sent",
       "headline": "Armenia dan AS Perkuat Kerja Sama Penegakan Hukum",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261217114108-20-1439953/banjir-bengkulu-utara-rendam-254-rumah-1016-warga-terdampak",
+      "title": "Banjir Bengkulu Utara Rendam 254 Rumah, 1.016 Warga Terdampak",
+      "url": "https://www.cnnindonesia.com/nasional/20261217114108-20-1439953/banjir-bengkulu-utara-rendam-254-rumah-1016-warga-terdampak",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 17 Dec 2026 12:16:09 +0700",
+      "sent_ts": "2026-12-17T05:30:56.617355+00:00",
+      "status": "sent",
+      "headline": "Banjir Landa Bengkulu Utara, Seribu Lebih Warga Terdampak",
+      "category": "disaster"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261217111152-32-1439942/dpr-resmi-sahkan-ruu-pemerintahan-aceh-jadi-uu",
+      "title": "DPR Resmi Sahkan RUU Pemerintahan Aceh Jadi UU",
+      "url": "https://www.cnnindonesia.com/nasional/20261217111152-32-1439942/dpr-resmi-sahkan-ruu-pemerintahan-aceh-jadi-uu",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 17 Dec 2026 11:20:36 +0700",
+      "sent_ts": "2026-12-17T05:31:24.781964+00:00",
+      "status": "sent",
+      "headline": "DPR Sahkan UU Pemerintahan Aceh, Dana Otsus Berlanjut 20 Tahun",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261217105758-12-1439936/10-perusahaan-investasi-jalani-sidang-vonis-mega-korupsi-asabri",
+      "title": "10 Perusahaan Investasi Jalani Sidang Vonis Mega Korupsi Asabri",
+      "url": "https://www.cnnindonesia.com/nasional/20261217105758-12-1439936/10-perusahaan-investasi-jalani-sidang-vonis-mega-korupsi-asabri",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 17 Dec 2026 11:09:59 +0700",
+      "sent_ts": "2026-12-17T05:31:51.819465+00:00",
+      "status": "sent",
+      "headline": "Pengadilan Tipikor Jatuhkan Vonis 10 Perusahaan Skandal Asabri",
+      "category": "crime"
     }
   ]
 }
