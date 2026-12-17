@@ -3660,6 +3660,42 @@
       "status": "sent",
       "headline": "Pengadilan Tipikor Jatuhkan Vonis 10 Perusahaan Skandal Asabri",
       "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261217155413-90-1440085/pemerintah-targetkan-fid-proyek-blok-masela-terbit-januari-2027",
+      "title": "Pemerintah Targetkan FID Proyek Blok Masela Terbit Januari 2027",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261217155413-90-1440085/pemerintah-targetkan-fid-proyek-blok-masela-terbit-januari-2027",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 17 Dec 2026 16:12:13 +0700",
+      "sent_ts": "2026-12-17T09:34:19.235937+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Targetkan Keputusan Investasi Blok Masela Januari 2027",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261217160541-78-1440091/rupiah-bertengger-ke-level-rp18448-per-dolar-as-kamis-sore",
+      "title": "Rupiah Bertengger ke Level Rp18.448 per Dolar AS Kamis Sore",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261217160541-78-1440091/rupiah-bertengger-ke-level-rp18448-per-dolar-as-kamis-sore",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 17 Dec 2026 16:11:46 +0700",
+      "sent_ts": "2026-12-17T09:34:46.458388+00:00",
+      "status": "sent",
+      "headline": "Rupiah Terpuruk ke Level Rp18.448 per Dolar AS",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261217155653-20-1440086/kemenhaj-bayar-dam-di-indonesia-jadi-syarat-pengajuan-visa-haji",
+      "title": "Kemenhaj: Bayar Dam di Indonesia Jadi Syarat Pengajuan Visa Haji",
+      "url": "https://www.cnnindonesia.com/nasional/20261217155653-20-1440086/kemenhaj-bayar-dam-di-indonesia-jadi-syarat-pengajuan-visa-haji",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 17 Dec 2026 16:31:08 +0700",
+      "sent_ts": "2026-12-17T09:35:20.622267+00:00",
+      "status": "sent",
+      "headline": "Kemenhaj Wajibkan Pelunasan Dam di Indonesia untuk Pengajuan Visa Haji",
+      "category": "government"
     }
   ]
 }
