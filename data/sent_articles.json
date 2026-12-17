@@ -3732,6 +3732,78 @@
       "status": "sent",
       "headline": "Oposisi Armenia Tolak Referendum Konstitusi Baru",
       "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/video/1082020",
+      "title": "Belarus’ Lukashenko on Armenia’s Pashinyan: Didn’t he hand over Karabakh with his own hands?",
+      "url": "https://news.am/en/video/1082020",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 17 Dec 2026 17:51:00 +0400",
+      "sent_ts": "2026-12-17T17:13:43.883017+00:00",
+      "status": "sent",
+      "headline": "Lukashenko Ungkit Peran Pashinyan dalam Penyerahan Karabakh ke Azerbaijan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6aFB1Zm0xT0dDeVVqeXdOc09MVlFsV0Y5SGJON2ExVjFuQUR2WDhSc1dLSDJJMXVDaU1EVjNNWDdNdUlwRDA2X2V4T2NZaW1qZGVQUUdEaWxDY0RmWkVqTV8zYzlLVDQ?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Yerevan school principal and 12 other staff members arrested - Aysor.am",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6aFB1Zm0xT0dDeVVqeXdOc09MVlFsV0Y5SGJON2ExVjFuQUR2WDhSc1dLSDJJMXVDaU1EVjNNWDdNdUlwRDA2X2V4T2NZaW1qZGVQUUdEaWxDY0RmWkVqTV8zYzlLVDQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Aysor.am",
+      "pipeline": "crime",
+      "published_ts": "Wed, 16 Dec 2026 08:26:24 GMT",
+      "sent_ts": "2026-12-17T17:14:12.200040+00:00",
+      "status": "sent",
+      "headline": "Kepala Sekolah di Yerevan dan 13 Staf Ditangkap Polisi",
+      "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1082012",
+      "title": "Lukashenko: Belarus does not intend to exercise pressure on Armenia, will wait until people's decision",
+      "url": "https://news.am/en/news/1082012",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 17 Dec 2026 17:22:00 +0400",
+      "sent_ts": "2026-12-17T17:14:43.603247+00:00",
+      "status": "sent",
+      "headline": "Belarus Tegaskan Tidak Akan Tekan Arah Politik Luar Negeri Armenia",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1081997",
+      "title": "Armenian woman extradited from Spain to US to serve sentence for fraud",
+      "url": "https://news.am/en/news/1081997",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 17 Dec 2026 16:27:00 +0400",
+      "sent_ts": "2026-12-17T17:15:13.478180+00:00",
+      "status": "sent",
+      "headline": "Dokter Asal Armenia Diekstradisi dari Spanyol ke AS",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5926490/kpk-dalami-proses-pemeriksaan-pajak-di-kpp-madya-banjarmasin",
+      "title": "KPK dalami proses pemeriksaan pajak di KPP Madya Banjarmasin",
+      "url": "https://www.antaranews.com/berita/5926490/kpk-dalami-proses-pemeriksaan-pajak-di-kpp-madya-banjarmasin",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 17 Dec 2026 23:39:02 +0700",
+      "sent_ts": "2026-12-17T17:15:41.508764+00:00",
+      "status": "sent",
+      "headline": "KPK Usut Korupsi Restitusi Pajak KPP Madya Banjarmasin",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261217143949-20-1440054/sistem-pemandu-bom-gps-diuji-coba-pada-jet-latih-supersonik-tni-au",
+      "title": "Sistem Pemandu Bom GPS Diuji Coba pada Jet Latih Supersonik TNI AU",
+      "url": "https://www.cnnindonesia.com/nasional/20261217143949-20-1440054/sistem-pemandu-bom-gps-diuji-coba-pada-jet-latih-supersonik-tni-au",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 18 Dec 2026 00:00:52 +0700",
+      "sent_ts": "2026-12-17T17:16:29.470174+00:00",
+      "status": "sent",
+      "headline": "PTDI Uji Sistem Pemandu Bom GPS pada Jet T-50i TNI AU",
+      "category": "security"
     }
   ]
 }
