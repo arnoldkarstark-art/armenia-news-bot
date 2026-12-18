@@ -4008,6 +4008,78 @@
       "status": "sent",
       "headline": "Krisis Finansial Hantam Industri Penyiaran Televisi Armenia",
       "category": "economy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928323/menko-pm-minta-anggaran-seremonial-dialihkan-pengembangan-wirausaha",
+      "title": "Menko PM minta anggaran seremonial dialihkan pengembangan wirausaha",
+      "url": "https://www.antaranews.com/berita/5928323/menko-pm-minta-anggaran-seremonial-dialihkan-pengembangan-wirausaha",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 00:00:35 +0700",
+      "sent_ts": "2026-12-18T17:08:43.649738+00:00",
+      "status": "sent",
+      "headline": "Menko PM Minta Anggaran Seremonial Dialihkan untuk Kewirausahaan",
+      "category": "government"
+    },
+    {
+      "id": "https://news.am/en/video/1082250",
+      "title": "Russia MFA spox on Armenia Security Council chief: We don’t want to descend to level of discussing his statements",
+      "url": "https://news.am/en/video/1082250",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 17:39:00 +0400",
+      "sent_ts": "2026-12-18T17:09:16.958045+00:00",
+      "status": "sent",
+      "headline": "Moskow Tolak Tanggapi Retorika Pejabat Tinggi Keamanan Armenia",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5928311/ri-as-sepakati-tarif-18-persen-turun-dari-ancaman-awal-32-persen",
+      "title": "RI-AS sepakati tarif 18 persen, turun dari ancaman awal 32 persen",
+      "url": "https://www.antaranews.com/video/5928311/ri-as-sepakati-tarif-18-persen-turun-dari-ancaman-awal-32-persen",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 18 Dec 2026 23:46:31 +0700",
+      "sent_ts": "2026-12-18T17:09:52.273836+00:00",
+      "status": "sent",
+      "headline": "RI dan AS Sepakati Tarif Perdagangan 18 Persen",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928317/menko-airlangga-ri-amankan-batas-atas-tarif-tambahan-as-18-persen?page=all",
+      "title": "Menko Airlangga: RI amankan batas atas tarif tambahan AS 18 persen",
+      "url": "https://www.antaranews.com/berita/5928317/menko-airlangga-ri-amankan-batas-atas-tarif-tambahan-as-18-persen?page=all",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 18 Dec 2026 23:45:45 +0700",
+      "sent_ts": "2026-12-18T17:10:58.039487+00:00",
+      "status": "sent",
+      "headline": "RI Amankan Batas Atas Tarif Dagang AS 18 Persen",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1082210",
+      "title": "Economy minister: Armenia legislation brought closer to EU one",
+      "url": "https://news.am/en/news/1082210",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 16:22:00 +0400",
+      "sent_ts": "2026-12-18T17:11:29.303726+00:00",
+      "status": "sent",
+      "headline": "Armenia Tuntaskan Harmonisasi Regulasi Ekonomi dengan Uni Eropa",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186387",
+      "title": "More Than Half of Armenia’s Media Outlets Have Politically Connected Owners, MOM Study Finds",
+      "url": "https://hetq.am/en/article/186387",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 17 Dec 2026 23:18:34 +0400",
+      "sent_ts": "2026-12-18T17:12:40.354238+00:00",
+      "status": "sent",
+      "headline": "Studi MOM: Lebih dari Separuh Media Armenia Terafiliasi Politik",
+      "category": "politics"
     }
   ]
 }
