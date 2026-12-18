@@ -3936,6 +3936,78 @@
       "status": "sent",
       "headline": "Akses Utama Lembah Anai Sumatera Barat Kembali Normal",
       "category": "disaster"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928086/bei-dorong-perusahaan-matangkan-findamental-persiapan-sebelum-ipo?page=all",
+      "title": "BEI dorong perusahaan matangkan findamental persiapan sebelum IPO",
+      "url": "https://www.antaranews.com/berita/5928086/bei-dorong-perusahaan-matangkan-findamental-persiapan-sebelum-ipo?page=all",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 18 Dec 2026 21:17:23 +0700",
+      "sent_ts": "2026-12-18T14:21:43.704602+00:00",
+      "status": "sent",
+      "headline": "BEI Tekankan Penguatan Fundamental Bisnis Sebelum Perusahaan Melakukan IPO",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1082219",
+      "title": "Armenia’s Pashinyan to attend CIS counterparts’ meeting in Russia",
+      "url": "https://news.am/en/news/1082219",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 16:36:00 +0400",
+      "sent_ts": "2026-12-18T14:22:20.955129+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Jadwalkan Lawatan Strategis ke Rusia Hadiri KTT CIS",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
+      "title": "Getaran banjir lahar Gunung Semeru terekam 3 jam lebih",
+      "url": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 18 Dec 2026 21:15:43 +0700",
+      "sent_ts": "2026-12-18T14:22:52.669745+00:00",
+      "status": "sent",
+      "headline": "Aktivitas Gunung Semeru Meningkat, Getaran Banjir Lahar Terekam Tiga Jam",
+      "category": "disaster"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928077/ojk-membekukan-kegiatan-supra-sekuritas-indonesia-buntut-kasus-dssa",
+      "title": "OJK membekukan kegiatan Supra Sekuritas Indonesia buntut kasus DSSA",
+      "url": "https://www.antaranews.com/berita/5928077/ojk-membekukan-kegiatan-supra-sekuritas-indonesia-buntut-kasus-dssa",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 18 Dec 2026 21:15:34 +0700",
+      "sent_ts": "2026-12-18T14:23:29.241018+00:00",
+      "status": "sent",
+      "headline": "OJK Bekukan PT Supra Sekuritas Terkait Pelanggaran Transaksi DSSA",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186395",
+      "title": "European Court Orders Armenia to Pay Journalists’ Club Over 2017 Election Limits",
+      "url": "https://hetq.am/en/article/186395",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 17:10:25 +0400",
+      "sent_ts": "2026-12-18T14:24:13.922802+00:00",
+      "status": "sent",
+      "headline": "ECHR Vonis Armenia Langgar Kebebasan Pers Pemilu 2017",
+      "category": "government"
+    },
+    {
+      "id": "https://hetq.am/en/article/186351",
+      "title": "Rising Costs, Falling Ad Revenues Push Armenia’s TV Market Deeper Into Crisis",
+      "url": "https://hetq.am/en/article/186351",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 17 Dec 2026 23:39:46 +0400",
+      "sent_ts": "2026-12-18T14:24:46.134591+00:00",
+      "status": "sent",
+      "headline": "Krisis Finansial Hantam Industri Penyiaran Televisi Armenia",
+      "category": "economy"
     }
   ]
 }
