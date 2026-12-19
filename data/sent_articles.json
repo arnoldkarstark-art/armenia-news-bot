@@ -4260,6 +4260,42 @@
       "status": "sent",
       "headline": "Gaji Rendah Posisi Ahli Ekonomi Armenia Picu Kritik Publik",
       "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261219141128-22-1440866/foto-padang-pariaman-tetapkan-tanggap-darurat-banjir-dan-longsor",
+      "title": "FOTO: Padang Pariaman Tetapkan Tanggap Darurat Banjir dan Longsor",
+      "url": "https://www.cnnindonesia.com/nasional/20261219141128-22-1440866/foto-padang-pariaman-tetapkan-tanggap-darurat-banjir-dan-longsor",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 23:20:08 +0700",
+      "sent_ts": "2026-12-19T17:04:01.199662+00:00",
+      "status": "sent",
+      "headline": "Padang Pariaman Tetapkan Status Tanggap Darurat Bencana",
+      "category": "disaster"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261219224658-32-1440977/prabowo-panggil-sejumlah-tokoh-ke-hambalang-bahas-kesiapan-nataru",
+      "title": "Prabowo Panggil Sejumlah Tokoh ke Hambalang Bahas Kesiapan Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261219224658-32-1440977/prabowo-panggil-sejumlah-tokoh-ke-hambalang-bahas-kesiapan-nataru",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 22:57:47 +0700",
+      "sent_ts": "2026-12-19T17:04:28.650862+00:00",
+      "status": "sent",
+      "headline": "Prabowo Panggil Pejabat Tinggi Bahas Pengamanan Libur Akhir Tahun",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnbcindonesia.com/news/20261219193534-4-795665/pulau-jawa-hati-hati-bmkg-ingatkan-hujan-lebat-sampai-januari-2027",
+      "title": "Pulau Jawa Hati-Hati! BMKG Ingatkan Hujan Lebat Sampai Januari 2027",
+      "url": "https://www.cnbcindonesia.com/news/20261219193534-4-795665/pulau-jawa-hati-hati-bmkg-ingatkan-hujan-lebat-sampai-januari-2027",
+      "source": "CNBC Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 21:00:00 +0700",
+      "sent_ts": "2026-12-19T17:04:57.310319+00:00",
+      "status": "sent",
+      "headline": "BMKG Peringatkan Potensi Hujan Lebat di Jawa hingga Januari 2027",
+      "category": "disaster"
     }
   ]
 }
