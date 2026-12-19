@@ -4140,6 +4140,78 @@
       "status": "sent",
       "headline": "Popularitas Pashinyan Menurun di Tengah Dukungan Publik yang Melemah",
       "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/video/1082229",
+      "title": "Armenia 2nd President Robert Kocharyan’s not appearing in court was unexpected, his attorney says",
+      "url": "https://news.am/en/video/1082229",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 17:18:00 +0400",
+      "sent_ts": "2026-12-19T09:23:43.248528+00:00",
+      "status": "sent",
+      "headline": "Sidang Korupsi Mantan Presiden Kocharyan Ditunda Akibat Masalah Kesehatan",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928824/wamendag-pastikan-pasokan-pokok-relatif-stabil-jelang-natal-2026",
+      "title": "Wamendag pastikan pasokan pokok relatif stabil jelang Natal 2026",
+      "url": "https://www.antaranews.com/berita/5928824/wamendag-pastikan-pasokan-pokok-relatif-stabil-jelang-natal-2026",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 15:58:01 +0700",
+      "sent_ts": "2026-12-19T09:24:30.462867+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Pastikan Pasokan Pangan Stabil Jelang Nataru 2026",
+      "category": "economy"
+    },
+    {
+      "id": "https://oc-media.org/lukashenka-says-belarus-will-work-to-keep-armenia-in-russia-led-eaeu",
+      "title": "Lukashenka says Belarus will work to keep Armenia in Russia-led EAEU",
+      "url": "https://oc-media.org/lukashenka-says-belarus-will-work-to-keep-armenia-in-russia-led-eaeu/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 12:47:24 +0000",
+      "sent_ts": "2026-12-19T09:25:06.383993+00:00",
+      "status": "sent",
+      "headline": "Belarus Bertekad Tahan Armenia di EAEU di Tengah Ketegangan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261219131649-32-1440830/amran-papua-sekarang-sudah-aman-alhamdulillah-damai",
+      "title": "Amran: Papua Sekarang Sudah Aman, Alhamdulillah Damai",
+      "url": "https://www.cnnindonesia.com/nasional/20261219131649-32-1440830/amran-papua-sekarang-sudah-aman-alhamdulillah-damai",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 13:46:08 +0700",
+      "sent_ts": "2026-12-19T09:25:33.635248+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Pastikan Keamanan Papua Pulih dan Fokus Pembangunan",
+      "category": "government"
+    },
+    {
+      "id": "https://oc-media.org/talysh-historian-reportedly-kidnapped-from-russia-sentenced-to-15-years-in-prison-in-azerbaijan",
+      "title": "Talysh historian reportedly kidnapped from Russia sentenced to 15 years in prison in Azerbaijan",
+      "url": "https://oc-media.org/talysh-historian-reportedly-kidnapped-from-russia-sentenced-to-15-years-in-prison-in-azerbaijan/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 12:01:58 +0000",
+      "sent_ts": "2026-12-19T09:25:59.250340+00:00",
+      "status": "sent",
+      "headline": "Sejarawan Talysh Divonis 15 Tahun Penjara di Azerbaijan",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261219133431-20-1440832/pemerintah-siapkan-rp12-t-untuk-perbaikan-rs-dan-sekolah-di-papua",
+      "title": "Pemerintah Siapkan Rp1,2 T untuk Perbaikan RS dan Sekolah di Papua",
+      "url": "https://www.cnnindonesia.com/nasional/20261219133431-20-1440832/pemerintah-siapkan-rp12-t-untuk-perbaikan-rs-dan-sekolah-di-papua",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 13:37:51 +0700",
+      "sent_ts": "2026-12-19T09:26:26.262609+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Alokasikan Rp3,1 Triliun untuk Infrastruktur dan Pemulihan Papua",
+      "category": "government"
     }
   ]
 }
