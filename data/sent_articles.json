@@ -4080,6 +4080,66 @@
       "status": "sent",
       "headline": "Studi MOM: Lebih dari Separuh Media Armenia Terafiliasi Politik",
       "category": "politics"
+    },
+    {
+      "id": "https://hetq.am/en/article/186382",
+      "title": "Pashinyan Says Turkey’s Participation in TRIPP Was Confirmed in Miami",
+      "url": "https://hetq.am/en/article/186382",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 17 Dec 2026 18:28:20 +0400",
+      "sent_ts": "2026-12-19T05:21:24.879909+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Tegaskan Peran Turkiye dalam Koridor TRIPP di Miami",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261219103608-24-1440784/momen-prabowo-tiba-di-indonesia-usai-hadiri-ktt-g20-miami",
+      "title": "Momen Prabowo Tiba di Indonesia usai Hadiri KTT G20 Miami",
+      "url": "https://www.cnnindonesia.com/nasional/20261219103608-24-1440784/momen-prabowo-tiba-di-indonesia-usai-hadiri-ktt-g20-miami",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 11:10:32 +0700",
+      "sent_ts": "2026-12-19T05:21:53.300773+00:00",
+      "status": "sent",
+      "headline": "Presiden Prabowo Tiba di Tanah Air Usai Hadiri KTT G20",
+      "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1082253",
+      "title": "Russia MFA spox reports on Armenia FM's upcoming visit to Moscow",
+      "url": "https://news.am/en/news/1082253",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 18:00:00 +0400",
+      "sent_ts": "2026-12-19T05:22:19.141897+00:00",
+      "status": "sent",
+      "headline": "Menlu Ararat Mirzoyan Dijadwalkan Kunjungi Moskow Awal Tahun Depan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928581/bandara-soetta-siagakan-posko-terpadu-dan-850-extra-flight",
+      "title": "Bandara Soetta siagakan posko terpadu dan 850 extra flight",
+      "url": "https://www.antaranews.com/berita/5928581/bandara-soetta-siagakan-posko-terpadu-dan-850-extra-flight",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 11:54:16 +0700",
+      "sent_ts": "2026-12-19T05:23:01.735191+00:00",
+      "status": "sent",
+      "headline": "Bandara Soetta Siagakan Posko Terpadu dan 850 Penerbangan Tambahan",
+      "category": "national"
+    },
+    {
+      "id": "https://oc-media.org/podcast-pashinyan-wins-in-miami-but-is-he-losing-armenia",
+      "title": "Podcast | Pashinyan wins in Miami, but is he losing Armenia?",
+      "url": "https://oc-media.org/podcast-pashinyan-wins-in-miami-but-is-he-losing-armenia/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 14:02:52 +0000",
+      "sent_ts": "2026-12-19T05:23:28.486340+00:00",
+      "status": "sent",
+      "headline": "Popularitas Pashinyan Menurun di Tengah Dukungan Publik yang Melemah",
+      "category": "politics"
     }
   ]
 }
