@@ -4212,6 +4212,54 @@
       "status": "sent",
       "headline": "Pemerintah Alokasikan Rp3,1 Triliun untuk Infrastruktur dan Pemulihan Papua",
       "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261219183617-537-1440936/dukung-doral-declaration-ktt-g20-prabowo-paparkan-langkah-ekonomi-ri",
+      "title": "Dukung Doral Declaration KTT G20, Prabowo Paparkan Langkah Ekonomi RI",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261219183617-537-1440936/dukung-doral-declaration-ktt-g20-prabowo-paparkan-langkah-ekonomi-ri",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 19:02:17 +0700",
+      "sent_ts": "2026-12-19T14:03:39.617434+00:00",
+      "status": "sent",
+      "headline": "Prabowo Paparkan Reformasi Ekonomi RI di KTT G20 Miami",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261218200755-12-1440674/enji-anak-eks-kapolri-ditetapkan-tersangka-kepemilikan-senpi-ilegal",
+      "title": "Enji Anak Eks Kapolri Ditetapkan Tersangka Kepemilikan Senpi Ilegal",
+      "url": "https://www.cnnindonesia.com/nasional/20261218200755-12-1440674/enji-anak-eks-kapolri-ditetapkan-tersangka-kepemilikan-senpi-ilegal",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 20:58:40 +0700",
+      "sent_ts": "2026-12-19T14:04:07.591432+00:00",
+      "status": "sent",
+      "headline": "Anak Eks Kapolri Jadi Tersangka Kasus Senpi Ilegal Depok",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261219195648-20-1440949/sembilan-desa-terendam-banjir-luapan-sungai-di-pidie-jaya-aceh",
+      "title": "Sembilan Desa Terendam Banjir Luapan Sungai di Pidie Jaya Aceh",
+      "url": "https://www.cnnindonesia.com/nasional/20261219195648-20-1440949/sembilan-desa-terendam-banjir-luapan-sungai-di-pidie-jaya-aceh",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sat, 19 Dec 2026 20:25:45 +0700",
+      "sent_ts": "2026-12-19T14:04:56.716206+00:00",
+      "status": "sent",
+      "headline": "Banjir Luapan Sungai Rendam Sembilan Desa di Pidie Jaya",
+      "category": "disaster"
+    },
+    {
+      "id": "https://hetq.am/en/article/186419",
+      "title": "Armenian Economy Minister Draws Mockery Over $775-a-Month ‘Expert’ Job Listing",
+      "url": "https://hetq.am/en/article/186419",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Sat, 19 Dec 2026 15:54:50 +0400",
+      "sent_ts": "2026-12-19T14:05:22.777757+00:00",
+      "status": "sent",
+      "headline": "Gaji Rendah Posisi Ahli Ekonomi Armenia Picu Kritik Publik",
+      "category": "economy"
     }
   ]
 }
