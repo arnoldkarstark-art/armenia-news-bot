@@ -4296,6 +4296,54 @@
       "status": "sent",
       "headline": "BMKG Peringatkan Potensi Hujan Lebat di Jawa hingga Januari 2027",
       "category": "disaster"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nQVprNjRBeUpNUlBfaXZwcjFrMXJ5M25id25HeEI1cFVzRk1IR0IxWnVKME5KcFdTWWVUSWdjQUxpbnVCSXc?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenia ex-President Robert Kocharyan arrested on PM’s instructions, at Azerbaijan leader’s demand, Kocharyan’s son – opposition MP – Levon Kocharyan says - NEWS.am",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nQVprNjRBeUpNUlBfaXZwcjFrMXJ5M25id25HeEI1cFVzRk1IR0IxWnVKME5KcFdTWWVUSWdjQUxpbnVCSXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "NEWS.am",
+      "pipeline": "crime",
+      "published_ts": "Fri, 18 Dec 2026 10:20:00 GMT",
+      "sent_ts": "2026-12-20T05:23:17.011751+00:00",
+      "status": "sent",
+      "headline": "Klaim Politik Panas: Mantan Presiden Kocharyan Disebut Ditangkap Atas Perintah PM",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261220102910-25-1441037/menteri-dody-perintahkan-pengamanan-titik-rawan-bencana-jelang-nataru",
+      "title": "Menteri Dody Perintahkan Pengamanan Titik Rawan Bencana Jelang Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261220102910-25-1441037/menteri-dody-perintahkan-pengamanan-titik-rawan-bencana-jelang-nataru",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 10:50:44 +0700",
+      "sent_ts": "2026-12-20T05:23:44.496622+00:00",
+      "status": "sent",
+      "headline": "Kementerian PU Siagakan Posko dan Alat Berat Antisipasi Longsor Nataru",
+      "category": "disaster"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261220065307-20-1440991/prabowo-minta-jajaran-waspadai-cuaca-ekstrem-jelang-libur-nataru",
+      "title": "Prabowo Minta Jajaran Waspadai Cuaca Ekstrem Jelang Libur Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261220065307-20-1440991/prabowo-minta-jajaran-waspadai-cuaca-ekstrem-jelang-libur-nataru",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 07:15:30 +0700",
+      "sent_ts": "2026-12-20T05:24:12.062468+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Tingkatkan Kesiapsiagaan Hadapi Cuaca Ekstrem Nataru",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261220065026-85-1440990/uji-coba-rampung-esdm-kejar-luncurkan-cng-pengganti-lpg-tahun-depan",
+      "title": "Uji Coba Rampung, ESDM Kejar Luncurkan CNG Pengganti LPG Tahun Depan",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261220065026-85-1440990/uji-coba-rampung-esdm-kejar-luncurkan-cng-pengganti-lpg-tahun-depan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 09:55:45 +0700",
+      "sent_ts": "2026-12-20T05:24:40.827062+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Targetkan Komersialisasi CNG Pengganti LPG 3 Kg Rampung 2027",
+      "category": "economy"
     }
   ]
 }
