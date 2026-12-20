@@ -4440,6 +4440,66 @@
       "status": "sent",
       "headline": "Uni Eropa Resmi Cabut Sanksi Kilang Minyak Kulevi Georgia",
       "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1082522",
+      "title": "Robert Kocharyan Taken to Hospital",
+      "url": "https://news.am/en/news/1082522",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sun, 20 Dec 2026 20:14:12 +0400",
+      "sent_ts": "2026-12-20T17:28:12.277395+00:00",
+      "status": "sent",
+      "headline": "Eks Presiden Armenia Robert Kocharyan Dilarikan ke Rumah Sakit",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261220231830-20-1441184/gunung-merapi-erupsi-4-kali-luncurkan-awan-panas-25-km",
+      "title": "Gunung Merapi Erupsi 4 Kali, Luncurkan Awan Panas 2,5 Km",
+      "url": "https://www.cnnindonesia.com/nasional/20261220231830-20-1441184/gunung-merapi-erupsi-4-kali-luncurkan-awan-panas-25-km",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 23:29:22 +0700",
+      "sent_ts": "2026-12-20T17:28:40.018533+00:00",
+      "status": "sent",
+      "headline": "Gunung Merapi Erupsi, Empat Kali Luncurkan Awan Panas",
+      "category": "disaster"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261220221840-32-1441180/prabowo-ratas-di-hambalang-bahas-kesiapan-pasokan-energi-saat-nataru",
+      "title": "Prabowo Ratas di Hambalang Bahas Kesiapan Pasokan Energi Saat Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261220221840-32-1441180/prabowo-ratas-di-hambalang-bahas-kesiapan-pasokan-energi-saat-nataru",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 23:00:11 +0700",
+      "sent_ts": "2026-12-20T17:29:07.551496+00:00",
+      "status": "sent",
+      "headline": "Prabowo Gelar Ratas Hambalang Bahas Pasokan Energi Nataru",
+      "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1082526",
+      "title": "Swiss government accused of inaction over the return of more than 100,000 Armenians to Karabakh",
+      "url": "https://news.am/en/news/1082526",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sun, 20 Dec 2026 20:35:12 +0400",
+      "sent_ts": "2026-12-20T17:29:37.793357+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Swiss Didesak Gelar Forum Perdamaian Pengungsi Nagorno-Karabakh",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261220181902-20-1441153/banjir-bandang-dan-longsor-terjang-mamasa-sulbar-2-desa-terisolir",
+      "title": "Banjir Bandang dan Longsor Terjang Mamasa Sulbar, 2 Desa Terisolir",
+      "url": "https://www.cnnindonesia.com/nasional/20261220181902-20-1441153/banjir-bandang-dan-longsor-terjang-mamasa-sulbar-2-desa-terisolir",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 19:05:48 +0700",
+      "sent_ts": "2026-12-20T17:30:06.322844+00:00",
+      "status": "sent",
+      "headline": "Banjir Bandang dan Longsor Putus Akses Dua Desa di Mamasa",
+      "category": "disaster"
     }
   ]
 }
