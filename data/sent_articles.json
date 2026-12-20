@@ -4344,6 +4344,30 @@
       "status": "sent",
       "headline": "Pemerintah Targetkan Komersialisasi CNG Pengganti LPG 3 Kg Rampung 2027",
       "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261220153640-12-1441113/ott-adik-gubernur-kaltim-rudy-masud-kejagung-ungkap-peran-inisial-rm",
+      "title": "OTT Adik Gubernur Kaltim Rudy Mas'ud, Kejagung Ungkap Peran Inisial RM",
+      "url": "https://www.cnnindonesia.com/nasional/20261220153640-12-1441113/ott-adik-gubernur-kaltim-rudy-masud-kejagung-ungkap-peran-inisial-rm",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 15:55:32 +0700",
+      "sent_ts": "2026-12-20T09:23:34.116996+00:00",
+      "status": "sent",
+      "headline": "Kejagung Bongkar Peran Adik Gubernur Kaltim dalam Kasus Korupsi Alkes",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261220143537-20-1441098/banjir-15-meter-masih-rendam-dayeuhkolot-bandung-2836-kk-terdampak",
+      "title": "Banjir 1,5 Meter Masih Rendam Dayeuhkolot Bandung, 2.836 KK Terdampak",
+      "url": "https://www.cnnindonesia.com/nasional/20261220143537-20-1441098/banjir-15-meter-masih-rendam-dayeuhkolot-bandung-2836-kk-terdampak",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 14:48:37 +0700",
+      "sent_ts": "2026-12-20T09:24:03.085377+00:00",
+      "status": "sent",
+      "headline": "Banjir Setinggi 1,5 Meter Genangi Dayeuhkolot Bandung",
+      "category": "disaster"
     }
   ]
 }
