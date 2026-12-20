@@ -4368,6 +4368,78 @@
       "status": "sent",
       "headline": "Banjir Setinggi 1,5 Meter Genangi Dayeuhkolot Bandung",
       "category": "disaster"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zUWRITjl0VU40dU5HWkZ0N0VnN2tkZWNFYklxb2dGazAwb05aWVRQUjBaakpOUmRpN2ZaaW1RaEZXR0RWRS1PRWx5T0Rvb0FLclHSAVdBVV95cUxNNURIaGJSQ0pXTTQ3MG5kaHg2eHdpZXgwTHJTSkVud1llczFoeGFIOTJjMEdSbERlcXdoVlQ4QkVWREdUck8zcTEwT0FxRW5OZnZ6MzdfTlk?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Two suspected members of criminal subculture group arrested in Yerevan - Armenpress",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zUWRITjl0VU40dU5HWkZ0N0VnN2tkZWNFYklxb2dGazAwb05aWVRQUjBaakpOUmRpN2ZaaW1RaEZXR0RWRS1PRWx5T0Rvb0FLclHSAVdBVV95cUxNNURIaGJSQ0pXTTQ3MG5kaHg2eHdpZXgwTHJTSkVud1llczFoeGFIOTJjMEdSbERlcXdoVlQ4QkVWREdUck8zcTEwT0FxRW5OZnZ6MzdfTlk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Armenpress",
+      "pipeline": "crime",
+      "published_ts": "Sat, 19 Dec 2026 11:54:00 GMT",
+      "sent_ts": "2026-12-20T14:24:52.861608+00:00",
+      "status": "sent",
+      "headline": "Polisi Yerevan Tangkap Dua Terduga Anggota Subkultur Kriminal",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5929952/wamenkeu-ri-sebut-jaringan-luas-hingga-pelosok-negeri-jadi-keunggulan-bri-dalam-melayani-masyarakat",
+      "title": "Wamenkeu RI Sebut Jaringan Luas hingga Pelosok Negeri Jadi Keunggulan BRI dalam Melayani Masyarakat",
+      "url": "https://www.antaranews.com/berita/5929952/wamenkeu-ri-sebut-jaringan-luas-hingga-pelosok-negeri-jadi-keunggulan-bri-dalam-melayani-masyarakat",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 21:17:03 +0700",
+      "sent_ts": "2026-12-20T14:25:30.837765+00:00",
+      "status": "sent",
+      "headline": "Kemenkeu Apresiasi Jaringan Luas BRI Perkuat Ekonomi Domestik",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186425",
+      "title": "Gold Exploration Sparks Heated Debate in Armenia’s Lori Province",
+      "url": "https://hetq.am/en/article/186425",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Sun, 20 Dec 2026 17:54:59 +0400",
+      "sent_ts": "2026-12-20T14:25:58.315783+00:00",
+      "status": "sent",
+      "headline": "Rencana Tambang Emas Zov-Guzh di Lori Picu Ketegangan",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261220202108-20-1441167/puting-beliung-rusak-158-rumah-di-banten-hingga-banjir-kepung-cianjur",
+      "title": "Puting Beliung Rusak 158 Rumah di Banten hingga Banjir Kepung Cianjur",
+      "url": "https://www.cnnindonesia.com/nasional/20261220202108-20-1441167/puting-beliung-rusak-158-rumah-di-banten-hingga-banjir-kepung-cianjur",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 20:31:11 +0700",
+      "sent_ts": "2026-12-20T14:26:30.321061+00:00",
+      "status": "sent",
+      "headline": "Puting Beliung Rusak 158 Rumah di Serang Banten",
+      "category": "disaster"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261220191229-20-1441159/banjir-terjang-blora-hingga-solok-rumah-roboh-hingga-dikepung-lumpur",
+      "title": "Banjir Terjang Blora hingga Solok: Rumah Roboh hingga Dikepung Lumpur",
+      "url": "https://www.cnnindonesia.com/nasional/20261220191229-20-1441159/banjir-terjang-blora-hingga-solok-rumah-roboh-hingga-dikepung-lumpur",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 20 Dec 2026 19:44:00 +0700",
+      "sent_ts": "2026-12-20T14:27:01.868790+00:00",
+      "status": "sent",
+      "headline": "Banjir Bandang Terjang Blora, Dua Rumah Roboh dan Belasan Rusak",
+      "category": "disaster"
+    },
+    {
+      "id": "https://oc-media.org/eu-removes-georgias-kulevi-refinery-from-sanctions-list-says-operator-stopped-using-russian-oil",
+      "title": "EU removes Georgia’s Kulevi refinery from sanctions list, says operator stopped using Russian oil",
+      "url": "https://oc-media.org/eu-removes-georgias-kulevi-refinery-from-sanctions-list-says-operator-stopped-using-russian-oil/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Thu, 17 Dec 2026 13:30:46 +0000",
+      "sent_ts": "2026-12-20T14:27:34.391868+00:00",
+      "status": "sent",
+      "headline": "Uni Eropa Resmi Cabut Sanksi Kilang Minyak Kulevi Georgia",
+      "category": "economy"
     }
   ]
 }
