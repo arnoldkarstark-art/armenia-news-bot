@@ -4548,6 +4548,66 @@
       "status": "sent",
       "headline": "Georgia Kaji Regulasi Media Online Ikuti Standar Denmark",
       "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1082634",
+      "title": "Armenia military training camps in 2027 to be held in 6 phases, dates announced – new draft",
+      "url": "https://news.am/en/news/1082634",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 12:49:00 +0400",
+      "sent_ts": "2026-12-21T09:44:07.585766+00:00",
+      "status": "sent",
+      "headline": "Armenia Jadwalkan Pelatihan Militer Reservis 2027 dalam Enam Fase",
+      "category": "security"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5930888/kemendag-musnahkan-barang-tidak-berizin-senilai-rp505m",
+      "title": "Kemendag musnahkan barang tidak berizin senilai Rp50,5M",
+      "url": "https://www.antaranews.com/video/5930888/kemendag-musnahkan-barang-tidak-berizin-senilai-rp505m",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 21 Dec 2026 16:38:24 +0700",
+      "sent_ts": "2026-12-21T09:44:36.789464+00:00",
+      "status": "sent",
+      "headline": "Kemendag Musnahkan Barang Ilegal Senilai Rp50,5 Miliar",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/video/1082601",
+      "title": "Armenia ex-President Robert Kocharyan’s son: They’re trying to move my father to hospital room right now, there was nothing like this when health ministry spread the information",
+      "url": "https://news.am/en/video/1082601",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 11:41:00 +0400",
+      "sent_ts": "2026-12-21T09:45:05.478459+00:00",
+      "status": "sent",
+      "headline": "Klaim Kontroversial Putra Eks Presiden Armenia Terkait Perawatan Medis",
+      "category": "politics"
+    },
+    {
+      "id": "https://news.am/en/news/1082598",
+      "title": "US Chargé d’Affaires in Armenia visits Firebird AI factory",
+      "url": "https://news.am/en/news/1082598",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 11:29:00 +0400",
+      "sent_ts": "2026-12-21T09:45:32.897211+00:00",
+      "status": "sent",
+      "headline": "AS Tinjau Pabrik AI Armenia Hasil KTT Washington",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261221153750-20-1441469/banjir-rendam-4-kecamatan-di-sidoarjo-983-kk-terdampak",
+      "title": "Banjir Rendam 4 Kecamatan di Sidoarjo, 983 KK Terdampak",
+      "url": "https://www.cnnindonesia.com/nasional/20261221153750-20-1441469/banjir-rendam-4-kecamatan-di-sidoarjo-983-kk-terdampak",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 21 Dec 2026 15:56:01 +0700",
+      "sent_ts": "2026-12-21T09:46:06.719871+00:00",
+      "status": "sent",
+      "headline": "Banjir Rendam Empat Kecamatan di Sidoarjo, Ratusan KK Terdampak",
+      "category": "disaster"
     }
   ]
 }
