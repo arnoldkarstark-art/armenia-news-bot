@@ -4608,6 +4608,78 @@
       "status": "sent",
       "headline": "Banjir Rendam Empat Kecamatan di Sidoarjo, Ratusan KK Terdampak",
       "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/news/1082697",
+      "title": "New EU sanctions package against Russia may affect Moscow's partners in CIS, Kremlin spox states",
+      "url": "https://news.am/en/news/1082697",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 17:19:00 +0400",
+      "sent_ts": "2026-12-21T14:24:22.407723+00:00",
+      "status": "sent",
+      "headline": "Sanksi Baru EU Sasar Rekan Rusia, Isu CIS Mengemuka",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1082699",
+      "title": "Quake hits Armenia-Turkey border zone, also felt in Yerevan",
+      "url": "https://news.am/en/news/1082699",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 17:01:00 +0400",
+      "sent_ts": "2026-12-21T14:24:52.267657+00:00",
+      "status": "sent",
+      "headline": "Gempa Magnitudo 5,2 Guncang Perbatasan Turki-Armenia dan Terasa di Yerevan",
+      "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/news/1082667",
+      "title": "Court session on “abuse” case against Armenia former President Robert Kocharyan resumes with recess",
+      "url": "https://news.am/en/news/1082667",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 14:33:00 +0400",
+      "sent_ts": "2026-12-21T14:25:43.063921+00:00",
+      "status": "sent",
+      "headline": "Sidang Korupsi Eks Presiden Armenia Ditunda Akibat Sakit",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261221190247-20-1441547/kumpulkan-tim-ekonomi-prabowo-minta-update-kondisi-jelang-akhir-tahun",
+      "title": "Kumpulkan Tim Ekonomi, Prabowo Minta Update Kondisi Jelang Akhir Tahun",
+      "url": "https://www.cnnindonesia.com/nasional/20261221190247-20-1441547/kumpulkan-tim-ekonomi-prabowo-minta-update-kondisi-jelang-akhir-tahun",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 21 Dec 2026 19:37:58 +0700",
+      "sent_ts": "2026-12-21T14:26:20.029131+00:00",
+      "status": "sent",
+      "headline": "Prabowo Kumpulkan Tim Ekonomi Evaluasi Kondisi Akhir Tahun 2026",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261221190432-92-1441550/kepala-barantin-abdul-kadir-karding-no-tolerance-terhadap-suap",
+      "title": "Kepala Barantin Abdul Kadir Karding: No Tolerance Terhadap Suap!",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261221190432-92-1441550/kepala-barantin-abdul-kadir-karding-no-tolerance-terhadap-suap",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 21 Dec 2026 21:15:48 +0700",
+      "sent_ts": "2026-12-21T14:26:47.886975+00:00",
+      "status": "sent",
+      "headline": "Barantin Tegaskan Sikap Tanpa Toleransi untuk Praktik Suap",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261221193845-85-1441563/4-catatan-dewan-energi-nasional-soal-harga-bbm-subsidi-2027",
+      "title": "4 Catatan Dewan Energi Nasional soal Harga BBM Subsidi 2027",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261221193845-85-1441563/4-catatan-dewan-energi-nasional-soal-harga-bbm-subsidi-2027",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 21 Dec 2026 19:55:18 +0700",
+      "sent_ts": "2026-12-21T14:27:18.415147+00:00",
+      "status": "sent",
+      "headline": "DEN Sodorkan Empat Catatan Kebijakan BBM Subsidi 2027",
+      "category": "economy"
     }
   ]
 }
