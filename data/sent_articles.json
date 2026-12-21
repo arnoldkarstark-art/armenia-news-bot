@@ -4500,6 +4500,54 @@
       "status": "sent",
       "headline": "Banjir Bandang dan Longsor Putus Akses Dua Desa di Mamasa",
       "category": "disaster"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5930441/kasat-narkoba-polresta-bersama-anggotanya-diperiksa-propam-mabes-polri",
+      "title": "Kasat narkoba Polresta bersama anggotanya diperiksa Propam Mabes Polri",
+      "url": "https://www.antaranews.com/berita/5930441/kasat-narkoba-polresta-bersama-anggotanya-diperiksa-propam-mabes-polri",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 21 Dec 2026 12:47:05 +0700",
+      "sent_ts": "2026-12-21T05:48:32.712195+00:00",
+      "status": "sent",
+      "headline": "Mabes Polri Periksa 17 Anggota Satresnarkoba Polresta Jambi",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261221121510-12-1441322/mabes-polri-763-polisi-bermasalah-dipecat-sepanjang-2026",
+      "title": "Mabes Polri: 763 Polisi Bermasalah Dipecat Sepanjang 2026",
+      "url": "https://www.cnnindonesia.com/nasional/20261221121510-12-1441322/mabes-polri-763-polisi-bermasalah-dipecat-sepanjang-2026",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 21 Dec 2026 12:30:32 +0700",
+      "sent_ts": "2026-12-21T05:49:00.041251+00:00",
+      "status": "sent",
+      "headline": "Mabes Polri Pecat 763 Personel Terkait Pelanggaran Kode Etik Sepanjang 2026",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261221105101-20-1441271/titik-titik-banjir-kepung-indonesia-jelang-nataru",
+      "title": "Titik-titik Banjir Kepung Indonesia Jelang Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261221105101-20-1441271/titik-titik-banjir-kepung-indonesia-jelang-nataru",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 21 Dec 2026 11:15:43 +0700",
+      "sent_ts": "2026-12-21T05:49:28.857828+00:00",
+      "status": "sent",
+      "headline": "Banjir Landa Sejumlah Wilayah di Indonesia Jelang Nataru",
+      "category": "disaster"
+    },
+    {
+      "id": "https://oc-media.org/georgian-dream-floats-new-regulations-for-online-media",
+      "title": "Georgian Dream floats new regulations for online media",
+      "url": "https://oc-media.org/georgian-dream-floats-new-regulations-for-online-media/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 18 Dec 2026 13:39:38 +0000",
+      "sent_ts": "2026-12-21T05:49:56.296092+00:00",
+      "status": "sent",
+      "headline": "Georgia Kaji Regulasi Media Online Ikuti Standar Denmark",
+      "category": "government"
     }
   ]
 }
