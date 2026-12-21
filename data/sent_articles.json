@@ -4680,6 +4680,42 @@
       "status": "sent",
       "headline": "DEN Sodorkan Empat Catatan Kebijakan BBM Subsidi 2027",
       "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1082685",
+      "title": "Kremlin spokesperson says “Armenia is not leaving any union”",
+      "url": "https://news.am/en/news/1082685",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 16:07:00 +0400",
+      "sent_ts": "2026-12-21T17:16:13.942326+00:00",
+      "status": "sent",
+      "headline": "Kremlin Pastikan Armenia Tetap Bertahan di Uni Integrasi Regional",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186441",
+      "title": "Pashinyan Departs for St. Petersburg to Attend CIS and EAEU Summits",
+      "url": "https://hetq.am/en/article/186441",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 15:38:30 +0400",
+      "sent_ts": "2026-12-21T17:16:45.617518+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Bertolak ke Rusia Hadiri KTT CIS dan EAEU",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1082573",
+      "title": "Eurasian Development Bank comments on Armenia's decision to raise refinancing rate",
+      "url": "https://news.am/en/news/1082573",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 14:32:00 +0400",
+      "sent_ts": "2026-12-21T17:17:16.389107+00:00",
+      "status": "sent",
+      "headline": "Bank Sentral Armenia Naikkan Suku Bunga Acuan ke 7,25 Persen",
+      "category": "economy"
     }
   ]
 }
