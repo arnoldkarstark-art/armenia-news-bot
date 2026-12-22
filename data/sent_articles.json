@@ -4812,6 +4812,78 @@
       "status": "sent",
       "headline": "Kematian Jurnalis Baku Picu Desakan Investigasi Internasional",
       "category": "security"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5933390/bappenas-sebut-ekonomi-hijau-buka-peluang-tingkatkan-produktivitas",
+      "title": "Bappenas sebut ekonomi hijau buka peluang tingkatkan produktivitas",
+      "url": "https://www.antaranews.com/berita/5933390/bappenas-sebut-ekonomi-hijau-buka-peluang-tingkatkan-produktivitas",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 22 Dec 2026 21:21:34 +0700",
+      "sent_ts": "2026-12-22T14:25:04.316080+00:00",
+      "status": "sent",
+      "headline": "Bappenas: Transformasi Ekonomi Hijau Pacu Produktivitas dan Daya Saing",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1082958",
+      "title": "Supreme Eurasian Economic Council extended meeting, with participation of Armenia’s Pashinyan, underway in Russia’s St. Petersburg",
+      "url": "https://news.am/en/news/1082958",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 22 Dec 2026 17:36:00 +0400",
+      "sent_ts": "2026-12-22T14:25:32.636383+00:00",
+      "status": "sent",
+      "headline": "PM Pashinyan Hadiri KTT Ekonomi Eurasia di St. Petersburg",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1082939",
+      "title": "Kremlin: Armenia's actions harm interests of other EAEU member states",
+      "url": "https://news.am/en/news/1082939",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 22 Dec 2026 16:31:00 +0400",
+      "sent_ts": "2026-12-22T14:26:30.325956+00:00",
+      "status": "sent",
+      "headline": "Kremlin Sebut Arah Kebijakan Armenia ke Uni Eropa Rugikan EAEU",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/video/1082937",
+      "title": "Supreme Eurasian Economic Council session kicks off in Russia, Armenia PM also attending",
+      "url": "https://news.am/en/video/1082937",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 22 Dec 2026 16:15:00 +0400",
+      "sent_ts": "2026-12-22T14:27:16.905076+00:00",
+      "status": "sent",
+      "headline": "PM Pashinyan Hadiri KTT EAEU di Saint Petersburg",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261222192513-32-1441999/prabowo-soroti-soal-pemberian-kredit-himbara",
+      "title": "Prabowo Soroti Soal Pemberian Kredit Himbara",
+      "url": "https://www.cnnindonesia.com/nasional/20261222192513-32-1441999/prabowo-soroti-soal-pemberian-kredit-himbara",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 22 Dec 2026 19:45:03 +0700",
+      "sent_ts": "2026-12-22T14:28:12.883007+00:00",
+      "status": "sent",
+      "headline": "Prabowo Soroti Penyaluran Kredit Himbara kepada Kalangan Mampu",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261222194002-25-1442006/mendagri-tito-teken-skb-14-aksi-cegah-korupsi-soroti-akar-masalah",
+      "title": "Mendagri Tito Teken SKB 14 Aksi Cegah Korupsi, Soroti Akar Masalah",
+      "url": "https://www.cnnindonesia.com/nasional/20261222194002-25-1442006/mendagri-tito-teken-skb-14-aksi-cegah-korupsi-soroti-akar-masalah",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 22 Dec 2026 19:41:38 +0700",
+      "sent_ts": "2026-12-22T14:28:47.853944+00:00",
+      "status": "sent",
+      "headline": "Mendagri Tito Teken SKB 14 Aksi Pencegahan Korupsi 2027-2028",
+      "category": "government"
     }
   ]
 }
