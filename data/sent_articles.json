@@ -4716,6 +4716,78 @@
       "status": "sent",
       "headline": "Bank Sentral Armenia Naikkan Suku Bunga Acuan ke 7,25 Persen",
       "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261222112526-12-1441730/irjen-dedy-murti-jalani-sidang-etik-kasus-makar-hari-ini",
+      "title": "Irjen Dedy Murti Jalani Sidang Etik Kasus Makar Hari Ini",
+      "url": "https://www.cnnindonesia.com/nasional/20261222112526-12-1441730/irjen-dedy-murti-jalani-sidang-etik-kasus-makar-hari-ini",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 22 Dec 2026 11:29:42 +0700",
+      "sent_ts": "2026-12-22T05:36:46.102876+00:00",
+      "status": "sent",
+      "headline": "Eks Petinggi Polri Irjen Dedy Murti Jalani Sidang Etik Makar",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261222104944-12-1441723/yaqut-sebut-nama-tuhan-sebelum-sidang-vonis-kasus-korupsi-kuota-haji",
+      "title": "Yaqut Sebut Nama Tuhan Sebelum Sidang Vonis Kasus Korupsi Kuota Haji",
+      "url": "https://www.cnnindonesia.com/nasional/20261222104944-12-1441723/yaqut-sebut-nama-tuhan-sebelum-sidang-vonis-kasus-korupsi-kuota-haji",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 22 Dec 2026 11:00:37 +0700",
+      "sent_ts": "2026-12-22T05:37:13.479185+00:00",
+      "status": "sent",
+      "headline": "Eks Menag Yaqut Hadapi Vonis Korupsi Kuota Haji Rp622 Miliar",
+      "category": "crime"
+    },
+    {
+      "id": "https://hetq.am/en/article/186453",
+      "title": "Yerevan’s Zvartnots Airport Unveils $330M Expansion Following Decades-Long Lease Extension",
+      "url": "https://hetq.am/en/article/186453",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 17:21:42 +0400",
+      "sent_ts": "2026-12-22T05:37:39.731803+00:00",
+      "status": "sent",
+      "headline": "Bandara Zvartnots Armenia Siap Jalankan Mega Proyek US$330 Juta",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186436",
+      "title": "Former Armenian President Robert Kocharyan Moved to Hospital Ward After Health Scare in Detention",
+      "url": "https://hetq.am/en/article/186436",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 15:29:31 +0400",
+      "sent_ts": "2026-12-22T05:38:06.073827+00:00",
+      "status": "sent",
+      "headline": "Eks Presiden Armenia Robert Kocharyan Dilarikan ke Rumah Sakit",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261222102510-92-1441708/pemerintah-longgarkan-aturan-pembatasan-operasional-truk-saat-nataru",
+      "title": "Pemerintah Longgarkan Aturan Pembatasan Operasional Truk saat Nataru",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261222102510-92-1441708/pemerintah-longgarkan-aturan-pembatasan-operasional-truk-saat-nataru",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 22 Dec 2026 12:32:22 +0700",
+      "sent_ts": "2026-12-22T05:38:39.133548+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Longgarkan Aturan Operasional Truk Selama Nataru 2026",
+      "category": "economy"
+    },
+    {
+      "id": "https://oc-media.org/yerevan-schools-to-increase-ai-assisted-surveillance-after-abuse-scandal",
+      "title": "Yerevan schools to increase AI-assisted surveillance after abuse scandal",
+      "url": "https://oc-media.org/yerevan-schools-to-increase-ai-assisted-surveillance-after-abuse-scandal/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Mon, 21 Dec 2026 12:55:10 +0000",
+      "sent_ts": "2026-12-22T05:39:11.555816+00:00",
+      "status": "sent",
+      "headline": "Yerevan Perketat Pengawasan Sekolah dengan AI Pasca Skandal Kekerasan",
+      "category": "government"
     }
   ]
 }
