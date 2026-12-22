@@ -4884,6 +4884,78 @@
       "status": "sent",
       "headline": "Mendagri Tito Teken SKB 14 Aksi Pencegahan Korupsi 2027-2028",
       "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1082981",
+      "title": "‘I’ve made up my mind, but the people must decide’: Pashinyan answers Yunashev on the choice between the EU and the EAEU",
+      "url": "https://news.am/en/news/1082981",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 22 Dec 2026 20:00:18 +0400",
+      "sent_ts": "2026-12-22T17:19:35.978390+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Serahkan Pilihan Strategis Armenia antara EU dan EAEU kepada Rakyat",
+      "category": "government"
+    },
+    {
+      "id": "https://news.am/en/news/1082969",
+      "title": "Pashinyan tells Supreme Eurasian Economic Council that Armenians will decide in 2027 whether to join the EU",
+      "url": "https://news.am/en/news/1082969",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 22 Dec 2026 18:50:26 +0400",
+      "sent_ts": "2026-12-22T17:20:04.037419+00:00",
+      "status": "sent",
+      "headline": "Armenia Jadwalkan Referendum Uni Eropa pada Tahun 2027",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5933597/prabowo-tekankan-kekayaan-negara-untuk-pangan-dan-pendidikan",
+      "title": "Prabowo tekankan kekayaan negara untuk pangan dan pendidikan",
+      "url": "https://www.antaranews.com/video/5933597/prabowo-tekankan-kekayaan-negara-untuk-pangan-dan-pendidikan",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 23 Dec 2026 00:10:38 +0700",
+      "sent_ts": "2026-12-22T17:20:40.145790+00:00",
+      "status": "sent",
+      "headline": "Prabowo Tekankan Pengelolaan Kekayaan Negara untuk Pangan dan Pendidikan",
+      "category": "government"
+    },
+    {
+      "id": "https://news.am/en/video/1082966",
+      "title": "Lukashenko ‘apologizes’ for inappropriate remarks: If that is indeed the case, I want to apologize. Armenia is no stranger to us",
+      "url": "https://news.am/en/video/1082966",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 22 Dec 2026 18:01:00 +0400",
+      "sent_ts": "2026-12-22T17:21:12.744110+00:00",
+      "status": "sent",
+      "headline": "Lukashenko Minta Maaf Atas Retorika Kontroversial Terkait Armenia",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261222232411-12-1442067/gus-alex-divonis-6-tahun-penjara-di-kasus-korupsi-kuota-haji",
+      "title": "Gus Alex Divonis 6 Tahun Penjara di Kasus Korupsi Kuota Haji",
+      "url": "https://www.cnnindonesia.com/nasional/20261222232411-12-1442067/gus-alex-divonis-6-tahun-penjara-di-kasus-korupsi-kuota-haji",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 22 Dec 2026 23:33:40 +0700",
+      "sent_ts": "2026-12-22T17:21:43.572816+00:00",
+      "status": "sent",
+      "headline": "Eks Stafsus Kemenag Divonis 6 Tahun Penjara Kasus Haji",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261222194757-90-1442012/bahlil-perkuat-komitmen-antikorupsi-di-sektor-energi-dan-hilirisasi",
+      "title": "Bahlil Perkuat Komitmen Antikorupsi di Sektor Energi dan Hilirisasi",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261222194757-90-1442012/bahlil-perkuat-komitmen-antikorupsi-di-sektor-energi-dan-hilirisasi",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 22 Dec 2026 20:22:01 +0700",
+      "sent_ts": "2026-12-22T17:22:26.339412+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Perkuat Pencegahan Korupsi Sektor Energi dan Hilirisasi",
+      "category": "government"
     }
   ]
 }
