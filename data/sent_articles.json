@@ -5052,6 +5052,18 @@
       "status": "sent",
       "headline": "Armenia-AS Perkuat Kerja Sama Perbatasan dan Manajemen Migrasi",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261223201108-78-1442482/bi-minta-bank-hingga-e-wallet-waspada-hadapi-ancaman-siber-saat-nataru",
+      "title": "BI Minta Bank hingga E-Wallet Waspada Hadapi Ancaman Siber Saat Nataru",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223201108-78-1442482/bi-minta-bank-hingga-e-wallet-waspada-hadapi-ancaman-siber-saat-nataru",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 23 Dec 2026 20:18:05 +0700",
+      "sent_ts": "2026-12-23T14:25:32.032785+00:00",
+      "status": "sent",
+      "headline": "BI Instrukturkan Bank dan Dompet Digital Perketat Keamanan Siber Libur Akhir Tahun",
+      "category": "economy"
     }
   ]
 }
