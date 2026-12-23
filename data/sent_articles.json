@@ -5004,6 +5004,54 @@
       "status": "sent",
       "headline": "PLTN Metsamor Armenia Rayakan HUT ke-50, Infrastruktur Jaringan Regional Siap",
       "category": "economy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5934518/dirjen-tegaskan-indonesia-bukan-tempat-persembunyian-buronan-asing",
+      "title": "Dirjen tegaskan Indonesia bukan tempat persembunyian buronan asing",
+      "url": "https://www.antaranews.com/berita/5934518/dirjen-tegaskan-indonesia-bukan-tempat-persembunyian-buronan-asing",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 23 Dec 2026 16:29:53 +0700",
+      "sent_ts": "2026-12-23T09:38:02.735449+00:00",
+      "status": "sent",
+      "headline": "Imigrasi Tegaskan Indonesia Tertutup bagi Buronan Internasional",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261223130322-12-1442235/pigai-ungkap-91-titik-potensi-konflik-di-ri-salah-satunya-pulau-obi",
+      "title": "Pigai Ungkap 91 Titik Potensi Konflik di RI, Salah Satunya Pulau Obi",
+      "url": "https://www.cnnindonesia.com/nasional/20261223130322-12-1442235/pigai-ungkap-91-titik-potensi-konflik-di-ri-salah-satunya-pulau-obi",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 23 Dec 2026 15:57:59 +0700",
+      "sent_ts": "2026-12-23T09:38:33.372630+00:00",
+      "status": "sent",
+      "headline": "Kementerian HAM Identifikasi 91 Titik Potensi Konflik di Indonesia",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261223140631-625-1442270/prabowo-hadiri-akad-71-ribu-rumah-subsidi-bri-kucurkan-kpp-rp1-t",
+      "title": "Prabowo Hadiri Akad 71 Ribu Rumah Subsidi, BRI Kucurkan KPP Rp1 T",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223140631-625-1442270/prabowo-hadiri-akad-71-ribu-rumah-subsidi-bri-kucurkan-kpp-rp1-t",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 23 Dec 2026 14:35:32 +0700",
+      "sent_ts": "2026-12-23T09:39:04.242034+00:00",
+      "status": "sent",
+      "headline": "Prabowo Hadiri Akad Massal 71 Ribu Rumah Subsidi Nasional",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1083049",
+      "title": "Armenia interior minister, US chargé d’affaires discuss cooperation in integrated border management",
+      "url": "https://news.am/en/news/1083049",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 23 Dec 2026 09:45:00 +0400",
+      "sent_ts": "2026-12-23T09:39:33.387406+00:00",
+      "status": "sent",
+      "headline": "Armenia-AS Perkuat Kerja Sama Perbatasan dan Manajemen Migrasi",
+      "category": "diplomacy"
     }
   ]
 }
