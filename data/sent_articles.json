@@ -4956,6 +4956,54 @@
       "status": "sent",
       "headline": "Pemerintah Perkuat Pencegahan Korupsi Sektor Energi dan Hilirisasi",
       "category": "government"
+    },
+    {
+      "id": "https://oc-media.org/explainer-what-is-pashinyans-offer-to-sway-the-opposition",
+      "title": "Explainer | What is Pashinyan’s offer to sway the opposition?",
+      "url": "https://oc-media.org/explainer-what-is-pashinyans-offer-to-sway-the-opposition/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Tue, 22 Dec 2026 13:49:37 +0000",
+      "sent_ts": "2026-12-23T05:37:17.546959+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Tawarkan Mundur demi Konstitusi Baru dan Perdamaian",
+      "category": "politics"
+    },
+    {
+      "id": "https://hetq.am/en/article/186484",
+      "title": "Armenian Apostolic Church Condemns Parliamentary Probe as Unconstitutional",
+      "url": "https://hetq.am/en/article/186484",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Tue, 22 Dec 2026 19:38:29 +0400",
+      "sent_ts": "2026-12-23T05:37:44.852019+00:00",
+      "status": "sent",
+      "headline": "Gereja Apostolik Armenia Kecam Penyelidikan Parlemen yang Dianggap Inkonstitusional",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261222171710-92-1441955/udang-asal-ri-siap-banjiri-eropa-mulai-2027",
+      "title": "Udang Asal RI Siap Banjiri Eropa Mulai 2027",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261222171710-92-1441955/udang-asal-ri-siap-banjiri-eropa-mulai-2027",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 23 Dec 2026 12:21:23 +0700",
+      "sent_ts": "2026-12-23T05:38:11.868104+00:00",
+      "status": "sent",
+      "headline": "Ekspor Udang RI ke Eropa Bebas Bea Masuk 2027",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186476",
+      "title": "Armenia's Metsamor Nuclear Plant Celebrates Fiftieth Anniversary Amid Regional Grid Expansion",
+      "url": "https://hetq.am/en/article/186476",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Tue, 22 Dec 2026 17:41:13 +0400",
+      "sent_ts": "2026-12-23T05:38:38.702000+00:00",
+      "status": "sent",
+      "headline": "PLTN Metsamor Armenia Rayakan HUT ke-50, Infrastruktur Jaringan Regional Siap",
+      "category": "economy"
     }
   ]
 }
