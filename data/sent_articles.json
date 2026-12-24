@@ -5124,6 +5124,78 @@
       "status": "sent",
       "headline": "Pengadilan Armenia Perpanjang Masa Penahanan Eks Presiden Robert Kocharyan",
       "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1083437",
+      "title": "Ardshinbank’s Dalma Branch Reopens",
+      "url": "https://news.am/en/news/1083437",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 24 Dec 2026 18:01:28 +0400",
+      "sent_ts": "2026-12-24T15:59:50.658008+00:00",
+      "status": "sent",
+      "headline": "Ardshinbank Buka Kembali Cabang Dalma dengan Fasilitas Modern",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5936615/kemkomdigi-minta-penyelenggara-layanan-digital-waspadai-ancaman-siber",
+      "title": "Kemkomdigi minta penyelenggara layanan digital waspadai ancaman siber",
+      "url": "https://www.antaranews.com/berita/5936615/kemkomdigi-minta-penyelenggara-layanan-digital-waspadai-ancaman-siber",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 24 Dec 2026 22:19:56 +0700",
+      "sent_ts": "2026-12-24T16:01:13.241782+00:00",
+      "status": "sent",
+      "headline": "Kemkomdigi Tingkatkan Kewaspadaan Ancaman Siber Libur Akhir Tahun",
+      "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1083410",
+      "title": "Armenian MFA: There is agreement to hold next two \"3+3\" ministerial meetings in Azerbaijan, Armenia",
+      "url": "https://news.am/en/news/1083410",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 24 Dec 2026 16:47:00 +0400",
+      "sent_ts": "2026-12-24T16:01:41.132915+00:00",
+      "status": "sent",
+      "headline": "Pertemuan Tingkat Menteri Format 3+3 Digelar di Baku dan Yerevan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb2xKYkJ3aW02ODFkMFFVZjdGUXV2NWhBbUNqUmNsSm5pS2VDYk5QMTZMR3NzYTZNSlYxQTdTdjFZd2cteDYzWHhWMExrSXZJcmVIaVJWbExiOFVpanZVWTNWdUIxUjJWNUlNNms2WEo4WEJ2STVBbWl3SWo0WGxQcThtVlg0THR2RXRTZlRhUm9neWFWSl80aGJPd0lmZkZsZS1XWXp4T1puanRhRlp5T01zYzhURXZ6TC1qYUg0VnVnOERDQVp2WTdVLXdqNVlVakVFRw",
+      "title": "Armenia strengthens evidence-based monitoring of anti-corruption reforms - www.coe.int",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb2xKYkJ3aW02ODFkMFFVZjdGUXV2NWhBbUNqUmNsSm5pS2VDYk5QMTZMR3NzYTZNSlYxQTdTdjFZd2cteDYzWHhWMExrSXZJcmVIaVJWbExiOFVpanZVWTNWdUIxUjJWNUlNNms2WEo4WEJ2STVBbWl3SWo0WGxQcThtVlg0THR2RXRTZlRhUm9neWFWSl80aGJPd0lmZkZsZS1XWXp4T1puanRhRlp5T01zYzhURXZ6TC1qYUg0VnVnOERDQVp2WTdVLXdqNVlVakVFRw?oc=5",
+      "source": "www.coe.int",
+      "pipeline": "crime",
+      "published_ts": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "sent_ts": "2026-12-24T16:02:07.364957+00:00",
+      "status": "sent",
+      "headline": "Armenia Perketat Pengawasan Anti-Korupsi Berbasis Bukti",
+      "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1083405",
+      "title": "PM: The more countries with which Armenia will establish normal, good relations, the better",
+      "url": "https://news.am/en/news/1083405",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 24 Dec 2026 16:40:00 +0400",
+      "sent_ts": "2026-12-24T16:02:37.617602+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Tegaskan Armenia Terbuka Normalisasi Hubungan dengan Belarus",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5936609/kapolri-pastikan-situasi-kamtibmas-malam-natal-sejauh-ini-kondusif",
+      "title": "Kapolri pastikan situasi kamtibmas malam Natal sejauh ini kondusif",
+      "url": "https://www.antaranews.com/berita/5936609/kapolri-pastikan-situasi-kamtibmas-malam-natal-sejauh-ini-kondusif",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 24 Dec 2026 22:17:33 +0700",
+      "sent_ts": "2026-12-24T16:03:42.419601+00:00",
+      "status": "sent",
+      "headline": "Kapolri Pastikan Situasi Kamtibmas Malam Natal Berjalan Kondusif",
+      "category": "security"
     }
   ]
 }
