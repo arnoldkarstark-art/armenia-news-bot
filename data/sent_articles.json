@@ -5196,6 +5196,78 @@
       "status": "sent",
       "headline": "Kapolri Pastikan Situasi Kamtibmas Malam Natal Berjalan Kondusif",
       "category": "security"
+    },
+    {
+      "id": "https://news.am/en/news/1083408",
+      "title": "Azerbaijani FM: Enclave, exclave issues should be resolved within Armenia-Azerbaijan border delimitation framework",
+      "url": "https://news.am/en/news/1083408",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Thu, 24 Dec 2026 16:47:00 +0400",
+      "sent_ts": "2026-12-24T19:38:48.093831+00:00",
+      "status": "sent",
+      "headline": "Baku: Isu Enklave Dibahas dalam Delimitasi Perbatasan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261224202720-12-1442758/momen-nataru-puluhan-penumpang-soetta-terdeteksi-cekal-buron-interpol",
+      "title": "Momen Nataru, Puluhan Penumpang Soetta Terdeteksi Cekal-Buron Interpol",
+      "url": "https://www.cnnindonesia.com/nasional/20261224202720-12-1442758/momen-nataru-puluhan-penumpang-soetta-terdeteksi-cekal-buron-interpol",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 25 Dec 2026 00:00:06 +0700",
+      "sent_ts": "2026-12-24T19:39:15.290461+00:00",
+      "status": "sent",
+      "headline": "Imigrasi Soetta Tahan Puluhan Buronan Interpol dan Penumpang Cekal",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261224214700-32-1442772/prabowo-kumpulkan-menteri-di-hambalang-bahas-ekonomi-dan-agenda-2027",
+      "title": "Prabowo Kumpulkan Menteri di Hambalang, Bahas Ekonomi dan Agenda 2027",
+      "url": "https://www.cnnindonesia.com/nasional/20261224214700-32-1442772/prabowo-kumpulkan-menteri-di-hambalang-bahas-ekonomi-dan-agenda-2027",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 24 Dec 2026 22:10:00 +0700",
+      "sent_ts": "2026-12-24T19:39:43.888745+00:00",
+      "status": "sent",
+      "headline": "Prabowo Kumpulkan Menteri di Hambalang Bahas Ekonomi dan Agenda 2027",
+      "category": "government"
+    },
+    {
+      "id": "https://oc-media.org/armenia-to-appeal-to-eaeu-court-over-russian-trade-restrictions",
+      "title": "Armenia to appeal to EAEU Court over Russian trade restrictions",
+      "url": "https://oc-media.org/armenia-to-appeal-to-eaeu-court-over-russian-trade-restrictions/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Thu, 24 Dec 2026 14:11:16 +0000",
+      "sent_ts": "2026-12-24T19:40:10.337731+00:00",
+      "status": "sent",
+      "headline": "Armenia Ancam Bawa Pembatasan Dagang Rusia ke Pengadilan EAEU",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186541",
+      "title": "Armenia Extends Wheat Export Ban Outside EAEU Through July 2027",
+      "url": "https://hetq.am/en/article/186541",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 24 Dec 2026 18:28:06 +0400",
+      "sent_ts": "2026-12-24T19:40:35.957412+00:00",
+      "status": "sent",
+      "headline": "Armenia Perpanjang Larangan Ekspor Gandum demi Stabilitas Pangan",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261224164342-20-1442705/api-di-pesawat-pelita-air-diduga-berasal-dari-baterai-lithium",
+      "title": "Api di Pesawat Pelita Air Diduga Berasal dari Baterai Lithium",
+      "url": "https://www.cnnindonesia.com/nasional/20261224164342-20-1442705/api-di-pesawat-pelita-air-diduga-berasal-dari-baterai-lithium",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 24 Dec 2026 22:00:06 +0700",
+      "sent_ts": "2026-12-24T19:41:02.700390+00:00",
+      "status": "sent",
+      "headline": "Asap Kabin Pelita Air IP213 Picu Evaluasi Baterai Lithium",
+      "category": "national"
     }
   ]
 }
