@@ -5328,6 +5328,78 @@
       "status": "sent",
       "headline": "WNI Calo Jasa Hajar Aswad Ditangkap Otoritas Arab Saudi",
       "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1083656",
+      "title": "More than 70 members of Congress oppose lifting restrictions on providing US military aid to Azerbaijan",
+      "url": "https://news.am/en/news/1083656",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 18:30:00 +0400",
+      "sent_ts": "2026-12-25T19:26:14.578683+00:00",
+      "status": "sent",
+      "headline": "Kongres AS Menolak Pencabutan Bantuan Militer untuk Azerbaijan",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1V4OHdoY1QxTHk5Vjh1M3RSLWJteFZEQVdFcVJ3N2VZbEdheVpETGx5TXlWWjdwNnl6dlRiSFY2RWFDclNfekNoa3lrb0EzVHZ1RTM5RWNxMUZabzNjcXRXeTNiTE5ocFFrVXVtem5YRTRWN1k4UVVSN3ZJNXk4UWdwZHd3ZElaM1dNSGhPRFVOUTZGMmlwY0Y1bnktTVNqV3otTDhkV0VhWFJscHZvcHN3",
+      "title": "Armenia’s gambling ban for people aged 70 and over set to apply from February 2027 - European Gaming",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1V4OHdoY1QxTHk5Vjh1M3RSLWJteFZEQVdFcVJ3N2VZbEdheVpETGx5TXlWWjdwNnl6dlRiSFY2RWFDclNfekNoa3lrb0EzVHZ1RTM5RWNxMUZabzNjcXRXeTNiTE5ocFFrVXVtem5YRTRWN1k4UVVSN3ZJNXk4UWdwZHd3ZElaM1dNSGhPRFVOUTZGMmlwY0Y1bnktTVNqV3otTDhkV0VhWFJscHZvcHN3?oc=5",
+      "source": "European Gaming",
+      "pipeline": "crime",
+      "published_ts": "Thu, 24 Dec 2026 04:56:21 GMT",
+      "sent_ts": "2026-12-25T19:26:47.659203+00:00",
+      "status": "sent",
+      "headline": "Armenia Tetapkan Larangan Judi bagi Warga Usia 70 Tahun ke Atas",
+      "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1083639",
+      "title": "Iran FM on TRIPP project: We oppose any US presence in Caucasus",
+      "url": "https://news.am/en/news/1083639",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 17:39:00 +0400",
+      "sent_ts": "2026-12-25T19:27:18.061656+00:00",
+      "status": "sent",
+      "headline": "Iran Tolak Kehadiran AS di Kaukasus Terkait Koridor TRIPP",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1083641",
+      "title": "Viktor Biyagov becomes Armenia's new ambassador to UK",
+      "url": "https://news.am/en/news/1083641",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 17:38:00 +0400",
+      "sent_ts": "2026-12-25T19:27:49.364185+00:00",
+      "status": "sent",
+      "headline": "Viktor Biyagov Ditunjuk Jadi Dubes Baru Armenia untuk Inggris",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261225205150-12-1443007/menhan-salat-jumat-dan-hadiri-natal-di-papua-singgung-toleransi",
+      "title": "Menhan Salat Jumat dan Hadiri Natal di Papua, Singgung Toleransi",
+      "url": "https://www.cnnindonesia.com/nasional/20261225205150-12-1443007/menhan-salat-jumat-dan-hadiri-natal-di-papua-singgung-toleransi",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 25 Dec 2026 21:05:51 +0700",
+      "sent_ts": "2026-12-25T19:28:17.956982+00:00",
+      "status": "sent",
+      "headline": "Menhan Gaungkan Toleransi dan Persatuan Nasional di Papua",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261225070257-85-1442789/siapa-yang-berwenang-menentukan-harga-bbm",
+      "title": "Siapa yang Berwenang Menentukan Harga BBM?",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261225070257-85-1442789/siapa-yang-berwenang-menentukan-harga-bbm",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 25 Dec 2026 10:00:12 +0700",
+      "sent_ts": "2026-12-25T19:28:54.242732+00:00",
+      "status": "sent",
+      "headline": "Kementerian ESDM Tegaskan Aturan Formula Harga BBM Nasional",
+      "category": "economy"
     }
   ]
 }
