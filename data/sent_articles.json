@@ -5268,6 +5268,66 @@
       "status": "sent",
       "headline": "Asap Kabin Pelita Air IP213 Picu Evaluasi Baterai Lithium",
       "category": "national"
+    },
+    {
+      "id": "https://hetq.am/en/article/186533",
+      "title": "Pashinyan Pledges Inquiry into Renshin Penalty Waiver, Outlines 2027 Referendum and Economic Plans",
+      "url": "https://hetq.am/en/article/186533",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Thu, 24 Dec 2026 16:11:45 +0400",
+      "sent_ts": "2026-12-25T11:52:08.247623+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Janji Usut Kasus Pengembang Renshin di Yerevan",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261225151846-20-1442922/kemhan-lepas-25-nakes-tni-ke-floating-hospital-uea-untuk-misi-di-gaza",
+      "title": "Kemhan Lepas 25 Nakes TNI ke Floating Hospital UEA untuk Misi di Gaza",
+      "url": "https://www.cnnindonesia.com/nasional/20261225151846-20-1442922/kemhan-lepas-25-nakes-tni-ke-floating-hospital-uea-untuk-misi-di-gaza",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 25 Dec 2026 17:10:00 +0700",
+      "sent_ts": "2026-12-25T11:52:34.962287+00:00",
+      "status": "sent",
+      "headline": "Kemhan Kirim 25 Nakes TNI untuk Misi Kemanusiaan di Gaza",
+      "category": "international"
+    },
+    {
+      "id": "https://news.am/en/video/1083579",
+      "title": "Russia deputy PM: Trade between EAEU member states is active and growing with all partners, except Armenia",
+      "url": "https://news.am/en/video/1083579",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 14:41:00 +0400",
+      "sent_ts": "2026-12-25T11:53:00.873298+00:00",
+      "status": "sent",
+      "headline": "Rusia Sebut Perdagangan EAEU Naik, Armenia Jadi Pengecualian",
+      "category": "economy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186510",
+      "title": "Yerevan to Install AI-Assisted Surveillance Cameras in All Kindergartens by 2027",
+      "url": "https://hetq.am/en/article/186510",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Wed, 23 Dec 2026 16:37:13 +0400",
+      "sent_ts": "2026-12-25T11:53:27.305811+00:00",
+      "status": "sent",
+      "headline": "Yerevan Targetkan Semua Taman Kanak-Kanak Dipasang Kamera AI pada 2027",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261225161005-20-1442940/wni-calo-cium-hajar-aswad-ditangkap-bakal-masuk-blacklist-kemenhaj",
+      "title": "WNI Calo Cium Hajar Aswad Ditangkap, Bakal Masuk Blacklist Kemenhaj",
+      "url": "https://www.cnnindonesia.com/nasional/20261225161005-20-1442940/wni-calo-cium-hajar-aswad-ditangkap-bakal-masuk-blacklist-kemenhaj",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Fri, 25 Dec 2026 16:20:23 +0700",
+      "sent_ts": "2026-12-25T11:53:56.055613+00:00",
+      "status": "sent",
+      "headline": "WNI Calo Jasa Hajar Aswad Ditangkap Otoritas Arab Saudi",
+      "category": "crime"
     }
   ]
 }
