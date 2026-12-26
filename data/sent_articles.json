@@ -5400,6 +5400,42 @@
       "status": "sent",
       "headline": "Kementerian ESDM Tegaskan Aturan Formula Harga BBM Nasional",
       "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1083640",
+      "title": "Sos Avetisyan appointed Head of Armenia Mission to EU",
+      "url": "https://news.am/en/news/1083640",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 17:35:00 +0400",
+      "sent_ts": "2026-12-26T11:21:43.241519+00:00",
+      "status": "sent",
+      "headline": "Armenia Tunjuk Sos Avetisyan sebagai Kepala Misi untuk Uni Eropa",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://hetq.am/en/article/186561",
+      "title": "Pashinyan Highlights 'Functional Mission' of State in Proposed Constitutional Preamble",
+      "url": "https://hetq.am/en/article/186561",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 17:29:33 +0400",
+      "sent_ts": "2026-12-26T11:22:09.675331+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Dorong Konstitusi Baru Armenia demi Visi Perdamaian Regional",
+      "category": "politics"
+    },
+    {
+      "id": "https://oc-media.org/safe-haven-or-legal-limbo-russian-dissidents-in-armenia-remain-under-the-kremlins-shadow",
+      "title": "Safe haven or legal limbo? Russian dissidents in Armenia remain under the Kremlin’s shadow",
+      "url": "https://oc-media.org/safe-haven-or-legal-limbo-russian-dissidents-in-armenia-remain-under-the-kremlins-shadow/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 16:58:17 +0000",
+      "sent_ts": "2026-12-26T11:22:37.515669+00:00",
+      "status": "sent",
+      "headline": "Disiden Rusia di Armenia Hadapi Risiko Ekstradisi Moskow",
+      "category": "security"
     }
   ]
 }
