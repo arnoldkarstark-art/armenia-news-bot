@@ -5472,6 +5472,66 @@
       "status": "sent",
       "headline": "Armenia dan Jepang Perkuat Kerja Sama Perdagangan dan Teknologi",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://news.am/en/news/1083825",
+      "title": "Armenia expected to assume the Chairpersonship of the OSCE in 2030",
+      "url": "https://news.am/en/news/1083825",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Sun, 27 Dec 2026 10:16:00 +0400",
+      "sent_ts": "2026-12-27T11:30:05.758770+00:00",
+      "status": "sent",
+      "headline": "Armenia Pegang Kursi Ketua OSCE Tahun 2030",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55WVM1cHVHREhyd1ROOU0xN01YelRpWDc4bUEzcUpIZF8tSzJwaGhTWmp2bk45c2lZNDlrNVBuNm5OdEh4TjJDZm1sN0NMT2c?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Shipment from Germany leads to drug trafficking syndicate probe in Armenia; three Vietnamese suspects arrested - Armenpress",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55WVM1cHVHREhyd1ROOU0xN01YelRpWDc4bUEzcUpIZF8tSzJwaGhTWmp2bk45c2lZNDlrNVBuNm5OdEh4TjJDZm1sN0NMT2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "Armenpress",
+      "pipeline": "crime",
+      "published_ts": "Sat, 26 Dec 2026 07:16:00 GMT",
+      "sent_ts": "2026-12-27T11:30:32.114658+00:00",
+      "status": "sent",
+      "headline": "Sindikat Narkotika Internasional Dibongkar, Tiga WN Vietnam Ditangkap",
+      "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1083619",
+      "title": "Tbilisi thanks Yerevan for its “firm support of Georgia’s sovereignty and territorial integrity”",
+      "url": "https://news.am/en/news/1083619",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 17:28:00 +0400",
+      "sent_ts": "2026-12-27T11:30:57.814136+00:00",
+      "status": "sent",
+      "headline": "Tbilisi Apresiasi Dukungan Teguh Yerevan untuk Kedaulatan Georgia",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261227164327-92-1443368/kementerian-pu-tawarkan-5-proyek-tol-ke-investor-ini-daftarnya",
+      "title": "Kementerian PU Tawarkan 5 Proyek Tol ke Investor, Ini Daftarnya",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261227164327-92-1443368/kementerian-pu-tawarkan-5-proyek-tol-ke-investor-ini-daftarnya",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 27 Dec 2026 17:40:17 +0700",
+      "sent_ts": "2026-12-27T11:31:25.403880+00:00",
+      "status": "sent",
+      "headline": "Kementerian PU Tawarkan Lima Proyek Tol Baru ke Investor",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261227113607-78-1443313/bank-ramai-ramai-turunkan-limit-transaksi-digital-selama-nataru",
+      "title": "Bank Ramai-ramai Turunkan Limit Transaksi Digital Selama Nataru",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261227113607-78-1443313/bank-ramai-ramai-turunkan-limit-transaksi-digital-selama-nataru",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 27 Dec 2026 12:40:12 +0700",
+      "sent_ts": "2026-12-27T11:31:53.113609+00:00",
+      "status": "sent",
+      "headline": "Sejumlah Bank Turunkan Limit Transaksi Digital Selama Nataru",
+      "category": "economy"
     }
   ]
 }
