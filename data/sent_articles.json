@@ -5532,6 +5532,66 @@
       "status": "sent",
       "headline": "Sejumlah Bank Turunkan Limit Transaksi Digital Selama Nataru",
       "category": "economy"
+    },
+    {
+      "id": "https://www.cnbcindonesia.com/news/20261226051919-4-797266/geger-transaksi-jual-beli-emas-ilegal-rp258-triliun",
+      "title": "Geger Transaksi Jual Beli Emas Ilegal Rp25,8 Triliun",
+      "url": "https://www.cnbcindonesia.com/news/20261226051919-4-797266/geger-transaksi-jual-beli-emas-ilegal-rp258-triliun",
+      "source": "CNBC Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 27 Dec 2026 21:00:00 +0700",
+      "sent_ts": "2026-12-27T18:34:34.059287+00:00",
+      "status": "sent",
+      "headline": "Bareskrim Polri Bongkar Kasus TPPU Emas Ilegal Rp25,8 Triliun",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261227225508-20-1443450/kantor-dprp-papua-terbakar-ruang-server-cctv-hangus",
+      "title": "Kantor DPRP Papua Terbakar, Ruang Server CCTV Hangus",
+      "url": "https://www.cnnindonesia.com/nasional/20261227225508-20-1443450/kantor-dprp-papua-terbakar-ruang-server-cctv-hangus",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 28 Dec 2026 00:01:08 +0700",
+      "sent_ts": "2026-12-27T18:35:01.184210+00:00",
+      "status": "sent",
+      "headline": "Polda Papua Selidiki Kebakaran Ruang Server Kantor DPRP",
+      "category": "security"
+    },
+    {
+      "id": "https://hetq.am/en/article/186546",
+      "title": "Peace Agenda vs. Free Speech: RSF Condemns Pressure on CivilNet",
+      "url": "https://hetq.am/en/article/186546",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 16:55:02 +0400",
+      "sent_ts": "2026-12-27T18:35:27.543612+00:00",
+      "status": "sent",
+      "headline": "RSF Kecam Tekanan Politik Terhadap Media Independen CivilNet Armenia",
+      "category": "politics"
+    },
+    {
+      "id": "https://oc-media.org/azerbaijani-journalist-afgan-sadigov-sentenced-to-8-years-in-prison-after-deportation-from-georgia",
+      "title": "Azerbaijani journalist Afgan Sadigov sentenced to 8 years in prison after deportation from Georgia",
+      "url": "https://oc-media.org/azerbaijani-journalist-afgan-sadigov-sentenced-to-8-years-in-prison-after-deportation-from-georgia/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Fri, 25 Dec 2026 09:05:39 +0000",
+      "sent_ts": "2026-12-27T18:35:59.138866+00:00",
+      "status": "sent",
+      "headline": "Jurnalis Oposisi Azerbaijan Afgan Sadigov Dihukum 8 Tahun Penjara",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261227222134-20-1443446/gunung-karangetang-sulut-erupsi-lontarkan-lava-pijar-ratusan-meter",
+      "title": "Gunung Karangetang Sulut Erupsi, Lontarkan Lava Pijar Ratusan Meter",
+      "url": "https://www.cnnindonesia.com/nasional/20261227222134-20-1443446/gunung-karangetang-sulut-erupsi-lontarkan-lava-pijar-ratusan-meter",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Sun, 27 Dec 2026 23:00:36 +0700",
+      "sent_ts": "2026-12-27T18:36:26.831609+00:00",
+      "status": "sent",
+      "headline": "Gunung Karangetang di Sulawesi Utara Erupsi Lontarkan Lava Pijar",
+      "category": "disaster"
     }
   ]
 }
