@@ -5592,6 +5592,54 @@
       "status": "sent",
       "headline": "Gunung Karangetang di Sulawesi Utara Erupsi Lontarkan Lava Pijar",
       "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/news/1083987",
+      "title": "Armenia minister: We are discussing building 2nd bridge with Turkey, Margara border checkpoint ready",
+      "url": "https://news.am/en/news/1083987",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 28 Dec 2026 13:15:00 +0400",
+      "sent_ts": "2026-12-28T13:47:09.635475+00:00",
+      "status": "sent",
+      "headline": "Armenia-Turki Bahas Pembangunan Jembatan Kedua di Perbatasan Margara",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261228191050-12-1443817/polda-aceh-pecat-60-polisi-di-2026-terlibat-narkoba-hingga-perampokan",
+      "title": "Polda Aceh Pecat 60 Polisi di 2026: Terlibat Narkoba hingga Perampokan",
+      "url": "https://www.cnnindonesia.com/nasional/20261228191050-12-1443817/polda-aceh-pecat-60-polisi-di-2026-terlibat-narkoba-hingga-perampokan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 28 Dec 2026 19:51:49 +0700",
+      "sent_ts": "2026-12-28T13:47:37.609946+00:00",
+      "status": "sent",
+      "headline": "Polda Aceh Pecat 60 Personil Polri Terkait Pelanggaran Berat",
+      "category": "security"
+    },
+    {
+      "id": "https://hetq.am/en/article/186599",
+      "title": "Armenia Targets 2027 Construction Start for U.S.-Backed TRIPP Route",
+      "url": "https://hetq.am/en/article/186599",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Mon, 28 Dec 2026 15:41:12 +0400",
+      "sent_ts": "2026-12-28T13:48:05.206725+00:00",
+      "status": "sent",
+      "headline": "Armenia Targetkan Proyek Koridor TRIPP Didukung AS Mulai 2027",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261228140206-12-1443640/kpk-masih-ogah-bocorkan-lhkpn-27-pejabat-negara-terindikasi-korupsi",
+      "title": "KPK Masih Ogah Bocorkan LHKPN 27 Pejabat Negara Terindikasi Korupsi",
+      "url": "https://www.cnnindonesia.com/nasional/20261228140206-12-1443640/kpk-masih-ogah-bocorkan-lhkpn-27-pejabat-negara-terindikasi-korupsi",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Mon, 28 Dec 2026 19:34:19 +0700",
+      "sent_ts": "2026-12-28T13:48:52.787245+00:00",
+      "status": "sent",
+      "headline": "KPK Rahasiakan Identitas 27 Pejabat Negara Berharta Tak Wajar",
+      "category": "crime"
     }
   ]
 }
