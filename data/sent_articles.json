@@ -5640,6 +5640,66 @@
       "status": "sent",
       "headline": "KPK Rahasiakan Identitas 27 Pejabat Negara Berharta Tak Wajar",
       "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1084099",
+      "title": "Two Armenian prisoners of war allowed to meet with relatives in Baku",
+      "url": "https://news.am/en/news/1084099",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Mon, 28 Dec 2026 23:34:50 +0400",
+      "sent_ts": "2026-12-28T23:29:52.004954+00:00",
+      "status": "sent",
+      "headline": "Dua Tawanan Perang Armenia di Baku Diizinkan Temui Keluarga",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261228230435-32-1443875/dpr-terbuka-revisi-uu-tni-soal-kepala-staf-jadi-panglima-angkatan",
+      "title": "DPR Terbuka Revisi UU TNI Soal Kepala Staf Jadi Panglima Angkatan",
+      "url": "https://www.cnnindonesia.com/nasional/20261228230435-32-1443875/dpr-terbuka-revisi-uu-tni-soal-kepala-staf-jadi-panglima-angkatan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 29 Dec 2026 06:16:36 +0700",
+      "sent_ts": "2026-12-28T23:30:19.553808+00:00",
+      "status": "sent",
+      "headline": "DPR Buka Peluang Revisi UU TNI Terkait Nomenklatur Kepala Staf",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261228223726-12-1443872/kubu-febrie-klaim-temuan-emas-74-kg-di-rumah-sentul-didramatisasi",
+      "title": "Kubu Febrie Klaim Temuan Emas 74 Kg di Rumah Sentul Didramatisasi",
+      "url": "https://www.cnnindonesia.com/nasional/20261228223726-12-1443872/kubu-febrie-klaim-temuan-emas-74-kg-di-rumah-sentul-didramatisasi",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 29 Dec 2026 02:00:26 +0700",
+      "sent_ts": "2026-12-28T23:30:46.454881+00:00",
+      "status": "sent",
+      "headline": "Kubu Febrie Adriansyah Sebut Temuan Emas 74 Kg Didramatisasi",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261228203115-532-1443850/airlangga-yakin-aturan-baru-parkir-dolar-hasil-ekspor-buat-rupiah-kuat",
+      "title": "Airlangga Yakin Aturan Baru Parkir Dolar Hasil Ekspor Buat Rupiah Kuat",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261228203115-532-1443850/airlangga-yakin-aturan-baru-parkir-dolar-hasil-ekspor-buat-rupiah-kuat",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 29 Dec 2026 05:10:15 +0700",
+      "sent_ts": "2026-12-28T23:31:13.768666+00:00",
+      "status": "sent",
+      "headline": "Pemerintah Longgarkan Aturan Parkir Dolar Demi Perkuat Rupiah",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BTGdHRzRPaDlzOThSbjlYUlVSejJkTkNMdllvajdFTjFXSG55clg1dGRZSkswdkRLemtJLW8zTEkwTXptOGVta2huYUF3d2N3VVJMbQ?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Former Karabakh separatist official Karen Sarkisyan arrested in Armenia - AzerNews",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BTGdHRzRPaDlzOThSbjlYUlVSejJkTkNMdllvajdFTjFXSG55clg1dGRZSkswdkRLemtJLW8zTEkwTXptOGVta2huYUF3d2N3VVJMbQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "AzerNews",
+      "pipeline": "crime",
+      "published_ts": "Thu, 03 Dec 2026 10:58:00 GMT",
+      "sent_ts": "2026-12-28T23:31:39.430370+00:00",
+      "status": "sent",
+      "headline": "Mantan Pejabat Separatis Karabakh Karen Sarkisyan Ditangkap di Armenia",
+      "category": "crime"
     }
   ]
 }
