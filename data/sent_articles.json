@@ -5700,6 +5700,66 @@
       "status": "sent",
       "headline": "Mantan Pejabat Separatis Karabakh Karen Sarkisyan Ditangkap di Armenia",
       "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1084188",
+      "title": "FM Galuzin: Armenia's rapprochement with EU can seriously change relations with Russia",
+      "url": "https://news.am/en/news/1084188",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Tue, 29 Dec 2026 13:46:00 +0400",
+      "sent_ts": "2026-12-29T13:13:06.688119+00:00",
+      "status": "sent",
+      "headline": "Rusia Peringatkan Armenia soal Konsekuensi Gabung Uni Eropa",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261229171400-12-1444155/icw-desak-dpr-masukkan-illicit-enrichment-ke-revisi-uu-tipikor",
+      "title": "ICW Desak DPR Masukkan Illicit Enrichment ke Revisi UU Tipikor",
+      "url": "https://www.cnnindonesia.com/nasional/20261229171400-12-1444155/icw-desak-dpr-masukkan-illicit-enrichment-ke-revisi-uu-tipikor",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 29 Dec 2026 18:37:30 +0700",
+      "sent_ts": "2026-12-29T13:13:35.843887+00:00",
+      "status": "sent",
+      "headline": "ICW Desak DPR Masukkan Aturan Kekayaan Pejabat Tak Wajar ke UU Tipikor",
+      "category": "politics"
+    },
+    {
+      "id": "https://oc-media.org/russian-troops-from-armenias-gyumri-base-reportedly-attempt-to-abduct-deserter",
+      "title": "Russian troops from Armenia’s Gyumri base reportedly attempt to abduct deserter",
+      "url": "https://oc-media.org/russian-troops-from-armenias-gyumri-base-reportedly-attempt-to-abduct-deserter/",
+      "source": "OC Media",
+      "pipeline": "general",
+      "published_ts": "Tue, 29 Dec 2026 11:35:27 +0000",
+      "sent_ts": "2026-12-29T13:14:01.779043+00:00",
+      "status": "sent",
+      "headline": "Militer Rusia di Gyumri Diduga Coba Culik Desertir",
+      "category": "security"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261222115503-78-1441749/ekonom-bunyikan-alarm-tren-kelas-menengah-ri-mulai-makan-tabungan",
+      "title": "Ekonom Bunyikan Alarm Tren Kelas Menengah RI Mulai Makan Tabungan",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261222115503-78-1441749/ekonom-bunyikan-alarm-tren-kelas-menengah-ri-mulai-makan-tabungan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 29 Dec 2026 18:50:40 +0700",
+      "sent_ts": "2026-12-29T13:14:29.338415+00:00",
+      "status": "sent",
+      "headline": "Tekanan Pendapatan Picu Tren Kelas Menengah RI Makan Tabungan",
+      "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/ekonomi/20261221143852-92-1441429/danantara-bocorkan-target-sektor-incaran-investasi-di-2027",
+      "title": "Danantara Bocorkan Target Sektor Incaran Investasi di 2027",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261221143852-92-1441429/danantara-bocorkan-target-sektor-incaran-investasi-di-2027",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 29 Dec 2026 18:00:26 +0700",
+      "sent_ts": "2026-12-29T13:14:58.384315+00:00",
+      "status": "sent",
+      "headline": "Danantara Incar Sektor Strategis dan Energi Bersih pada 2027",
+      "category": "economy"
     }
   ]
 }
