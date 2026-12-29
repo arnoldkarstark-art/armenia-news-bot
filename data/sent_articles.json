@@ -5760,6 +5760,42 @@
       "status": "sent",
       "headline": "Danantara Incar Sektor Strategis dan Energi Bersih pada 2027",
       "category": "economy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261229203433-12-1444236/menhan-sebut-satgas-pkh-kuasai-lebih-dari-7-juta-hektare-kawasan-hutan",
+      "title": "Menhan Sebut Satgas PKH Kuasai Lebih Dari 7 Juta Hektare Kawasan Hutan",
+      "url": "https://www.cnnindonesia.com/nasional/20261229203433-12-1444236/menhan-sebut-satgas-pkh-kuasai-lebih-dari-7-juta-hektare-kawasan-hutan",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 29 Dec 2026 23:15:16 +0700",
+      "sent_ts": "2026-12-29T20:57:03.792202+00:00",
+      "status": "sent",
+      "headline": "Satgas PKH Kuasai 7 Juta Hektare Hutan dan Aset Negara",
+      "category": "government"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5942096/kemenlu-pastikan-41-wni-di-kuba-aman-pascaserangan-as",
+      "title": "Kemenlu pastikan 41 WNI di Kuba aman pascaserangan AS",
+      "url": "https://www.antaranews.com/video/5942096/kemenlu-pastikan-41-wni-di-kuba-aman-pascaserangan-as",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 30 Dec 2026 02:55:31 +0700",
+      "sent_ts": "2026-12-29T20:57:44.435628+00:00",
+      "status": "sent",
+      "headline": "Kemlu Pastikan 41 WNI di Kuba Aman Pascaserangan AS",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261229194243-12-1444210/sidang-silmy-karim-ungkap-ada-setoran-rp4-miliar-urus-izin-tinggal-wna",
+      "title": "Sidang Silmy Karim Ungkap Ada Setoran Rp4 Miliar Urus Izin Tinggal WNA",
+      "url": "https://www.cnnindonesia.com/nasional/20261229194243-12-1444210/sidang-silmy-karim-ungkap-ada-setoran-rp4-miliar-urus-izin-tinggal-wna",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Tue, 29 Dec 2026 23:55:49 +0700",
+      "sent_ts": "2026-12-29T20:58:17.396089+00:00",
+      "status": "sent",
+      "headline": "Sidang Korupsi Imigrasi Ungkap Setoran Rp4 Miliar Izin Tinggal WNA",
+      "category": "crime"
     }
   ]
 }
