@@ -5868,6 +5868,18 @@
       "status": "sent",
       "headline": "Putin Kirim Ucapan Natal dan Tahun Baru ke Pimpinan Armenia",
       "category": "diplomacy"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261230204255-12-1444655/komisi-iii-ragu-steven-tembak-diri-di-rumah-enji-desak-autopsi-ulang",
+      "title": "Komisi III Ragu Steven Tembak Diri di Rumah Enji, Desak Autopsi Ulang",
+      "url": "https://www.cnnindonesia.com/nasional/20261230204255-12-1444655/komisi-iii-ragu-steven-tembak-diri-di-rumah-enji-desak-autopsi-ulang",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 31 Dec 2026 03:15:39 +0700",
+      "sent_ts": "2026-12-30T20:24:57.310077+00:00",
+      "status": "sent",
+      "headline": "Komisi III DPR Desak Autopsi Ulang Kasus Kematian Steven",
+      "category": "crime"
     }
   ]
 }
