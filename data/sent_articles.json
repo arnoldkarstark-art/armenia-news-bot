@@ -5796,6 +5796,78 @@
       "status": "sent",
       "headline": "Sidang Korupsi Imigrasi Ungkap Setoran Rp4 Miliar Izin Tinggal WNA",
       "category": "crime"
+    },
+    {
+      "id": "https://news.am/en/news/1084442",
+      "title": "Message from Artak Ananyan, Chairman of the Management Board of Ardshinbank: New Horizons in Leadership Reviewing 2026",
+      "url": "https://news.am/en/news/1084442",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 30 Dec 2026 15:15:00 +0400",
+      "sent_ts": "2026-12-30T12:25:29.852882+00:00",
+      "status": "sent",
+      "headline": "Ardshinbank Cetak Rekor Aset AMD 3,15 Triliun Sepanjang 2026",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02dXNFMlN1MnYzb3NQTlJwLVRrZmgxbHNZZG9KdDIyUWJWekk1RkNxQklfUmJTMmkwcDRrQUpoMElFcF9nZERzMUVlSG53bm5oWkltaHBNY2p4Y1dTU29QTG14RTZWNWtHTTZYYk9Gc1RmYW51dzctMnBn?ceid=US%3Aen&gl=US&hl=en-US",
+      "title": "Armenia sets gambling age limit for over 70-year-olds - AffPapa",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02dXNFMlN1MnYzb3NQTlJwLVRrZmgxbHNZZG9KdDIyUWJWekk1RkNxQklfUmJTMmkwcDRrQUpoMElFcF9nZERzMUVlSG53bm5oWkltaHBNY2p4Y1dTU29QTG14RTZWNWtHTTZYYk9Gc1RmYW51dzctMnBn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source": "AffPapa",
+      "pipeline": "crime",
+      "published_ts": "Thu, 24 Dec 2026 07:50:35 GMT",
+      "sent_ts": "2026-12-30T12:25:56.336739+00:00",
+      "status": "sent",
+      "headline": "Armenia Batasi Usia Judi Online Maksimal 70 Tahun",
+      "category": "crime"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5943320/pmk-baru-atur-menkeu-bisa-tetapkan-tarif-pnbp-blokir-layanan-penunggak",
+      "title": "PMK baru atur Menkeu bisa tetapkan tarif PNBP-blokir layanan penunggak",
+      "url": "https://www.antaranews.com/berita/5943320/pmk-baru-atur-menkeu-bisa-tetapkan-tarif-pnbp-blokir-layanan-penunggak",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 30 Dec 2026 19:23:13 +0700",
+      "sent_ts": "2026-12-30T12:26:45.437033+00:00",
+      "status": "sent",
+      "headline": "Aturan Baru PNBP Berikan Kewenangan Luas Bagi Menkeu",
+      "category": "economy"
+    },
+    {
+      "id": "https://news.am/en/news/1084421",
+      "title": "Armenia premier on his statements in Russia: I decided and said",
+      "url": "https://news.am/en/news/1084421",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 30 Dec 2026 13:18:00 +0400",
+      "sent_ts": "2026-12-30T12:27:18.216749+00:00",
+      "status": "sent",
+      "headline": "Pashinyan Tegaskan Visi Integrasi Armenia ke Uni Eropa",
+      "category": "diplomacy"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5943299/pemprov-sumsel-tetapkan-status-siaga-banjir-longsor-hingga-maret-2027",
+      "title": "Pemprov Sumsel tetapkan status siaga banjir-longsor hingga Maret 2027",
+      "url": "https://www.antaranews.com/berita/5943299/pemprov-sumsel-tetapkan-status-siaga-banjir-longsor-hingga-maret-2027",
+      "source": "Antara News",
+      "pipeline": "indonesia",
+      "published_ts": "Wed, 30 Dec 2026 19:13:10 +0700",
+      "sent_ts": "2026-12-30T12:28:17.283595+00:00",
+      "status": "sent",
+      "headline": "Sumatera Selatan Tetapkan Status Siaga Banjir dan Longsor Panjang",
+      "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/news/1084417",
+      "title": "Russia’s Putin sends congratulatory messages to Armenia PM Nikol Pashinyan, ex-Presidents Robert Kocharyan and Serzh Sargsyan, President Vahagn Khachaturyan",
+      "url": "https://news.am/en/news/1084417",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 30 Dec 2026 13:10:00 +0400",
+      "sent_ts": "2026-12-30T12:28:49.373402+00:00",
+      "status": "sent",
+      "headline": "Putin Kirim Ucapan Natal dan Tahun Baru ke Pimpinan Armenia",
+      "category": "diplomacy"
     }
   ]
 }
