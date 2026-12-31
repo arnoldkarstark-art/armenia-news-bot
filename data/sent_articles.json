@@ -5880,6 +5880,78 @@
       "status": "sent",
       "headline": "Komisi III DPR Desak Autopsi Ulang Kasus Kematian Steven",
       "category": "crime"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261231180730-20-1445003/desa-di-parigi-moutong-sulteng-terisolasi-akibat-8-jembatan-putus",
+      "title": "Desa di Parigi Moutong Sulteng Terisolasi Akibat 8 Jembatan Putus",
+      "url": "https://www.cnnindonesia.com/nasional/20261231180730-20-1445003/desa-di-parigi-moutong-sulteng-terisolasi-akibat-8-jembatan-putus",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 31 Dec 2026 18:29:41 +0700",
+      "sent_ts": "2026-12-31T12:47:19.428716+00:00",
+      "status": "sent",
+      "headline": "Banjir Bandang Parigi Moutong Putus Delapan Jembatan dan Isolasi Desa",
+      "category": "disaster"
+    },
+    {
+      "id": "https://news.am/en/news/1084495",
+      "title": "\"This is a continuation of the failed assassination attempt\": Robert Kocharyan has been transferred to a penitentiary institution",
+      "url": "https://news.am/en/news/1084495",
+      "source": "News.am",
+      "pipeline": "general",
+      "published_ts": "Wed, 30 Dec 2026 18:32:02 +0400",
+      "sent_ts": "2026-12-31T12:47:45.591587+00:00",
+      "status": "sent",
+      "headline": "Eks Presiden Armenia Robert Kocharyan Dipindahkan ke Pusat Tahanan NSS",
+      "category": "politics"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261231181557-12-1445006/kurir-logistik-keb-egianus-kogoya-di-wamena-ditangkap",
+      "title": "Kurir Logistik KEB Egianus Kogoya di Wamena Ditangkap",
+      "url": "https://www.cnnindonesia.com/nasional/20261231181557-12-1445006/kurir-logistik-keb-egianus-kogoya-di-wamena-ditangkap",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 31 Dec 2026 19:46:24 +0700",
+      "sent_ts": "2026-12-31T12:48:12.513364+00:00",
+      "status": "sent",
+      "headline": "TNI Tangkap Kurir Logistik Kelompok Egianus Kogoya di Wamena",
+      "category": "security"
+    },
+    {
+      "id": "https://hetq.am/en/article/186629",
+      "title": "Armenia Taps French Firm to Design 44-Kilometer TRIPP Rail and Road Links",
+      "url": "https://hetq.am/en/article/186629",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Wed, 30 Dec 2026 17:04:41 +0400",
+      "sent_ts": "2026-12-31T12:48:54.170067+00:00",
+      "status": "sent",
+      "headline": "Armenia Gandeng Konsultan Prancis Garap Proyek Infrastruktur TRIPP",
+      "category": "government"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261231173658-22-1444985/foto-banjir-rendam-10-desa-di-cirebon-jalur-pantura-ikut-tergenang",
+      "title": "FOTO: Banjir Rendam 10 Desa di Cirebon, Jalur Pantura Ikut Tergenang",
+      "url": "https://www.cnnindonesia.com/nasional/20261231173658-22-1444985/foto-banjir-rendam-10-desa-di-cirebon-jalur-pantura-ikut-tergenang",
+      "source": "CNN Indonesia",
+      "pipeline": "indonesia",
+      "published_ts": "Thu, 31 Dec 2026 18:14:30 +0700",
+      "sent_ts": "2026-12-31T12:49:21.178909+00:00",
+      "status": "sent",
+      "headline": "Banjir Rendam Sepuluh Desa di Cirebon dan Jalur Pantura",
+      "category": "disaster"
+    },
+    {
+      "id": "https://hetq.am/en/article/186638",
+      "title": "Armenia Extends Pretrial Detention of Ailing Former Finance Minister",
+      "url": "https://hetq.am/en/article/186638",
+      "source": "Hetq",
+      "pipeline": "general",
+      "published_ts": "Wed, 30 Dec 2026 21:50:33 +0400",
+      "sent_ts": "2026-12-31T12:49:51.228608+00:00",
+      "status": "sent",
+      "headline": "Pengadilan Armenia Perpanjang Penahanan Mantan Menteri Keuangan yang Sakit Keras",
+      "category": "crime"
     }
   ]
 }
